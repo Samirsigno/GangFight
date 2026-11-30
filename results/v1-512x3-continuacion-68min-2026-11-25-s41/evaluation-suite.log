@@ -1,0 +1,5 @@
+Checkpoint and ONNX verified at 5000011
+random {'win': 100}
+edge {'win': 53, 'loss': 47}
+chase {'loss': 11, 'win': 88, 'timeout': 1}
+passive {'win': 84, 'timeout': 11, 'loss': 5}

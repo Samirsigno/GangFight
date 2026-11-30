@@ -1,0 +1,362 @@
+{
+    "GangFightFighterV4": {
+        "checkpoints": [
+            {
+                "steps": 1399976,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399976.onnx",
+                "reward": -0.2857142857142857,
+                "creation_time": 1795653184.922575,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399976.pt"
+                ]
+            },
+            {
+                "steps": 1499870,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499870.onnx",
+                "reward": -0.4666666666666667,
+                "creation_time": 1795653280.9026299,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499870.pt"
+                ]
+            },
+            {
+                "steps": 1599921,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599921.onnx",
+                "reward": -0.21428571428571427,
+                "creation_time": 1795653375.9961998,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599921.pt"
+                ]
+            },
+            {
+                "steps": 1699925,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699925.onnx",
+                "reward": -0.25,
+                "creation_time": 1795653473.601273,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699925.pt"
+                ]
+            },
+            {
+                "steps": 1799858,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799858.onnx",
+                "reward": -0.058823529411764705,
+                "creation_time": 1795653572.1144068,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799858.pt"
+                ]
+            },
+            {
+                "steps": 1899829,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899829.onnx",
+                "reward": -0.125,
+                "creation_time": 1795653671.744585,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899829.pt"
+                ]
+            },
+            {
+                "steps": 1999831,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999831.onnx",
+                "reward": 0.09523809523809523,
+                "creation_time": 1795653771.090674,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999831.pt"
+                ]
+            },
+            {
+                "steps": 2099964,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099964.onnx",
+                "reward": 0.47058823529411764,
+                "creation_time": 1795653872.4527879,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099964.pt"
+                ]
+            },
+            {
+                "steps": 2199915,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199915.onnx",
+                "reward": -0.16,
+                "creation_time": 1795653978.075254,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199915.pt"
+                ]
+            },
+            {
+                "steps": 2299870,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299870.onnx",
+                "reward": 0.03333333333333333,
+                "creation_time": 1795654083.751457,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299870.pt"
+                ]
+            },
+            {
+                "steps": 2399911,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2399911.onnx",
+                "reward": 0.52,
+                "creation_time": 1795654190.0193212,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2399911.pt"
+                ]
+            },
+            {
+                "steps": 2499801,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2499801.onnx",
+                "reward": null,
+                "creation_time": 1795654298.51915,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2499801.pt"
+                ]
+            },
+            {
+                "steps": 2599855,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2599855.onnx",
+                "reward": 0.3333333333333333,
+                "creation_time": 1795654406.414596,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2599855.pt"
+                ]
+            },
+            {
+                "steps": 2699955,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2699955.onnx",
+                "reward": 0.625,
+                "creation_time": 1795654514.186166,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2699955.pt"
+                ]
+            },
+            {
+                "steps": 2799906,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2799906.onnx",
+                "reward": 0.45454545454545453,
+                "creation_time": 1795654628.9550452,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2799906.pt"
+                ]
+            },
+            {
+                "steps": 2899825,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2899825.onnx",
+                "reward": 0.42857142857142855,
+                "creation_time": 1795654737.9348,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2899825.pt"
+                ]
+            },
+            {
+                "steps": 2999878,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2999878.onnx",
+                "reward": 0.18181818181818182,
+                "creation_time": 1795654867.848521,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2999878.pt"
+                ]
+            },
+            {
+                "steps": 3099966,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3099966.onnx",
+                "reward": 0.4666666666666667,
+                "creation_time": 1795655004.9515462,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3099966.pt"
+                ]
+            },
+            {
+                "steps": 3199998,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3199998.onnx",
+                "reward": 0.47619047619047616,
+                "creation_time": 1795655113.642157,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3199998.pt"
+                ]
+            },
+            {
+                "steps": 3299991,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3299991.onnx",
+                "reward": 0.6129032258064516,
+                "creation_time": 1795655224.109898,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3299991.pt"
+                ]
+            },
+            {
+                "steps": 3399887,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3399887.onnx",
+                "reward": 0.34782608695652173,
+                "creation_time": 1795655333.012193,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3399887.pt"
+                ]
+            },
+            {
+                "steps": 3499992,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3499992.onnx",
+                "reward": 0.6521739130434783,
+                "creation_time": 1795655443.403362,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3499992.pt"
+                ]
+            },
+            {
+                "steps": 3599814,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3599814.onnx",
+                "reward": 0.5636363636363636,
+                "creation_time": 1795655553.0307908,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3599814.pt"
+                ]
+            },
+            {
+                "steps": 3699954,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3699954.onnx",
+                "reward": 0.5689655172413793,
+                "creation_time": 1795655663.608256,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3699954.pt"
+                ]
+            },
+            {
+                "steps": 3799911,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3799911.onnx",
+                "reward": 0.5967741935483871,
+                "creation_time": 1795655773.518095,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3799911.pt"
+                ]
+            },
+            {
+                "steps": 3899800,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3899800.onnx",
+                "reward": 0.527027027027027,
+                "creation_time": 1795655884.802441,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3899800.pt"
+                ]
+            },
+            {
+                "steps": 3999981,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3999981.onnx",
+                "reward": null,
+                "creation_time": 1795655997.187618,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3999981.pt"
+                ]
+            },
+            {
+                "steps": 4099757,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4099757.onnx",
+                "reward": 0.25,
+                "creation_time": 1795656107.2997031,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4099757.pt"
+                ]
+            },
+            {
+                "steps": 4199883,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4199883.onnx",
+                "reward": 0.6363636363636364,
+                "creation_time": 1795656220.091458,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4199883.pt"
+                ]
+            },
+            {
+                "steps": 4299939,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4299939.onnx",
+                "reward": 0.45,
+                "creation_time": 1795656330.881778,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4299939.pt"
+                ]
+            },
+            {
+                "steps": 4399839,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4399839.onnx",
+                "reward": 0.5882352941176471,
+                "creation_time": 1795656443.016572,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4399839.pt"
+                ]
+            },
+            {
+                "steps": 4499948,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4499948.onnx",
+                "reward": 0.8,
+                "creation_time": 1795656552.243009,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4499948.pt"
+                ]
+            },
+            {
+                "steps": 4599792,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4599792.onnx",
+                "reward": 0.7674418604651163,
+                "creation_time": 1795656660.4414248,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4599792.pt"
+                ]
+            },
+            {
+                "steps": 4699907,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4699907.onnx",
+                "reward": 0.7073170731707317,
+                "creation_time": 1795656773.2054489,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4699907.pt"
+                ]
+            },
+            {
+                "steps": 4799893,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4799893.onnx",
+                "reward": 0.62,
+                "creation_time": 1795656882.249683,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4799893.pt"
+                ]
+            },
+            {
+                "steps": 4899992,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4899992.onnx",
+                "reward": 0.6739130434782609,
+                "creation_time": 1795656990.267683,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4899992.pt"
+                ]
+            },
+            {
+                "steps": 4999932,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4999932.onnx",
+                "reward": 0.675,
+                "creation_time": 1795657099.033005,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4999932.pt"
+                ]
+            },
+            {
+                "steps": 5000011,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-5000011.onnx",
+                "reward": 0.6829268292682927,
+                "creation_time": 1795657099.169871,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-5000011.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 5000011,
+            "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4.onnx",
+            "reward": 0.6829268292682927,
+            "creation_time": 1795657099.169871,
+            "auxillary_file_paths": [
+                "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-5000011.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.1.2"
+    }
+}

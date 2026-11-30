@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-29",
+  "unity": "6000.3.18f1",
+  "platform": "macOS ARM64",
+  "python_tests": 71,
+  "dotnet_rules": true,
+  "dotnet_minizero_checks": true,
+  "onnx_checker": [
+    "Champion",
+    "Lstm128"
+  ],
+  "native_runtime": [
+    {
+      "name": "combat",
+      "ok": true,
+      "events": 17,
+      "log": "/tmp/gangfight-sync-checks-2026-11-29/combat.log"
+    },
+    {
+      "name": "brawl",
+      "ok": true,
+      "events": 2,
+      "log": "/tmp/gangfight-sync-checks-2026-11-29/brawl.log"
+    },
+    {
+      "name": "Champion",
+      "ok": true,
+      "events": 253,
+      "log": "/tmp/gangfight-sync-checks-2026-11-29/Champion.log",
+      "commands": 98,
+      "distinct_commands": 89
+    },
+    {
+      "name": "Lstm128",
+      "ok": true,
+      "events": 214,
+      "log": "/tmp/gangfight-sync-checks-2026-11-29/Lstm128.log",
+      "commands": 85,
+      "distinct_commands": 79
+    }
+  ],
+  "build_marker": "GANGFIGHT_BUILD_OK builds/macOS/GangFight.app",
+  "controller_marker": "GANGFIGHT_CONTROLLER_OK",
+  "physical_controller_tested": false,
+  "visual_playthrough_tested": false
+}

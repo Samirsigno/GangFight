@@ -1,0 +1,148 @@
+{
+  "timing": {
+    "requested_learning_seconds": 4080.0,
+    "started_unix_seconds": 1795653132.778144,
+    "learning_seconds": 3966.235293749982,
+    "steps": {
+      "GangFightFighterV4": 5000011
+    },
+    "stop_reason": "max_steps",
+    "total_seconds_including_export": 3970.077262084
+  },
+  "start_step": 1343182,
+  "final_step": 5000011,
+  "checkpoints": 38,
+  "combined_minutes": 91.10393407708325,
+  "combats": [
+    {
+      "bot": "passive",
+      "before": {
+        "wins": 2,
+        "losses": 30,
+        "draws": 0,
+        "timeouts": 68,
+        "ejections": 2,
+        "self_falls": 29,
+        "rounds": 100,
+        "wilson": [
+          0.005501852234968185,
+          0.07001316294199365
+        ]
+      },
+      "after": {
+        "wins": 84,
+        "losses": 5,
+        "draws": 0,
+        "timeouts": 11,
+        "ejections": 83,
+        "self_falls": 0,
+        "rounds": 100,
+        "wilson": [
+          0.7557955544110557,
+          0.8990479765052628
+        ]
+      }
+    },
+    {
+      "bot": "random",
+      "before": {
+        "wins": 98,
+        "losses": 2,
+        "draws": 0,
+        "timeouts": 0,
+        "ejections": 9,
+        "self_falls": 0,
+        "rounds": 100,
+        "wilson": [
+          0.9299868370580063,
+          0.9944981477650318
+        ]
+      },
+      "after": {
+        "wins": 100,
+        "losses": 0,
+        "draws": 0,
+        "timeouts": 0,
+        "ejections": 15,
+        "self_falls": 0,
+        "rounds": 100,
+        "wilson": [
+          0.9630051925239981,
+          0.9999999999999999
+        ]
+      }
+    },
+    {
+      "bot": "chase",
+      "before": {
+        "wins": 25,
+        "losses": 63,
+        "draws": 1,
+        "timeouts": 11,
+        "ejections": 25,
+        "self_falls": 6,
+        "rounds": 100,
+        "wilson": [
+          0.1754509400372426,
+          0.3430464637007583
+        ]
+      },
+      "after": {
+        "wins": 88,
+        "losses": 11,
+        "draws": 0,
+        "timeouts": 1,
+        "ejections": 88,
+        "self_falls": 1,
+        "rounds": 100,
+        "wilson": [
+          0.8018773199709163,
+          0.9300066263473222
+        ]
+      }
+    },
+    {
+      "bot": "edge",
+      "before": {
+        "wins": 15,
+        "losses": 82,
+        "draws": 1,
+        "timeouts": 2,
+        "ejections": 15,
+        "self_falls": 3,
+        "rounds": 100,
+        "wilson": [
+          0.09305903191162297,
+          0.23283733332157835
+        ]
+      },
+      "after": {
+        "wins": 53,
+        "losses": 47,
+        "draws": 0,
+        "timeouts": 0,
+        "ejections": 53,
+        "self_falls": 0,
+        "rounds": 100,
+        "wilson": [
+          0.4328868313724773,
+          0.6248934801789626
+        ]
+      }
+    }
+  ],
+  "original_last_30_intervals": {
+    "Environment/Cumulative Reward": -0.16283116191625596,
+    "GangFight/LearnerWin": 0.3398779834310214,
+    "GangFight/Timeout": 0.153808514525493,
+    "GangFight/RoundSeconds": 21.742161178588866,
+    "Policy/Entropy": 5.980109850565593
+  },
+  "continuation_last_30_intervals": {
+    "Environment/Cumulative Reward": 0.693308166662852,
+    "GangFight/LearnerWin": 0.8362472057342529,
+    "GangFight/Timeout": 0.020156457647681238,
+    "GangFight/RoundSeconds": 8.58011466662089,
+    "Policy/Entropy": 4.885534365971883
+  }
+}

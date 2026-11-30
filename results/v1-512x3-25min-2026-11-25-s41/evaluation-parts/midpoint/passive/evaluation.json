@@ -1,0 +1,22 @@
+[
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-666978.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "passive",
+    "rounds": 20,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "loss": 11,
+      "timeout": 9
+    },
+    "win_rate": 0.0,
+    "wilson_95": [
+      0,
+      0.16113012549493322
+    ],
+    "seconds": 36.13248004199704
+  }
+]

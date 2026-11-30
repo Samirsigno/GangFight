@@ -1,0 +1,30 @@
+[
+  {
+    "name": "combat",
+    "ok": true,
+    "events": 17,
+    "log": "/tmp/gangfight-sync-checks-2026-11-29/combat.log"
+  },
+  {
+    "name": "brawl",
+    "ok": true,
+    "events": 2,
+    "log": "/tmp/gangfight-sync-checks-2026-11-29/brawl.log"
+  },
+  {
+    "name": "Champion",
+    "ok": true,
+    "events": 253,
+    "log": "/tmp/gangfight-sync-checks-2026-11-29/Champion.log",
+    "commands": 98,
+    "distinct_commands": 89
+  },
+  {
+    "name": "Lstm128",
+    "ok": true,
+    "events": 214,
+    "log": "/tmp/gangfight-sync-checks-2026-11-29/Lstm128.log",
+    "commands": 85,
+    "distinct_commands": 79
+  }
+]

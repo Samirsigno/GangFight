@@ -1,0 +1,24 @@
+{
+  "timing": {
+    "requested_learning_seconds": 1500.0,
+    "started_unix_seconds": 1795649520.074552,
+    "learning_seconds": 1500.0007508750132,
+    "steps": {
+      "GangFightFighterV4": 1343182
+    },
+    "stop_reason": "wall_clock_budget",
+    "total_seconds_including_export": 1504.3842472499819
+  },
+  "steps": 1343182,
+  "periodic_checkpoints": 24,
+  "midpoint": {
+    "kind": "periodic",
+    "elapsed_seconds": 720.1539025420207,
+    "steps": {
+      "GangFightFighterV4": 666978
+    }
+  },
+  "midpoint_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-666978.pt",
+  "onnx_valid": true,
+  "initial_step": 0
+}

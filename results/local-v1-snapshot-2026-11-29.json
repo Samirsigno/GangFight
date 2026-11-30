@@ -1,0 +1,731 @@
+{
+  "snapshot_date": "2026-11-29",
+  "included_files": 208,
+  "included_bytes": 181178062,
+  "omitted_intermediate_models": [
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1034397.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1034397.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1085922.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1085922.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1099981.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1099981.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1137423.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1137423.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1187232.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1187232.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1199895.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1199895.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1239353.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1239353.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-126765.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-126765.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1292058.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1292058.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1299973.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1299973.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1343182.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1343182.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-186324.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-186324.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-199976.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-199976.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-246541.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-246541.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-299807.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-299807.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-301154.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-301154.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-355207.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-355207.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-399806.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-399806.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-407714.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-407714.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-461195.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-461195.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-499967.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-499967.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-514198.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-514198.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-564537.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-564537.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-599754.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-599754.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-616212.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-616212.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-65900.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-65900.pt",
+      "bytes": 19241319
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-666978.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-699903.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-699903.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-717200.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-717200.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-767852.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-767852.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-799972.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-799972.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-821508.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-821508.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-874417.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-874417.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-899966.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-899966.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-928224.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-928224.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-981512.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-981512.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-99825.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-99825.pt",
+      "bytes": 19241319
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-999907.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-999907.pt",
+      "bytes": 19241514
+    },
+    {
+      "path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399976.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399976.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499870.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499870.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599921.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599921.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699925.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699925.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799858.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799858.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899829.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899829.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999831.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999831.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099964.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099964.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199915.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199915.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299870.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299870.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2399911.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2399911.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2499801.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2499801.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2599855.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2599855.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2699955.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2699955.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2799906.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2799906.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2899825.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2899825.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2999878.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2999878.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3099966.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3099966.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3199998.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3199998.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3299991.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3299991.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3399887.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3399887.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3499992.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3499992.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3599814.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3599814.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3699954.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3699954.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3799911.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3799911.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3899800.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3899800.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3999981.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3999981.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4099757.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4099757.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4199883.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4199883.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4299939.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4299939.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4399839.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4399839.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4499948.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4499948.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4599792.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4599792.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4699907.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4699907.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4799893.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4799893.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4899992.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4899992.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4999932.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4999932.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-5000011.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-5000011.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399888.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399888.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499947.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499947.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599942.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599942.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699918.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699918.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799828.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799828.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899818.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899818.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999748.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999748.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099984.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099984.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199796.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199796.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299999.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299999.pt",
+      "bytes": 19241645
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4.onnx",
+      "bytes": 3239207
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_control/GangFightFighterV4/GangFightFighterV4-32801.onnx",
+      "bytes": 2187642
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_control/GangFightFighterV4/GangFightFighterV4-32801.pt",
+      "bytes": 12932535
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_control/GangFightFighterV4.onnx",
+      "bytes": 2187642
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_lstm128/GangFightFighterV4/GangFightFighterV4-32834.onnx",
+      "bytes": 3476795
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_lstm128/GangFightFighterV4/GangFightFighterV4-32834.pt",
+      "bytes": 20743511
+    },
+    {
+      "path": "results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_lstm128/GangFightFighterV4.onnx",
+      "bytes": 3476795
+    }
+  ],
+  "playable_models": {
+    "Assets/GangFight/Resources/Policies/V4/Lstm128.onnx": "4aa56775979e97a03bd0399f2ce14f5256f725717496dbbded3d9f6db49a468f",
+    "Assets/GangFight/Resources/Policies/V4/Champion.onnx": "adc5fcc55accd9eca33e5e59120a30385efb24a6f159d2a92bd9ab57a25daa80"
+  }
+}

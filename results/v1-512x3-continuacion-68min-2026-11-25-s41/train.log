@@ -1,0 +1,487 @@
+/Users/camilacepeda/Codigos/gangfight/training/benchmarks/train_timed.py:11: UserWarning: Cannot set number of intraop threads after parallel work has started or after set_num_threads call when using native parallel backend (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/ParallelNative.cpp:230.)
+  torch.set_num_threads(int(os.environ.get('GF_TORCH_THREADS', '1')))
+
+            ┐  ╖
+        ╓╖╬│╡  ││╬╖╖
+    ╓╖╬│││││┘  ╬│││││╬╖
+ ╖╬│││││╬╜        ╙╬│││││╖╖                               ╗╗╗
+ ╬╬╬╬╖││╦╖        ╖╬││╗╣╣╣╬      ╟╣╣╬    ╟╣╣╣             ╜╜╜  ╟╣╣
+ ╬╬╬╬╬╬╬╬╖│╬╖╖╓╬╪│╓╣╣╣╣╣╣╣╬      ╟╣╣╬    ╟╣╣╣ ╒╣╣╖╗╣╣╣╗   ╣╣╣ ╣╣╣╣╣╣ ╟╣╣╖   ╣╣╣
+ ╬╬╬╬┐  ╙╬╬╬╬│╓╣╣╣╝╜  ╫╣╣╣╬      ╟╣╣╬    ╟╣╣╣ ╟╣╣╣╙ ╙╣╣╣  ╣╣╣ ╙╟╣╣╜╙  ╫╣╣  ╟╣╣
+ ╬╬╬╬┐     ╙╬╬╣╣      ╫╣╣╣╬      ╟╣╣╬    ╟╣╣╣ ╟╣╣╬   ╣╣╣  ╣╣╣  ╟╣╣     ╣╣╣┌╣╣╜
+ ╬╬╬╜       ╬╬╣╣      ╙╝╣╣╬      ╙╣╣╣╗╖╓╗╣╣╣╜ ╟╣╣╬   ╣╣╣  ╣╣╣  ╟╣╣╦╓    ╣╣╣╣╣
+ ╙   ╓╦╖    ╬╬╣╣   ╓╗╗╖            ╙╝╣╣╣╣╝╜   ╘╝╝╜   ╝╝╝  ╝╝╝   ╙╣╣╣    ╟╣╣╣
+   ╩╬╬╬╬╬╬╦╦╬╬╣╣╗╣╣╣╣╣╣╣╝                                             ╫╣╣╣╣
+      ╙╬╬╬╬╬╬╬╣╣╣╣╣╣╝╜
+          ╙╬╬╬╣╣╣╜
+             ╙
+        
+ Version information:
+  ml-agents: 1.1.0,
+  ml-agents-envs: 1.1.0,
+  Communicator API: 1.5.0,
+  PyTorch: 2.1.2
+[WARNING] Training status file not found. Not all functions will resume properly.
+/Users/camilacepeda/Codigos/gangfight/training/benchmarks/train_timed.py:11: UserWarning: Cannot set number of intraop threads after parallel work has started or after set_num_threads call when using native parallel backend (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/ParallelNative.cpp:230.)
+  torch.set_num_threads(int(os.environ.get('GF_TORCH_THREADS', '1')))
+/Users/camilacepeda/Codigos/gangfight/training/benchmarks/train_timed.py:11: UserWarning: Cannot set number of intraop threads after parallel work has started or after set_num_threads call when using native parallel backend (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/ParallelNative.cpp:230.)
+  torch.set_num_threads(int(os.environ.get('GF_TORCH_THREADS', '1')))
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795653132.068006 3216480 fork_posix.cc:75] Other threads are currently calling into gRPC, skipping fork() handlers
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795653132.086723 3216478 fork_posix.cc:75] Other threads are currently calling into gRPC, skipping fork() handlers
+[INFO] Connected to Unity environment with package version 4.0.0 and communication version 1.5.0
+[INFO] Connected to Unity environment with package version 4.0.0 and communication version 1.5.0
+[INFO] Connected new brain: GangFightFighterV4?team=0
+[INFO] Connected new brain: GangFightFighterV4?team=0
+[INFO] Hyperparameters for behavior name GangFightFighterV4: 
+	trainer_type:	ppo
+	hyperparameters:	
+	  batch_size:	512
+	  buffer_size:	16384
+	  learning_rate:	0.0003
+	  beta:	0.005
+	  epsilon:	0.2
+	  lambd:	0.95
+	  num_epoch:	3
+	  shared_critic:	False
+	  learning_rate_schedule:	linear
+	  beta_schedule:	linear
+	  epsilon_schedule:	linear
+	checkpoint_interval:	100000
+	network_settings:	
+	  normalize:	False
+	  hidden_units:	512
+	  num_layers:	3
+	  vis_encode_type:	simple
+	  memory:	None
+	  goal_conditioning_type:	hyper
+	  deterministic:	False
+	reward_signals:	
+	  extrinsic:	
+	    gamma:	0.995
+	    strength:	1.0
+	    network_settings:	
+	      normalize:	False
+	      hidden_units:	128
+	      num_layers:	2
+	      vis_encode_type:	simple
+	      memory:	None
+	      goal_conditioning_type:	hyper
+	      deterministic:	False
+	init_path:	None
+	keep_checkpoints:	60
+	even_checkpoints:	False
+	max_steps:	5000000
+	time_horizon:	256
+	summary_freq:	10000
+	threaded:	False
+	self_play:	None
+	behavioral_cloning:	None
+[INFO] Resuming from /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4.
+[INFO] Resuming training from step 1343182.
+[INFO] GangFightFighterV4. Step: 1350000. Time Elapsed: 7.917 s. Mean Reward: -0.250. Std of Reward: 0.942. Training.
+[INFO] GangFightFighterV4. Step: 1360000. Time Elapsed: 17.298 s. Mean Reward: 0.167. Std of Reward: 0.898. Training.
+[INFO] GangFightFighterV4. Step: 1370000. Time Elapsed: 25.341 s. Mean Reward: 0.154. Std of Reward: 0.769. Training.
+[INFO] GangFightFighterV4. Step: 1380000. Time Elapsed: 35.095 s. Mean Reward: -0.278. Std of Reward: 0.803. Training.
+[INFO] GangFightFighterV4. Step: 1390000. Time Elapsed: 43.222 s. Mean Reward: -0.053. Std of Reward: 0.944. Training.
+[INFO] GangFightFighterV4. Step: 1400000. Time Elapsed: 53.312 s. Mean Reward: -0.154. Std of Reward: 0.863. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399976.onnx
+[INFO] GangFightFighterV4. Step: 1410000. Time Elapsed: 63.642 s. Mean Reward: 0.250. Std of Reward: 0.750. Training.
+[INFO] GangFightFighterV4. Step: 1420000. Time Elapsed: 72.271 s. Mean Reward: -0.200. Std of Reward: 0.748. Training.
+[INFO] GangFightFighterV4. Step: 1430000. Time Elapsed: 82.228 s. Mean Reward: 0.000. Std of Reward: 0.845. Training.
+[INFO] GangFightFighterV4. Step: 1440000. Time Elapsed: 90.844 s. Mean Reward: -0.048. Std of Reward: 0.950. Training.
+[INFO] GangFightFighterV4. Step: 1450000. Time Elapsed: 101.184 s. Mean Reward: -0.188. Std of Reward: 0.882. Training.
+[INFO] GangFightFighterV4. Step: 1460000. Time Elapsed: 111.416 s. Mean Reward: -0.333. Std of Reward: 0.745. Training.
+[INFO] GangFightFighterV4. Step: 1470000. Time Elapsed: 119.712 s. Mean Reward: -0.333. Std of Reward: 0.816. Training.
+[INFO] GangFightFighterV4. Step: 1480000. Time Elapsed: 129.710 s. Mean Reward: 0.000. Std of Reward: 0.935. Training.
+[INFO] GangFightFighterV4. Step: 1490000. Time Elapsed: 138.326 s. Mean Reward: 0.182. Std of Reward: 0.716. Training.
+[INFO] GangFightFighterV4. Step: 1500000. Time Elapsed: 149.313 s. Mean Reward: -0.444. Std of Reward: 0.762. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499870.onnx
+[INFO] GangFightFighterV4. Step: 1510000. Time Elapsed: 158.885 s. Mean Reward: -0.190. Std of Reward: 0.906. Training.
+[INFO] GangFightFighterV4. Step: 1520000. Time Elapsed: 167.515 s. Mean Reward: 0.077. Std of Reward: 0.917. Training.
+[INFO] GangFightFighterV4. Step: 1530000. Time Elapsed: 177.895 s. Mean Reward: 0.056. Std of Reward: 0.848. Training.
+[INFO] GangFightFighterV4. Step: 1540000. Time Elapsed: 186.360 s. Mean Reward: 0.000. Std of Reward: 0.775. Training.
+[INFO] GangFightFighterV4. Step: 1550000. Time Elapsed: 196.652 s. Mean Reward: -0.056. Std of Reward: 0.848. Training.
+[INFO] GangFightFighterV4. Step: 1560000. Time Elapsed: 207.065 s. Mean Reward: -0.062. Std of Reward: 0.899. Training.
+[INFO] GangFightFighterV4. Step: 1570000. Time Elapsed: 215.684 s. Mean Reward: -0.176. Std of Reward: 0.856. Training.
+[INFO] GangFightFighterV4. Step: 1580000. Time Elapsed: 226.091 s. Mean Reward: -0.083. Std of Reward: 0.862. Training.
+[INFO] GangFightFighterV4. Step: 1590000. Time Elapsed: 234.718 s. Mean Reward: -0.448. Std of Reward: 0.770. Training.
+[INFO] GangFightFighterV4. Step: 1600000. Time Elapsed: 244.403 s. Mean Reward: -0.133. Std of Reward: 0.957. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599921.onnx
+[INFO] GangFightFighterV4. Step: 1610000. Time Elapsed: 255.111 s. Mean Reward: -0.130. Std of Reward: 0.899. Training.
+[INFO] GangFightFighterV4. Step: 1620000. Time Elapsed: 263.636 s. Mean Reward: -0.471. Std of Reward: 0.776. Training.
+[INFO] GangFightFighterV4. Step: 1630000. Time Elapsed: 273.862 s. Mean Reward: 0.000. Std of Reward: 0.933. Training.
+[INFO] GangFightFighterV4. Step: 1640000. Time Elapsed: 282.670 s. Mean Reward: -0.133. Std of Reward: 0.884. Training.
+[INFO] GangFightFighterV4. Step: 1650000. Time Elapsed: 293.376 s. Mean Reward: -0.188. Std of Reward: 0.882. Training.
+[INFO] GangFightFighterV4. Step: 1660000. Time Elapsed: 303.490 s. Mean Reward: 0.357. Std of Reward: 0.811. Training.
+[INFO] GangFightFighterV4. Step: 1670000. Time Elapsed: 312.226 s. Mean Reward: 0.000. Std of Reward: 0.837. Training.
+[INFO] GangFightFighterV4. Step: 1680000. Time Elapsed: 322.989 s. Mean Reward: 0.125. Std of Reward: 0.857. Training.
+[INFO] GangFightFighterV4. Step: 1690000. Time Elapsed: 331.998 s. Mean Reward: -0.438. Std of Reward: 0.788. Training.
+[INFO] GangFightFighterV4. Step: 1700000. Time Elapsed: 342.001 s. Mean Reward: -0.250. Std of Reward: 0.924. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699925.onnx
+[INFO] GangFightFighterV4. Step: 1710000. Time Elapsed: 352.763 s. Mean Reward: 0.160. Std of Reward: 0.880. Training.
+[INFO] GangFightFighterV4. Step: 1720000. Time Elapsed: 361.750 s. Mean Reward: 0.000. Std of Reward: 0.845. Training.
+[INFO] GangFightFighterV4. Step: 1730000. Time Elapsed: 372.033 s. Mean Reward: -0.143. Std of Reward: 0.915. Training.
+[INFO] GangFightFighterV4. Step: 1740000. Time Elapsed: 382.943 s. Mean Reward: -0.500. Std of Reward: 0.791. Training.
+[INFO] GangFightFighterV4. Step: 1750000. Time Elapsed: 391.815 s. Mean Reward: 0.294. Std of Reward: 0.824. Training.
+[INFO] GangFightFighterV4. Step: 1760000. Time Elapsed: 402.363 s. Mean Reward: 0.143. Std of Reward: 0.833. Training.
+[INFO] GangFightFighterV4. Step: 1770000. Time Elapsed: 410.969 s. Mean Reward: -0.176. Std of Reward: 0.856. Training.
+[INFO] GangFightFighterV4. Step: 1780000. Time Elapsed: 421.502 s. Mean Reward: -0.053. Std of Reward: 0.887. Training.
+[INFO] GangFightFighterV4. Step: 1790000. Time Elapsed: 432.350 s. Mean Reward: -0.083. Std of Reward: 0.862. Training.
+[INFO] GangFightFighterV4. Step: 1800000. Time Elapsed: 440.494 s. Mean Reward: 0.000. Std of Reward: 0.791. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799858.onnx
+[INFO] GangFightFighterV4. Step: 1810000. Time Elapsed: 451.302 s. Mean Reward: -0.286. Std of Reward: 0.825. Training.
+[INFO] GangFightFighterV4. Step: 1820000. Time Elapsed: 460.261 s. Mean Reward: -0.111. Std of Reward: 0.936. Training.
+[INFO] GangFightFighterV4. Step: 1830000. Time Elapsed: 471.270 s. Mean Reward: -0.118. Std of Reward: 0.900. Training.
+[INFO] GangFightFighterV4. Step: 1840000. Time Elapsed: 481.394 s. Mean Reward: 0.000. Std of Reward: 0.926. Training.
+[INFO] GangFightFighterV4. Step: 1850000. Time Elapsed: 490.527 s. Mean Reward: -0.263. Std of Reward: 0.909. Training.
+[INFO] GangFightFighterV4. Step: 1860000. Time Elapsed: 501.198 s. Mean Reward: 0.111. Std of Reward: 0.875. Training.
+[INFO] GangFightFighterV4. Step: 1870000. Time Elapsed: 509.987 s. Mean Reward: 0.125. Std of Reward: 0.927. Training.
+[INFO] GangFightFighterV4. Step: 1880000. Time Elapsed: 520.621 s. Mean Reward: 0.133. Std of Reward: 0.884. Training.
+[INFO] GangFightFighterV4. Step: 1890000. Time Elapsed: 531.467 s. Mean Reward: 0.000. Std of Reward: 0.837. Training.
+[INFO] GangFightFighterV4. Step: 1900000. Time Elapsed: 540.141 s. Mean Reward: 0.000. Std of Reward: 0.894. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899829.onnx
+[INFO] GangFightFighterV4. Step: 1910000. Time Elapsed: 550.935 s. Mean Reward: -0.176. Std of Reward: 0.856. Training.
+[INFO] GangFightFighterV4. Step: 1920000. Time Elapsed: 559.761 s. Mean Reward: 0.158. Std of Reward: 0.874. Training.
+[INFO] GangFightFighterV4. Step: 1930000. Time Elapsed: 570.265 s. Mean Reward: -0.267. Std of Reward: 0.854. Training.
+[INFO] GangFightFighterV4. Step: 1940000. Time Elapsed: 580.671 s. Mean Reward: 0.067. Std of Reward: 0.854. Training.
+[INFO] GangFightFighterV4. Step: 1950000. Time Elapsed: 589.952 s. Mean Reward: -0.150. Std of Reward: 0.910. Training.
+[INFO] GangFightFighterV4. Step: 1960000. Time Elapsed: 600.228 s. Mean Reward: 0.000. Std of Reward: 0.816. Training.
+[INFO] GangFightFighterV4. Step: 1970000. Time Elapsed: 609.332 s. Mean Reward: -0.286. Std of Reward: 0.881. Training.
+[INFO] GangFightFighterV4. Step: 1980000. Time Elapsed: 619.791 s. Mean Reward: -0.048. Std of Reward: 0.898. Training.
+[INFO] GangFightFighterV4. Step: 1990000. Time Elapsed: 630.638 s. Mean Reward: 0.312. Std of Reward: 0.845. Training.
+[INFO] GangFightFighterV4. Step: 2000000. Time Elapsed: 639.496 s. Mean Reward: -0.118. Std of Reward: 0.832. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999831.onnx
+[INFO] GangFightFighterV4. Step: 2010000. Time Elapsed: 649.950 s. Mean Reward: 0.130. Std of Reward: 0.947. Training.
+[INFO] GangFightFighterV4. Step: 2020000. Time Elapsed: 659.414 s. Mean Reward: -0.294. Std of Reward: 0.824. Training.
+[INFO] GangFightFighterV4. Step: 2030000. Time Elapsed: 669.805 s. Mean Reward: 0.000. Std of Reward: 0.926. Training.
+[INFO] GangFightFighterV4. Step: 2040000. Time Elapsed: 680.102 s. Mean Reward: 0.357. Std of Reward: 0.811. Training.
+[INFO] GangFightFighterV4. Step: 2050000. Time Elapsed: 689.329 s. Mean Reward: -0.130. Std of Reward: 0.899. Training.
+[INFO] GangFightFighterV4. Step: 2060000. Time Elapsed: 700.160 s. Mean Reward: 0.059. Std of Reward: 0.872. Training.
+[INFO] GangFightFighterV4. Step: 2070000. Time Elapsed: 709.741 s. Mean Reward: 0.190. Std of Reward: 0.957. Training.
+[INFO] GangFightFighterV4. Step: 2080000. Time Elapsed: 720.476 s. Mean Reward: -0.292. Std of Reward: 0.889. Training.
+[INFO] GangFightFighterV4. Step: 2090000. Time Elapsed: 731.375 s. Mean Reward: 0.000. Std of Reward: 0.926. Training.
+[INFO] GangFightFighterV4. Step: 2100000. Time Elapsed: 740.855 s. Mean Reward: 0.500. Std of Reward: 0.627. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099964.onnx
+[INFO] GangFightFighterV4. Step: 2110000. Time Elapsed: 752.141 s. Mean Reward: -0.040. Std of Reward: 0.916. Training.
+[INFO] GangFightFighterV4. Step: 2120000. Time Elapsed: 762.957 s. Mean Reward: 0.000. Std of Reward: 0.918. Training.
+[INFO] GangFightFighterV4. Step: 2130000. Time Elapsed: 772.566 s. Mean Reward: -0.200. Std of Reward: 0.980. Training.
+[INFO] GangFightFighterV4. Step: 2140000. Time Elapsed: 783.294 s. Mean Reward: 0.429. Std of Reward: 0.728. Training.
+[INFO] GangFightFighterV4. Step: 2150000. Time Elapsed: 792.744 s. Mean Reward: -0.231. Std of Reward: 0.890. Training.
+[INFO] GangFightFighterV4. Step: 2160000. Time Elapsed: 804.012 s. Mean Reward: -0.077. Std of Reward: 0.917. Training.
+[INFO] GangFightFighterV4. Step: 2170000. Time Elapsed: 815.269 s. Mean Reward: 0.286. Std of Reward: 0.881. Training.
+[INFO] GangFightFighterV4. Step: 2180000. Time Elapsed: 825.416 s. Mean Reward: 0.143. Std of Reward: 0.833. Training.
+[INFO] GangFightFighterV4. Step: 2190000. Time Elapsed: 836.578 s. Mean Reward: -0.190. Std of Reward: 0.852. Training.
+[INFO] GangFightFighterV4. Step: 2200000. Time Elapsed: 846.477 s. Mean Reward: -0.200. Std of Reward: 0.909. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199915.onnx
+[INFO] GangFightFighterV4. Step: 2210000. Time Elapsed: 857.370 s. Mean Reward: 0.111. Std of Reward: 0.875. Training.
+[INFO] GangFightFighterV4. Step: 2220000. Time Elapsed: 868.303 s. Mean Reward: 0.000. Std of Reward: 0.816. Training.
+[INFO] GangFightFighterV4. Step: 2230000. Time Elapsed: 877.882 s. Mean Reward: -0.083. Std of Reward: 0.909. Training.
+[INFO] GangFightFighterV4. Step: 2240000. Time Elapsed: 889.202 s. Mean Reward: 0.211. Std of Reward: 0.893. Training.
+[INFO] GangFightFighterV4. Step: 2250000. Time Elapsed: 899.510 s. Mean Reward: 0.294. Std of Reward: 0.824. Training.
+[INFO] GangFightFighterV4. Step: 2260000. Time Elapsed: 910.342 s. Mean Reward: 0.050. Std of Reward: 0.921. Training.
+[INFO] GangFightFighterV4. Step: 2270000. Time Elapsed: 921.387 s. Mean Reward: -0.286. Std of Reward: 0.795. Training.
+[INFO] GangFightFighterV4. Step: 2280000. Time Elapsed: 931.496 s. Mean Reward: 0.000. Std of Reward: 0.913. Training.
+[INFO] GangFightFighterV4. Step: 2290000. Time Elapsed: 943.119 s. Mean Reward: -0.308. Std of Reward: 0.910. Training.
+[INFO] GangFightFighterV4. Step: 2300000. Time Elapsed: 952.149 s. Mean Reward: 0.083. Std of Reward: 0.909. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299870.onnx
+[INFO] GangFightFighterV4. Step: 2310000. Time Elapsed: 964.054 s. Mean Reward: 0.316. Std of Reward: 0.862. Training.
+[INFO] GangFightFighterV4. Step: 2320000. Time Elapsed: 974.994 s. Mean Reward: 0.050. Std of Reward: 0.921. Training.
+[INFO] GangFightFighterV4. Step: 2330000. Time Elapsed: 983.976 s. Mean Reward: 0.250. Std of Reward: 0.878. Training.
+[INFO] GangFightFighterV4. Step: 2340000. Time Elapsed: 995.021 s. Mean Reward: 0.267. Std of Reward: 0.929. Training.
+[INFO] GangFightFighterV4. Step: 2350000. Time Elapsed: 1004.734 s. Mean Reward: 0.000. Std of Reward: 0.905. Training.
+[INFO] GangFightFighterV4. Step: 2360000. Time Elapsed: 1015.751 s. Mean Reward: 0.045. Std of Reward: 0.928. Training.
+[INFO] GangFightFighterV4. Step: 2370000. Time Elapsed: 1027.112 s. Mean Reward: 0.308. Std of Reward: 0.821. Training.
+[INFO] GangFightFighterV4. Step: 2380000. Time Elapsed: 1037.286 s. Mean Reward: -0.118. Std of Reward: 0.900. Training.
+[INFO] GangFightFighterV4. Step: 2390000. Time Elapsed: 1048.900 s. Mean Reward: 0.158. Std of Reward: 0.933. Training.
+[INFO] GangFightFighterV4. Step: 2400000. Time Elapsed: 1058.418 s. Mean Reward: 0.444. Std of Reward: 0.685. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2399911.onnx
+[INFO] GangFightFighterV4. Step: 2410000. Time Elapsed: 1069.564 s. Mean Reward: 0.059. Std of Reward: 0.937. Training.
+[INFO] GangFightFighterV4. Step: 2420000. Time Elapsed: 1080.929 s. Mean Reward: 0.318. Std of Reward: 0.873. Training.
+[INFO] GangFightFighterV4. Step: 2430000. Time Elapsed: 1090.582 s. Mean Reward: 0.321. Std of Reward: 0.847. Training.
+[INFO] GangFightFighterV4. Step: 2440000. Time Elapsed: 1101.874 s. Mean Reward: 0.235. Std of Reward: 0.876. Training.
+[INFO] GangFightFighterV4. Step: 2450000. Time Elapsed: 1111.352 s. Mean Reward: 0.375. Std of Reward: 0.857. Training.
+[INFO] GangFightFighterV4. Step: 2460000. Time Elapsed: 1122.785 s. Mean Reward: 0.174. Std of Reward: 0.816. Training.
+[INFO] GangFightFighterV4. Step: 2470000. Time Elapsed: 1134.142 s. Mean Reward: 0.050. Std of Reward: 0.921. Training.
+[INFO] GangFightFighterV4. Step: 2480000. Time Elapsed: 1144.337 s. Mean Reward: 0.071. Std of Reward: 0.961. Training.
+[INFO] GangFightFighterV4. Step: 2490000. Time Elapsed: 1155.375 s. Mean Reward: 0.125. Std of Reward: 0.881. Training.
+[INFO] GangFightFighterV4. Step: 2500000. Time Elapsed: 1166.927 s. Mean Reward: 0.560. Std of Reward: 0.753. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2499801.onnx
+[INFO] GangFightFighterV4. Step: 2510000. Time Elapsed: 1176.989 s. Mean Reward: 0.273. Std of Reward: 0.862. Training.
+[INFO] GangFightFighterV4. Step: 2520000. Time Elapsed: 1188.451 s. Mean Reward: -0.056. Std of Reward: 0.970. Training.
+[INFO] GangFightFighterV4. Step: 2530000. Time Elapsed: 1197.787 s. Mean Reward: 0.323. Std of Reward: 0.857. Training.
+[INFO] GangFightFighterV4. Step: 2540000. Time Elapsed: 1209.796 s. Mean Reward: 0.000. Std of Reward: 0.980. Training.
+[INFO] GangFightFighterV4. Step: 2550000. Time Elapsed: 1221.324 s. Mean Reward: 0.308. Std of Reward: 0.910. Training.
+[INFO] GangFightFighterV4. Step: 2560000. Time Elapsed: 1230.768 s. Mean Reward: 0.278. Std of Reward: 0.931. Training.
+[INFO] GangFightFighterV4. Step: 2570000. Time Elapsed: 1242.221 s. Mean Reward: 0.000. Std of Reward: 0.953. Training.
+[INFO] GangFightFighterV4. Step: 2580000. Time Elapsed: 1252.643 s. Mean Reward: 0.318. Std of Reward: 0.873. Training.
+[INFO] GangFightFighterV4. Step: 2590000. Time Elapsed: 1264.191 s. Mean Reward: 0.067. Std of Reward: 0.854. Training.
+[INFO] GangFightFighterV4. Step: 2600000. Time Elapsed: 1274.809 s. Mean Reward: 0.179. Std of Reward: 0.928. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2599855.onnx
+[INFO] GangFightFighterV4. Step: 2610000. Time Elapsed: 1284.565 s. Mean Reward: 0.133. Std of Reward: 0.884. Training.
+[INFO] GangFightFighterV4. Step: 2620000. Time Elapsed: 1295.858 s. Mean Reward: 0.094. Std of Reward: 0.947. Training.
+[INFO] GangFightFighterV4. Step: 2630000. Time Elapsed: 1306.554 s. Mean Reward: 0.409. Std of Reward: 0.887. Training.
+[INFO] GangFightFighterV4. Step: 2640000. Time Elapsed: 1317.717 s. Mean Reward: 0.053. Std of Reward: 0.887. Training.
+[INFO] GangFightFighterV4. Step: 2650000. Time Elapsed: 1328.784 s. Mean Reward: 0.263. Std of Reward: 0.937. Training.
+[INFO] GangFightFighterV4. Step: 2660000. Time Elapsed: 1339.124 s. Mean Reward: 0.636. Std of Reward: 0.643. Training.
+[INFO] GangFightFighterV4. Step: 2670000. Time Elapsed: 1350.448 s. Mean Reward: 0.391. Std of Reward: 0.872. Training.
+[INFO] GangFightFighterV4. Step: 2680000. Time Elapsed: 1360.584 s. Mean Reward: 0.333. Std of Reward: 0.943. Training.
+[INFO] GangFightFighterV4. Step: 2690000. Time Elapsed: 1371.780 s. Mean Reward: 0.185. Std of Reward: 0.944. Training.
+[INFO] GangFightFighterV4. Step: 2700000. Time Elapsed: 1382.580 s. Mean Reward: 0.316. Std of Reward: 0.921. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2699955.onnx
+[INFO] GangFightFighterV4. Step: 2710000. Time Elapsed: 1392.377 s. Mean Reward: 0.259. Std of Reward: 0.886. Training.
+[INFO] GangFightFighterV4. Step: 2720000. Time Elapsed: 1403.890 s. Mean Reward: 0.393. Std of Reward: 0.859. Training.
+[INFO] GangFightFighterV4. Step: 2730000. Time Elapsed: 1414.381 s. Mean Reward: 0.182. Std of Reward: 0.936. Training.
+[INFO] GangFightFighterV4. Step: 2740000. Time Elapsed: 1425.915 s. Mean Reward: 0.351. Std of Reward: 0.877. Training.
+[INFO] GangFightFighterV4. Step: 2750000. Time Elapsed: 1438.399 s. Mean Reward: 0.292. Std of Reward: 0.889. Training.
+[INFO] GangFightFighterV4. Step: 2760000. Time Elapsed: 1448.705 s. Mean Reward: 0.226. Std of Reward: 0.940. Training.
+[INFO] GangFightFighterV4. Step: 2770000. Time Elapsed: 1460.651 s. Mean Reward: 0.222. Std of Reward: 0.956. Training.
+[INFO] GangFightFighterV4. Step: 2780000. Time Elapsed: 1473.357 s. Mean Reward: 0.440. Std of Reward: 0.804. Training.
+[INFO] GangFightFighterV4. Step: 2790000. Time Elapsed: 1484.976 s. Mean Reward: 0.400. Std of Reward: 0.917. Training.
+[INFO] GangFightFighterV4. Step: 2800000. Time Elapsed: 1497.348 s. Mean Reward: 0.333. Std of Reward: 0.943. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2799906.onnx
+[INFO] GangFightFighterV4. Step: 2810000. Time Elapsed: 1507.269 s. Mean Reward: 0.417. Std of Reward: 0.862. Training.
+[INFO] GangFightFighterV4. Step: 2820000. Time Elapsed: 1518.909 s. Mean Reward: 0.538. Std of Reward: 0.746. Training.
+[INFO] GangFightFighterV4. Step: 2830000. Time Elapsed: 1530.694 s. Mean Reward: 0.458. Std of Reward: 0.815. Training.
+[INFO] GangFightFighterV4. Step: 2840000. Time Elapsed: 1540.192 s. Mean Reward: 0.250. Std of Reward: 0.911. Training.
+[INFO] GangFightFighterV4. Step: 2850000. Time Elapsed: 1551.799 s. Mean Reward: 0.696. Std of Reward: 0.621. Training.
+[INFO] GangFightFighterV4. Step: 2860000. Time Elapsed: 1561.650 s. Mean Reward: 0.393. Std of Reward: 0.817. Training.
+[INFO] GangFightFighterV4. Step: 2870000. Time Elapsed: 1573.081 s. Mean Reward: 0.200. Std of Reward: 0.980. Training.
+[INFO] GangFightFighterV4. Step: 2880000. Time Elapsed: 1585.037 s. Mean Reward: 0.417. Std of Reward: 0.862. Training.
+[INFO] GangFightFighterV4. Step: 2890000. Time Elapsed: 1594.803 s. Mean Reward: 0.240. Std of Reward: 0.907. Training.
+[INFO] GangFightFighterV4. Step: 2900000. Time Elapsed: 1606.334 s. Mean Reward: 0.400. Std of Reward: 0.917. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2899825.onnx
+[INFO] GangFightFighterV4. Step: 2910000. Time Elapsed: 1616.536 s. Mean Reward: 0.370. Std of Reward: 0.909. Training.
+[INFO] GangFightFighterV4. Step: 2920000. Time Elapsed: 1627.774 s. Mean Reward: 0.533. Std of Reward: 0.806. Training.
+[INFO] GangFightFighterV4. Step: 2930000. Time Elapsed: 1639.530 s. Mean Reward: 0.214. Std of Reward: 0.939. Training.
+[INFO] GangFightFighterV4. Step: 2940000. Time Elapsed: 1649.668 s. Mean Reward: 0.576. Std of Reward: 0.780. Training.
+[INFO] GangFightFighterV4. Step: 2950000. Time Elapsed: 1661.175 s. Mean Reward: 0.317. Std of Reward: 0.922. Training.
+[INFO] GangFightFighterV4. Step: 2960000. Time Elapsed: 1670.889 s. Mean Reward: 0.500. Std of Reward: 0.849. Training.
+[INFO] GangFightFighterV4. Step: 2970000. Time Elapsed: 1682.399 s. Mean Reward: 0.433. Std of Reward: 0.883. Training.
+[INFO] GangFightFighterV4. Step: 2980000. Time Elapsed: 1695.692 s. Mean Reward: 0.500. Std of Reward: 0.833. Training.
+[INFO] GangFightFighterV4. Step: 2990000. Time Elapsed: 1710.791 s. Mean Reward: 0.455. Std of Reward: 0.891. Training.
+[INFO] GangFightFighterV4. Step: 3000000. Time Elapsed: 1735.985 s. Mean Reward: 0.400. Std of Reward: 0.800. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2999878.onnx
+[INFO] GangFightFighterV4. Step: 3010000. Time Elapsed: 1760.899 s. Mean Reward: 0.361. Std of Reward: 0.887. Training.
+[INFO] GangFightFighterV4. Step: 3020000. Time Elapsed: 1786.181 s. Mean Reward: 0.417. Std of Reward: 0.862. Training.
+[INFO] GangFightFighterV4. Step: 3030000. Time Elapsed: 1798.184 s. Mean Reward: 0.367. Std of Reward: 0.912. Training.
+[INFO] GangFightFighterV4. Step: 3040000. Time Elapsed: 1808.061 s. Mean Reward: 0.438. Std of Reward: 0.864. Training.
+[INFO] GangFightFighterV4. Step: 3050000. Time Elapsed: 1819.345 s. Mean Reward: 0.462. Std of Reward: 0.873. Training.
+[INFO] GangFightFighterV4. Step: 3060000. Time Elapsed: 1830.834 s. Mean Reward: 0.286. Std of Reward: 0.958. Training.
+[INFO] GangFightFighterV4. Step: 3070000. Time Elapsed: 1840.823 s. Mean Reward: 0.457. Std of Reward: 0.873. Training.
+[INFO] GangFightFighterV4. Step: 3080000. Time Elapsed: 1852.339 s. Mean Reward: 0.405. Std of Reward: 0.884. Training.
+[INFO] GangFightFighterV4. Step: 3090000. Time Elapsed: 1862.000 s. Mean Reward: 0.586. Std of Reward: 0.766. Training.
+[INFO] GangFightFighterV4. Step: 3100000. Time Elapsed: 1873.351 s. Mean Reward: 0.444. Std of Reward: 0.896. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3099966.onnx
+[INFO] GangFightFighterV4. Step: 3110000. Time Elapsed: 1885.222 s. Mean Reward: 0.357. Std of Reward: 0.934. Training.
+[INFO] GangFightFighterV4. Step: 3120000. Time Elapsed: 1894.220 s. Mean Reward: 0.324. Std of Reward: 0.931. Training.
+[INFO] GangFightFighterV4. Step: 3130000. Time Elapsed: 1906.071 s. Mean Reward: 0.560. Std of Reward: 0.753. Training.
+[INFO] GangFightFighterV4. Step: 3140000. Time Elapsed: 1915.557 s. Mean Reward: 0.444. Std of Reward: 0.762. Training.
+[INFO] GangFightFighterV4. Step: 3150000. Time Elapsed: 1927.319 s. Mean Reward: 0.595. Std of Reward: 0.752. Training.
+[INFO] GangFightFighterV4. Step: 3160000. Time Elapsed: 1939.282 s. Mean Reward: 0.409. Std of Reward: 0.887. Training.
+[INFO] GangFightFighterV4. Step: 3170000. Time Elapsed: 1948.882 s. Mean Reward: 0.676. Std of Reward: 0.674. Training.
+[INFO] GangFightFighterV4. Step: 3180000. Time Elapsed: 1959.903 s. Mean Reward: 0.550. Std of Reward: 0.805. Training.
+[INFO] GangFightFighterV4. Step: 3190000. Time Elapsed: 1969.806 s. Mean Reward: 0.333. Std of Reward: 0.913. Training.
+[INFO] GangFightFighterV4. Step: 3200000. Time Elapsed: 1982.038 s. Mean Reward: 0.458. Std of Reward: 0.865. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3199998.onnx
+[INFO] GangFightFighterV4. Step: 3210000. Time Elapsed: 1993.552 s. Mean Reward: 0.375. Std of Reward: 0.893. Training.
+[INFO] GangFightFighterV4. Step: 3220000. Time Elapsed: 2003.964 s. Mean Reward: 0.538. Std of Reward: 0.843. Training.
+[INFO] GangFightFighterV4. Step: 3230000. Time Elapsed: 2015.281 s. Mean Reward: 0.405. Std of Reward: 0.853. Training.
+[INFO] GangFightFighterV4. Step: 3240000. Time Elapsed: 2025.287 s. Mean Reward: 0.200. Std of Reward: 0.980. Training.
+[INFO] GangFightFighterV4. Step: 3250000. Time Elapsed: 2036.740 s. Mean Reward: 0.542. Std of Reward: 0.763. Training.
+[INFO] GangFightFighterV4. Step: 3260000. Time Elapsed: 2049.059 s. Mean Reward: 0.412. Std of Reward: 0.844. Training.
+[INFO] GangFightFighterV4. Step: 3270000. Time Elapsed: 2059.168 s. Mean Reward: 0.410. Std of Reward: 0.869. Training.
+[INFO] GangFightFighterV4. Step: 3280000. Time Elapsed: 2071.149 s. Mean Reward: 0.679. Std of Reward: 0.710. Training.
+[INFO] GangFightFighterV4. Step: 3290000. Time Elapsed: 2080.776 s. Mean Reward: 0.583. Std of Reward: 0.759. Training.
+[INFO] GangFightFighterV4. Step: 3300000. Time Elapsed: 2092.512 s. Mean Reward: 0.562. Std of Reward: 0.827. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3299991.onnx
+[INFO] GangFightFighterV4. Step: 3310000. Time Elapsed: 2104.500 s. Mean Reward: 0.615. Std of Reward: 0.772. Training.
+[INFO] GangFightFighterV4. Step: 3320000. Time Elapsed: 2114.123 s. Mean Reward: 0.649. Std of Reward: 0.706. Training.
+[INFO] GangFightFighterV4. Step: 3330000. Time Elapsed: 2125.755 s. Mean Reward: 0.371. Std of Reward: 0.897. Training.
+[INFO] GangFightFighterV4. Step: 3340000. Time Elapsed: 2137.256 s. Mean Reward: 0.444. Std of Reward: 0.864. Training.
+[INFO] GangFightFighterV4. Step: 3350000. Time Elapsed: 2146.961 s. Mean Reward: 0.469. Std of Reward: 0.865. Training.
+[INFO] GangFightFighterV4. Step: 3360000. Time Elapsed: 2158.779 s. Mean Reward: 0.250. Std of Reward: 0.935. Training.
+[INFO] GangFightFighterV4. Step: 3370000. Time Elapsed: 2168.553 s. Mean Reward: 0.750. Std of Reward: 0.616. Training.
+[INFO] GangFightFighterV4. Step: 3380000. Time Elapsed: 2179.802 s. Mean Reward: 0.758. Std of Reward: 0.653. Training.
+[INFO] GangFightFighterV4. Step: 3390000. Time Elapsed: 2191.831 s. Mean Reward: 0.172. Std of Reward: 0.912. Training.
+[INFO] GangFightFighterV4. Step: 3400000. Time Elapsed: 2201.411 s. Mean Reward: 0.400. Std of Reward: 0.889. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3399887.onnx
+[INFO] GangFightFighterV4. Step: 3410000. Time Elapsed: 2213.258 s. Mean Reward: 0.528. Std of Reward: 0.833. Training.
+[INFO] GangFightFighterV4. Step: 3420000. Time Elapsed: 2223.241 s. Mean Reward: 0.367. Std of Reward: 0.912. Training.
+[INFO] GangFightFighterV4. Step: 3430000. Time Elapsed: 2234.576 s. Mean Reward: 0.694. Std of Reward: 0.659. Training.
+[INFO] GangFightFighterV4. Step: 3440000. Time Elapsed: 2246.523 s. Mean Reward: 0.462. Std of Reward: 0.843. Training.
+[INFO] GangFightFighterV4. Step: 3450000. Time Elapsed: 2256.344 s. Mean Reward: 0.636. Std of Reward: 0.731. Training.
+[INFO] GangFightFighterV4. Step: 3460000. Time Elapsed: 2268.370 s. Mean Reward: 0.750. Std of Reward: 0.634. Training.
+[INFO] GangFightFighterV4. Step: 3470000. Time Elapsed: 2278.608 s. Mean Reward: 0.297. Std of Reward: 0.926. Training.
+[INFO] GangFightFighterV4. Step: 3480000. Time Elapsed: 2289.675 s. Mean Reward: 0.444. Std of Reward: 0.864. Training.
+[INFO] GangFightFighterV4. Step: 3490000. Time Elapsed: 2301.726 s. Mean Reward: 0.571. Std of Reward: 0.821. Training.
+[INFO] GangFightFighterV4. Step: 3500000. Time Elapsed: 2311.801 s. Mean Reward: 0.684. Std of Reward: 0.729. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3499992.onnx
+[INFO] GangFightFighterV4. Step: 3510000. Time Elapsed: 2323.714 s. Mean Reward: 0.582. Std of Reward: 0.802. Training.
+[INFO] GangFightFighterV4. Step: 3520000. Time Elapsed: 2333.301 s. Mean Reward: 0.769. Std of Reward: 0.639. Training.
+[INFO] GangFightFighterV4. Step: 3530000. Time Elapsed: 2344.522 s. Mean Reward: 0.463. Std of Reward: 0.829. Training.
+[INFO] GangFightFighterV4. Step: 3540000. Time Elapsed: 2356.327 s. Mean Reward: 0.292. Std of Reward: 0.957. Training.
+[INFO] GangFightFighterV4. Step: 3550000. Time Elapsed: 2366.637 s. Mean Reward: 0.587. Std of Reward: 0.796. Training.
+[INFO] GangFightFighterV4. Step: 3560000. Time Elapsed: 2377.684 s. Mean Reward: 0.675. Std of Reward: 0.685. Training.
+[INFO] GangFightFighterV4. Step: 3570000. Time Elapsed: 2387.652 s. Mean Reward: 0.387. Std of Reward: 0.904. Training.
+[INFO] GangFightFighterV4. Step: 3580000. Time Elapsed: 2399.737 s. Mean Reward: 0.512. Std of Reward: 0.830. Training.
+[INFO] GangFightFighterV4. Step: 3590000. Time Elapsed: 2410.850 s. Mean Reward: 0.632. Std of Reward: 0.741. Training.
+[INFO] GangFightFighterV4. Step: 3600000. Time Elapsed: 2421.433 s. Mean Reward: 0.537. Std of Reward: 0.829. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3599814.onnx
+[INFO] GangFightFighterV4. Step: 3610000. Time Elapsed: 2432.907 s. Mean Reward: 0.786. Std of Reward: 0.558. Training.
+[INFO] GangFightFighterV4. Step: 3620000. Time Elapsed: 2443.274 s. Mean Reward: 0.556. Std of Reward: 0.804. Training.
+[INFO] GangFightFighterV4. Step: 3630000. Time Elapsed: 2454.697 s. Mean Reward: 0.621. Std of Reward: 0.762. Training.
+[INFO] GangFightFighterV4. Step: 3640000. Time Elapsed: 2466.049 s. Mean Reward: 0.451. Std of Reward: 0.870. Training.
+[INFO] GangFightFighterV4. Step: 3650000. Time Elapsed: 2476.571 s. Mean Reward: 0.590. Std of Reward: 0.797. Training.
+[INFO] GangFightFighterV4. Step: 3660000. Time Elapsed: 2487.668 s. Mean Reward: 0.611. Std of Reward: 0.792. Training.
+[INFO] GangFightFighterV4. Step: 3670000. Time Elapsed: 2499.664 s. Mean Reward: 0.688. Std of Reward: 0.682. Training.
+[INFO] GangFightFighterV4. Step: 3680000. Time Elapsed: 2510.095 s. Mean Reward: 0.706. Std of Reward: 0.666. Training.
+[INFO] GangFightFighterV4. Step: 3690000. Time Elapsed: 2522.066 s. Mean Reward: 0.684. Std of Reward: 0.729. Training.
+[INFO] GangFightFighterV4. Step: 3700000. Time Elapsed: 2532.001 s. Mean Reward: 0.477. Std of Reward: 0.866. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3699954.onnx
+[INFO] GangFightFighterV4. Step: 3710000. Time Elapsed: 2543.211 s. Mean Reward: 0.667. Std of Reward: 0.745. Training.
+[INFO] GangFightFighterV4. Step: 3720000. Time Elapsed: 2554.742 s. Mean Reward: 0.829. Std of Reward: 0.506. Training.
+[INFO] GangFightFighterV4. Step: 3730000. Time Elapsed: 2564.809 s. Mean Reward: 0.543. Std of Reward: 0.805. Training.
+[INFO] GangFightFighterV4. Step: 3740000. Time Elapsed: 2576.374 s. Mean Reward: 0.581. Std of Reward: 0.814. Training.
+[INFO] GangFightFighterV4. Step: 3750000. Time Elapsed: 2586.558 s. Mean Reward: 0.660. Std of Reward: 0.738. Training.
+[INFO] GangFightFighterV4. Step: 3760000. Time Elapsed: 2598.311 s. Mean Reward: 0.814. Std of Reward: 0.581. Training.
+[INFO] GangFightFighterV4. Step: 3770000. Time Elapsed: 2610.295 s. Mean Reward: 0.800. Std of Reward: 0.576. Training.
+[INFO] GangFightFighterV4. Step: 3780000. Time Elapsed: 2620.256 s. Mean Reward: 0.673. Std of Reward: 0.711. Training.
+[INFO] GangFightFighterV4. Step: 3790000. Time Elapsed: 2632.296 s. Mean Reward: 0.432. Std of Reward: 0.889. Training.
+[INFO] GangFightFighterV4. Step: 3800000. Time Elapsed: 2641.908 s. Mean Reward: 0.632. Std of Reward: 0.775. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3799911.onnx
+[INFO] GangFightFighterV4. Step: 3810000. Time Elapsed: 2653.109 s. Mean Reward: 0.600. Std of Reward: 0.800. Training.
+[INFO] GangFightFighterV4. Step: 3820000. Time Elapsed: 2665.594 s. Mean Reward: 0.591. Std of Reward: 0.778. Training.
+[INFO] GangFightFighterV4. Step: 3830000. Time Elapsed: 2675.111 s. Mean Reward: 0.641. Std of Reward: 0.733. Training.
+[INFO] GangFightFighterV4. Step: 3840000. Time Elapsed: 2686.978 s. Mean Reward: 0.556. Std of Reward: 0.831. Training.
+[INFO] GangFightFighterV4. Step: 3850000. Time Elapsed: 2697.214 s. Mean Reward: 0.639. Std of Reward: 0.751. Training.
+[INFO] GangFightFighterV4. Step: 3860000. Time Elapsed: 2709.624 s. Mean Reward: 0.633. Std of Reward: 0.752. Training.
+[INFO] GangFightFighterV4. Step: 3870000. Time Elapsed: 2720.962 s. Mean Reward: 0.512. Std of Reward: 0.830. Training.
+[INFO] GangFightFighterV4. Step: 3880000. Time Elapsed: 2731.408 s. Mean Reward: 0.452. Std of Reward: 0.878. Training.
+[INFO] GangFightFighterV4. Step: 3890000. Time Elapsed: 2742.819 s. Mean Reward: 0.536. Std of Reward: 0.731. Training.
+[INFO] GangFightFighterV4. Step: 3900000. Time Elapsed: 2753.192 s. Mean Reward: 0.510. Std of Reward: 0.849. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3899800.onnx
+[INFO] GangFightFighterV4. Step: 3910000. Time Elapsed: 2764.894 s. Mean Reward: 0.233. Std of Reward: 0.920. Training.
+[INFO] GangFightFighterV4. Step: 3920000. Time Elapsed: 2776.617 s. Mean Reward: 0.711. Std of Reward: 0.687. Training.
+[INFO] GangFightFighterV4. Step: 3930000. Time Elapsed: 2787.189 s. Mean Reward: 0.703. Std of Reward: 0.692. Training.
+[INFO] GangFightFighterV4. Step: 3940000. Time Elapsed: 2798.603 s. Mean Reward: 0.677. Std of Reward: 0.690. Training.
+[INFO] GangFightFighterV4. Step: 3950000. Time Elapsed: 2808.364 s. Mean Reward: 0.694. Std of Reward: 0.700. Training.
+[INFO] GangFightFighterV4. Step: 3960000. Time Elapsed: 2820.560 s. Mean Reward: 0.744. Std of Reward: 0.650. Training.
+[INFO] GangFightFighterV4. Step: 3970000. Time Elapsed: 2832.340 s. Mean Reward: 0.842. Std of Reward: 0.539. Training.
+[INFO] GangFightFighterV4. Step: 3980000. Time Elapsed: 2842.208 s. Mean Reward: 0.676. Std of Reward: 0.700. Training.
+[INFO] GangFightFighterV4. Step: 3990000. Time Elapsed: 2853.942 s. Mean Reward: 0.660. Std of Reward: 0.725. Training.
+[INFO] GangFightFighterV4. Step: 4000000. Time Elapsed: 2865.584 s. Mean Reward: 0.464. Std of Reward: 0.865. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-3999981.onnx
+[INFO] GangFightFighterV4. Step: 4010000. Time Elapsed: 2875.349 s. Mean Reward: 0.351. Std of Reward: 0.936. Training.
+[INFO] GangFightFighterV4. Step: 4020000. Time Elapsed: 2886.995 s. Mean Reward: 0.769. Std of Reward: 0.576. Training.
+[INFO] GangFightFighterV4. Step: 4030000. Time Elapsed: 2897.023 s. Mean Reward: 0.545. Std of Reward: 0.811. Training.
+[INFO] GangFightFighterV4. Step: 4040000. Time Elapsed: 2908.703 s. Mean Reward: 0.577. Std of Reward: 0.743. Training.
+[INFO] GangFightFighterV4. Step: 4050000. Time Elapsed: 2920.108 s. Mean Reward: 0.531. Std of Reward: 0.835. Training.
+[INFO] GangFightFighterV4. Step: 4060000. Time Elapsed: 2930.498 s. Mean Reward: 0.651. Std of Reward: 0.743. Training.
+[INFO] GangFightFighterV4. Step: 4070000. Time Elapsed: 2942.157 s. Mean Reward: 0.659. Std of Reward: 0.753. Training.
+[INFO] GangFightFighterV4. Step: 4080000. Time Elapsed: 2952.149 s. Mean Reward: 0.611. Std of Reward: 0.756. Training.
+[INFO] GangFightFighterV4. Step: 4090000. Time Elapsed: 2964.128 s. Mean Reward: 0.595. Std of Reward: 0.758. Training.
+[INFO] GangFightFighterV4. Step: 4100000. Time Elapsed: 2975.691 s. Mean Reward: 0.219. Std of Reward: 0.926. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4099757.onnx
+[INFO] GangFightFighterV4. Step: 4110000. Time Elapsed: 2986.065 s. Mean Reward: 0.568. Std of Reward: 0.755. Training.
+[INFO] GangFightFighterV4. Step: 4120000. Time Elapsed: 2997.509 s. Mean Reward: 0.659. Std of Reward: 0.737. Training.
+[INFO] GangFightFighterV4. Step: 4130000. Time Elapsed: 3007.841 s. Mean Reward: 0.868. Std of Reward: 0.469. Training.
+[INFO] GangFightFighterV4. Step: 4140000. Time Elapsed: 3019.935 s. Mean Reward: 0.638. Std of Reward: 0.756. Training.
+[INFO] GangFightFighterV4. Step: 4150000. Time Elapsed: 3031.736 s. Mean Reward: 0.821. Std of Reward: 0.549. Training.
+[INFO] GangFightFighterV4. Step: 4160000. Time Elapsed: 3042.486 s. Mean Reward: 0.617. Std of Reward: 0.759. Training.
+[INFO] GangFightFighterV4. Step: 4170000. Time Elapsed: 3053.916 s. Mean Reward: 0.587. Std of Reward: 0.796. Training.
+[INFO] GangFightFighterV4. Step: 4180000. Time Elapsed: 3064.422 s. Mean Reward: 0.755. Std of Reward: 0.656. Training.
+[INFO] GangFightFighterV4. Step: 4190000. Time Elapsed: 3076.399 s. Mean Reward: 0.590. Std of Reward: 0.775. Training.
+[INFO] GangFightFighterV4. Step: 4200000. Time Elapsed: 3088.478 s. Mean Reward: 0.547. Std of Reward: 0.837. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4199883.onnx
+[INFO] GangFightFighterV4. Step: 4210000. Time Elapsed: 3098.338 s. Mean Reward: 0.634. Std of Reward: 0.757. Training.
+[INFO] GangFightFighterV4. Step: 4220000. Time Elapsed: 3109.996 s. Mean Reward: 0.446. Std of Reward: 0.885. Training.
+[INFO] GangFightFighterV4. Step: 4230000. Time Elapsed: 3120.421 s. Mean Reward: 0.682. Std of Reward: 0.732. Training.
+[INFO] GangFightFighterV4. Step: 4240000. Time Elapsed: 3132.057 s. Mean Reward: 0.758. Std of Reward: 0.653. Training.
+[INFO] GangFightFighterV4. Step: 4250000. Time Elapsed: 3143.825 s. Mean Reward: 0.696. Std of Reward: 0.655. Training.
+[INFO] GangFightFighterV4. Step: 4260000. Time Elapsed: 3154.090 s. Mean Reward: 0.771. Std of Reward: 0.620. Training.
+[INFO] GangFightFighterV4. Step: 4270000. Time Elapsed: 3166.068 s. Mean Reward: 0.595. Std of Reward: 0.789. Training.
+[INFO] GangFightFighterV4. Step: 4280000. Time Elapsed: 3175.852 s. Mean Reward: 0.778. Std of Reward: 0.583. Training.
+[INFO] GangFightFighterV4. Step: 4290000. Time Elapsed: 3187.711 s. Mean Reward: 0.733. Std of Reward: 0.680. Training.
+[INFO] GangFightFighterV4. Step: 4300000. Time Elapsed: 3199.274 s. Mean Reward: 0.680. Std of Reward: 0.705. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4299939.onnx
+[INFO] GangFightFighterV4. Step: 4310000. Time Elapsed: 3210.484 s. Mean Reward: 0.673. Std of Reward: 0.711. Training.
+[INFO] GangFightFighterV4. Step: 4320000. Time Elapsed: 3222.413 s. Mean Reward: 0.583. Std of Reward: 0.795. Training.
+[INFO] GangFightFighterV4. Step: 4330000. Time Elapsed: 3234.112 s. Mean Reward: 0.816. Std of Reward: 0.555. Training.
+[INFO] GangFightFighterV4. Step: 4340000. Time Elapsed: 3243.741 s. Mean Reward: 0.725. Std of Reward: 0.659. Training.
+[INFO] GangFightFighterV4. Step: 4350000. Time Elapsed: 3255.961 s. Mean Reward: 0.610. Std of Reward: 0.793. Training.
+[INFO] GangFightFighterV4. Step: 4360000. Time Elapsed: 3266.085 s. Mean Reward: 0.576. Std of Reward: 0.807. Training.
+[INFO] GangFightFighterV4. Step: 4370000. Time Elapsed: 3278.016 s. Mean Reward: 0.688. Std of Reward: 0.712. Training.
+[INFO] GangFightFighterV4. Step: 4380000. Time Elapsed: 3289.396 s. Mean Reward: 0.568. Std of Reward: 0.809. Training.
+[INFO] GangFightFighterV4. Step: 4390000. Time Elapsed: 3299.476 s. Mean Reward: 0.721. Std of Reward: 0.693. Training.
+[INFO] GangFightFighterV4. Step: 4400000. Time Elapsed: 3311.418 s. Mean Reward: 0.600. Std of Reward: 0.768. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4399839.onnx
+[INFO] GangFightFighterV4. Step: 4410000. Time Elapsed: 3321.307 s. Mean Reward: 0.575. Std of Reward: 0.803. Training.
+[INFO] GangFightFighterV4. Step: 4420000. Time Elapsed: 3333.067 s. Mean Reward: 0.575. Std of Reward: 0.803. Training.
+[INFO] GangFightFighterV4. Step: 4430000. Time Elapsed: 3344.907 s. Mean Reward: 0.784. Std of Reward: 0.576. Training.
+[INFO] GangFightFighterV4. Step: 4440000. Time Elapsed: 3354.569 s. Mean Reward: 0.647. Std of Reward: 0.723. Training.
+[INFO] GangFightFighterV4. Step: 4450000. Time Elapsed: 3365.949 s. Mean Reward: 0.786. Std of Reward: 0.558. Training.
+[INFO] GangFightFighterV4. Step: 4460000. Time Elapsed: 3375.931 s. Mean Reward: 0.750. Std of Reward: 0.629. Training.
+[INFO] GangFightFighterV4. Step: 4470000. Time Elapsed: 3387.593 s. Mean Reward: 0.677. Std of Reward: 0.736. Training.
+[INFO] GangFightFighterV4. Step: 4480000. Time Elapsed: 3399.306 s. Mean Reward: 0.795. Std of Reward: 0.607. Training.
+[INFO] GangFightFighterV4. Step: 4490000. Time Elapsed: 3408.852 s. Mean Reward: 0.745. Std of Reward: 0.600. Training.
+[INFO] GangFightFighterV4. Step: 4500000. Time Elapsed: 3420.642 s. Mean Reward: 0.797. Std of Reward: 0.604. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4499948.onnx
+[INFO] GangFightFighterV4. Step: 4510000. Time Elapsed: 3430.440 s. Mean Reward: 0.718. Std of Reward: 0.677. Training.
+[INFO] GangFightFighterV4. Step: 4520000. Time Elapsed: 3442.060 s. Mean Reward: 0.648. Std of Reward: 0.749. Training.
+[INFO] GangFightFighterV4. Step: 4530000. Time Elapsed: 3453.907 s. Mean Reward: 0.794. Std of Reward: 0.530. Training.
+[INFO] GangFightFighterV4. Step: 4540000. Time Elapsed: 3463.609 s. Mean Reward: 0.588. Std of Reward: 0.771. Training.
+[INFO] GangFightFighterV4. Step: 4550000. Time Elapsed: 3475.140 s. Mean Reward: 0.761. Std of Reward: 0.632. Training.
+[INFO] GangFightFighterV4. Step: 4560000. Time Elapsed: 3484.856 s. Mean Reward: 0.600. Std of Reward: 0.768. Training.
+[INFO] GangFightFighterV4. Step: 4570000. Time Elapsed: 3496.462 s. Mean Reward: 0.620. Std of Reward: 0.745. Training.
+[INFO] GangFightFighterV4. Step: 4580000. Time Elapsed: 3507.460 s. Mean Reward: 0.828. Std of Reward: 0.561. Training.
+[INFO] GangFightFighterV4. Step: 4590000. Time Elapsed: 3517.609 s. Mean Reward: 0.649. Std of Reward: 0.761. Training.
+[INFO] GangFightFighterV4. Step: 4600000. Time Elapsed: 3528.810 s. Mean Reward: 0.746. Std of Reward: 0.653. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4599792.onnx
+[INFO] GangFightFighterV4. Step: 4610000. Time Elapsed: 3541.037 s. Mean Reward: 0.660. Std of Reward: 0.752. Training.
+[INFO] GangFightFighterV4. Step: 4620000. Time Elapsed: 3550.484 s. Mean Reward: 0.535. Std of Reward: 0.817. Training.
+[INFO] GangFightFighterV4. Step: 4630000. Time Elapsed: 3563.905 s. Mean Reward: 0.642. Std of Reward: 0.755. Training.
+[INFO] GangFightFighterV4. Step: 4640000. Time Elapsed: 3575.937 s. Mean Reward: 0.732. Std of Reward: 0.663. Training.
+[INFO] GangFightFighterV4. Step: 4650000. Time Elapsed: 3587.586 s. Mean Reward: 0.695. Std of Reward: 0.719. Training.
+[INFO] GangFightFighterV4. Step: 4660000. Time Elapsed: 3599.349 s. Mean Reward: 0.595. Std of Reward: 0.789. Training.
+[INFO] GangFightFighterV4. Step: 4670000. Time Elapsed: 3609.011 s. Mean Reward: 0.659. Std of Reward: 0.753. Training.
+[INFO] GangFightFighterV4. Step: 4680000. Time Elapsed: 3620.532 s. Mean Reward: 0.700. Std of Reward: 0.714. Training.
+[INFO] GangFightFighterV4. Step: 4690000. Time Elapsed: 3630.141 s. Mean Reward: 0.651. Std of Reward: 0.711. Training.
+[INFO] GangFightFighterV4. Step: 4700000. Time Elapsed: 3641.607 s. Mean Reward: 0.673. Std of Reward: 0.711. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4699907.onnx
+[INFO] GangFightFighterV4. Step: 4710000. Time Elapsed: 3654.029 s. Mean Reward: 0.720. Std of Reward: 0.694. Training.
+[INFO] GangFightFighterV4. Step: 4720000. Time Elapsed: 3663.424 s. Mean Reward: 0.535. Std of Reward: 0.817. Training.
+[INFO] GangFightFighterV4. Step: 4730000. Time Elapsed: 3675.150 s. Mean Reward: 0.745. Std of Reward: 0.652. Training.
+[INFO] GangFightFighterV4. Step: 4740000. Time Elapsed: 3685.043 s. Mean Reward: 0.667. Std of Reward: 0.730. Training.
+[INFO] GangFightFighterV4. Step: 4750000. Time Elapsed: 3696.565 s. Mean Reward: 0.705. Std of Reward: 0.693. Training.
+[INFO] GangFightFighterV4. Step: 4760000. Time Elapsed: 3708.099 s. Mean Reward: 0.652. Std of Reward: 0.758. Training.
+[INFO] GangFightFighterV4. Step: 4770000. Time Elapsed: 3718.068 s. Mean Reward: 0.684. Std of Reward: 0.692. Training.
+[INFO] GangFightFighterV4. Step: 4780000. Time Elapsed: 3729.993 s. Mean Reward: 0.787. Std of Reward: 0.617. Training.
+[INFO] GangFightFighterV4. Step: 4790000. Time Elapsed: 3739.625 s. Mean Reward: 0.778. Std of Reward: 0.583. Training.
+[INFO] GangFightFighterV4. Step: 4800000. Time Elapsed: 3750.648 s. Mean Reward: 0.604. Std of Reward: 0.785. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4799893.onnx
+[INFO] GangFightFighterV4. Step: 4810000. Time Elapsed: 3762.393 s. Mean Reward: 0.814. Std of Reward: 0.567. Training.
+[INFO] GangFightFighterV4. Step: 4820000. Time Elapsed: 3772.458 s. Mean Reward: 0.583. Std of Reward: 0.812. Training.
+[INFO] GangFightFighterV4. Step: 4830000. Time Elapsed: 3783.852 s. Mean Reward: 0.688. Std of Reward: 0.712. Training.
+[INFO] GangFightFighterV4. Step: 4840000. Time Elapsed: 3793.038 s. Mean Reward: 0.667. Std of Reward: 0.725. Training.
+[INFO] GangFightFighterV4. Step: 4850000. Time Elapsed: 3804.855 s. Mean Reward: 0.875. Std of Reward: 0.399. Training.
+[INFO] GangFightFighterV4. Step: 4860000. Time Elapsed: 3816.002 s. Mean Reward: 0.776. Std of Reward: 0.615. Training.
+[INFO] GangFightFighterV4. Step: 4870000. Time Elapsed: 3826.237 s. Mean Reward: 0.660. Std of Reward: 0.751. Training.
+[INFO] GangFightFighterV4. Step: 4880000. Time Elapsed: 3837.532 s. Mean Reward: 0.638. Std of Reward: 0.759. Training.
+[INFO] GangFightFighterV4. Step: 4890000. Time Elapsed: 3849.107 s. Mean Reward: 0.632. Std of Reward: 0.775. Training.
+[INFO] GangFightFighterV4. Step: 4900000. Time Elapsed: 3858.670 s. Mean Reward: 0.651. Std of Reward: 0.743. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4899992.onnx
+[INFO] GangFightFighterV4. Step: 4910000. Time Elapsed: 3870.508 s. Mean Reward: 0.678. Std of Reward: 0.723. Training.
+[INFO] GangFightFighterV4. Step: 4920000. Time Elapsed: 3880.132 s. Mean Reward: 0.609. Std of Reward: 0.793. Training.
+[INFO] GangFightFighterV4. Step: 4930000. Time Elapsed: 3891.573 s. Mean Reward: 0.686. Std of Reward: 0.727. Training.
+[INFO] GangFightFighterV4. Step: 4940000. Time Elapsed: 3903.103 s. Mean Reward: 0.763. Std of Reward: 0.647. Training.
+[INFO] GangFightFighterV4. Step: 4950000. Time Elapsed: 3912.865 s. Mean Reward: 0.654. Std of Reward: 0.731. Training.
+[INFO] GangFightFighterV4. Step: 4960000. Time Elapsed: 3924.753 s. Mean Reward: 0.696. Std of Reward: 0.718. Training.
+[INFO] GangFightFighterV4. Step: 4970000. Time Elapsed: 3934.616 s. Mean Reward: 0.702. Std of Reward: 0.700. Training.
+[INFO] GangFightFighterV4. Step: 4980000. Time Elapsed: 3946.187 s. Mean Reward: 0.688. Std of Reward: 0.712. Training.
+[INFO] GangFightFighterV4. Step: 4990000. Time Elapsed: 3957.486 s. Mean Reward: 0.763. Std of Reward: 0.626. Training.
+[INFO] GangFightFighterV4. Step: 5000000. Time Elapsed: 3967.432 s. Mean Reward: 0.703. Std of Reward: 0.652. Training.
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-4999932.onnx
+[INFO] Exported /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-5000011.onnx
+[INFO] Copied /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-5000011.onnx to /Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4.onnx.

@@ -1,0 +1,87 @@
+[
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/checkpoint.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "passive",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "loss": 30,
+      "win": 2,
+      "timeout": 68
+    },
+    "win_rate": 0.02,
+    "wilson_95": [
+      0.005501852234968185,
+      0.07001316294199365
+    ],
+    "seconds": 244.94047037500422
+  },
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/checkpoint.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "random",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "win": 98,
+      "loss": 2
+    },
+    "win_rate": 0.98,
+    "wilson_95": [
+      0.9299868370580063,
+      0.9944981477650318
+    ],
+    "seconds": 43.72217695802101
+  },
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/checkpoint.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "chase",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "loss": 63,
+      "win": 25,
+      "timeout": 11,
+      "draw": 1
+    },
+    "win_rate": 0.25,
+    "wilson_95": [
+      0.1754509400372426,
+      0.3430464637007583
+    ],
+    "seconds": 150.3851632910082
+  },
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/checkpoint.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "edge",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "loss": 82,
+      "win": 15,
+      "draw": 1,
+      "timeout": 2
+    },
+    "win_rate": 0.15,
+    "wilson_95": [
+      0.09305903191162297,
+      0.23283733332157835
+    ],
+    "seconds": 94.07448087501689
+  }
+]

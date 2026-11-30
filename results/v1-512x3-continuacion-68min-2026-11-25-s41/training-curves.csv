@@ -1,0 +1,2501 @@
+metric,phase,step,minutes,value
+Environment/Cumulative Reward,original,10000,0.1371856451034546,-0.5869565010070801
+Environment/Cumulative Reward,original,20000,0.3006189306577047,-0.6043956279754639
+Environment/Cumulative Reward,original,30000,0.4415596485137939,-0.6153846383094788
+Environment/Cumulative Reward,original,40000,0.6054046670595805,-0.5348837375640869
+Environment/Cumulative Reward,original,50000,0.7754020492235819,-0.5454545617103577
+Environment/Cumulative Reward,original,60000,0.9131824453671773,-0.7142857313156128
+Environment/Cumulative Reward,original,70000,1.0883136153221131,-0.6708860993385315
+Environment/Cumulative Reward,original,80000,1.2295193314552306,-0.5189873576164246
+Environment/Cumulative Reward,original,90000,1.4030421694119772,-0.6976743936538696
+Environment/Cumulative Reward,original,100000,1.5818990349769593,-0.574999988079071
+Environment/Cumulative Reward,original,110000,1.729526150226593,-0.6000000238418579
+Environment/Cumulative Reward,original,120000,1.9072892824808756,-0.5
+Environment/Cumulative Reward,original,130000,2.049013598759969,-0.36666667461395264
+Environment/Cumulative Reward,original,140000,2.2298517346382143,-0.43283581733703613
+Environment/Cumulative Reward,original,150000,2.4097787459691364,-0.5428571701049805
+Environment/Cumulative Reward,original,160000,2.559273898601532,-0.5185185074806213
+Environment/Cumulative Reward,original,170000,2.7374829490979513,-0.5942028760910034
+Environment/Cumulative Reward,original,180000,2.8837385336558023,-0.4237288236618042
+Environment/Cumulative Reward,original,190000,3.060576581954956,-0.45098039507865906
+Environment/Cumulative Reward,original,200000,3.2380521019299824,-0.5862069129943848
+Environment/Cumulative Reward,original,210000,3.383341979980469,-0.3720930218696594
+Environment/Cumulative Reward,original,220000,3.563357166449229,-0.16326530277729034
+Environment/Cumulative Reward,original,230000,3.712955951690674,-0.38461539149284363
+Environment/Cumulative Reward,original,240000,3.895566697915395,-0.3658536672592163
+Environment/Cumulative Reward,original,250000,4.087431363264719,-0.40425533056259155
+Environment/Cumulative Reward,original,260000,4.242258548736572,-0.4736842215061188
+Environment/Cumulative Reward,original,270000,4.435388835271199,-0.23529411852359772
+Environment/Cumulative Reward,original,280000,4.6228393832842505,-0.3488371968269348
+Environment/Cumulative Reward,original,290000,4.785070463021596,-0.6000000238418579
+Environment/Cumulative Reward,original,300000,4.98429616689682,-0.31707316637039185
+Environment/Cumulative Reward,original,310000,5.152548400561015,-0.1388888955116272
+Environment/Cumulative Reward,original,320000,5.347096848487854,-0.5
+Environment/Cumulative Reward,original,330000,5.545331366856893,-0.23529411852359772
+Environment/Cumulative Reward,original,340000,5.707603935400645,-0.3333333432674408
+Environment/Cumulative Reward,original,350000,5.900877185662588,-0.6000000238418579
+Environment/Cumulative Reward,original,360000,6.076512932777405,-0.2631579041481018
+Environment/Cumulative Reward,original,370000,6.285594817002615,0.0
+Environment/Cumulative Reward,original,380000,6.500981001059214,-0.22727273404598236
+Environment/Cumulative Reward,original,390000,6.668078112602234,-0.20000000298023224
+Environment/Cumulative Reward,original,400000,6.864230147997538,0.0
+Environment/Cumulative Reward,original,410000,7.041991666952769,-0.07692307978868484
+Environment/Cumulative Reward,original,420000,7.231514930725098,-0.21739129722118378
+Environment/Cumulative Reward,original,430000,7.421629762649536,-0.7142857313156128
+Environment/Cumulative Reward,original,440000,7.591163313388824,0.2380952388048172
+Environment/Cumulative Reward,original,450000,7.787926435470581,0.05000000074505806
+Environment/Cumulative Reward,original,460000,7.960682519276937,0.125
+Environment/Cumulative Reward,original,470000,8.154346179962157,0.095238097012043
+Environment/Cumulative Reward,original,480000,8.346934235095977,0.1111111119389534
+Environment/Cumulative Reward,original,490000,8.518698398272196,0.10526315867900848
+Environment/Cumulative Reward,original,500000,8.717698196570078,-0.2666666805744171
+Environment/Cumulative Reward,original,510000,8.897834964593251,-0.07999999821186066
+Environment/Cumulative Reward,original,520000,9.10377550125122,-0.260869562625885
+Environment/Cumulative Reward,original,530000,9.304264016946156,-0.0625
+Environment/Cumulative Reward,original,540000,9.490056149164836,-0.1428571492433548
+Environment/Cumulative Reward,original,550000,9.715333648522694,0.0
+Environment/Cumulative Reward,original,560000,9.921146047115325,-0.30000001192092896
+Environment/Cumulative Reward,original,570000,10.097806402047475,-0.05000000074505806
+Environment/Cumulative Reward,original,580000,10.306014049053193,-0.043478261679410934
+Environment/Cumulative Reward,original,590000,10.480098712444306,-0.2068965584039688
+Environment/Cumulative Reward,original,600000,10.686075965563456,-0.0714285746216774
+Environment/Cumulative Reward,original,610000,10.892413798967997,-0.1538461595773697
+Environment/Cumulative Reward,original,620000,11.069921481609345,0.1538461595773697
+Environment/Cumulative Reward,original,630000,11.276075979073843,-0.2142857164144516
+Environment/Cumulative Reward,original,640000,11.457095797856649,0.0
+Environment/Cumulative Reward,original,650000,11.660185233751934,-0.38461539149284363
+Environment/Cumulative Reward,original,660000,11.87613441546758,0.13636364042758942
+Environment/Cumulative Reward,original,670000,12.06218626499176,0.13333334028720856
+Environment/Cumulative Reward,original,680000,12.273422149817149,-0.10000000149011612
+Environment/Cumulative Reward,original,690000,12.448540731271107,0.0
+Environment/Cumulative Reward,original,700000,12.66052668094635,-0.0833333358168602
+Environment/Cumulative Reward,original,710000,12.86945333480835,-0.1666666716337204
+Environment/Cumulative Reward,original,720000,13.06082779566447,-0.2666666805744171
+Environment/Cumulative Reward,original,730000,13.263118799527486,-0.03703703731298447
+Environment/Cumulative Reward,original,740000,13.447198112805685,0.06666667014360428
+Environment/Cumulative Reward,original,750000,13.659174831708272,-0.125
+Environment/Cumulative Reward,original,760000,13.864110966523489,-0.3529411852359772
+Environment/Cumulative Reward,original,770000,14.0427516857783,-0.1071428582072258
+Environment/Cumulative Reward,original,780000,14.23293385108312,0.0
+Environment/Cumulative Reward,original,790000,14.406712849934896,-0.47058823704719543
+Environment/Cumulative Reward,original,800000,14.605176715056102,-0.3478260934352875
+Environment/Cumulative Reward,original,810000,14.813648899396261,-0.05263157933950424
+Environment/Cumulative Reward,original,820000,14.975358585516611,0.0
+Environment/Cumulative Reward,original,830000,15.166923034191132,-0.21739129722118378
+Environment/Cumulative Reward,original,840000,15.344155701001485,-0.2666666805744171
+Environment/Cumulative Reward,original,850000,15.533389365673065,0.07999999821186066
+Environment/Cumulative Reward,original,860000,15.735834912459056,-0.09090909361839294
+Environment/Cumulative Reward,original,870000,15.899990550676982,-0.4285714328289032
+Environment/Cumulative Reward,original,880000,16.107314149538677,-0.3076923191547394
+Environment/Cumulative Reward,original,890000,16.3030832807223,0.09090909361839294
+Environment/Cumulative Reward,original,900000,16.474157849947613,-0.23333333432674408
+Environment/Cumulative Reward,original,910000,16.678034166495006,-0.0625
+Environment/Cumulative Reward,original,920000,16.837622435887656,-0.10526315867900848
+Environment/Cumulative Reward,original,930000,17.04023803472519,0.0
+Environment/Cumulative Reward,original,940000,17.23428440093994,-0.13333334028720856
+Environment/Cumulative Reward,original,950000,17.408189797401427,-0.0416666679084301
+Environment/Cumulative Reward,original,960000,17.608200597763062,-0.23076923191547394
+Environment/Cumulative Reward,original,970000,17.776306247711183,-0.1599999964237213
+Environment/Cumulative Reward,original,980000,17.97918560107549,-0.1785714328289032
+Environment/Cumulative Reward,original,990000,18.182604932785033,-0.23076923191547394
+Environment/Cumulative Reward,original,1000000,18.35098223288854,-0.2083333283662796
+Environment/Cumulative Reward,original,1010000,18.561217013994852,0.0
+Environment/Cumulative Reward,original,1020000,18.716385050614676,-0.2380952388048172
+Environment/Cumulative Reward,original,1030000,18.92100208202998,-0.13636364042758942
+Environment/Cumulative Reward,original,1040000,19.129915630817415,-0.05000000074505806
+Environment/Cumulative Reward,original,1050000,19.302992884318034,-0.4000000059604645
+Environment/Cumulative Reward,original,1060000,19.505085349082947,-0.30434781312942505
+Environment/Cumulative Reward,original,1070000,19.687415746847787,-0.1599999964237213
+Environment/Cumulative Reward,original,1080000,19.90354689757029,-0.20000000298023224
+Environment/Cumulative Reward,original,1090000,20.10687086582184,-0.04545454680919647
+Environment/Cumulative Reward,original,1100000,20.283673564593,-0.2857142984867096
+Environment/Cumulative Reward,original,1110000,20.47645191748937,-0.46666666865348816
+Environment/Cumulative Reward,original,1120000,20.65090211232503,0.1538461595773697
+Environment/Cumulative Reward,original,1130000,20.856398232777913,-0.15000000596046448
+Environment/Cumulative Reward,original,1140000,21.053836564222973,-0.25
+Environment/Cumulative Reward,original,1150000,21.232885885238648,-0.10000000149011612
+Environment/Cumulative Reward,original,1160000,21.425030251344044,-0.25
+Environment/Cumulative Reward,original,1170000,21.62026311556498,-0.03999999910593033
+Environment/Cumulative Reward,original,1180000,21.837435829639436,-0.23076923191547394
+Environment/Cumulative Reward,original,1190000,22.056032848358154,-0.10000000149011612
+Environment/Cumulative Reward,original,1200000,22.229814032713573,-0.10526315867900848
+Environment/Cumulative Reward,original,1210000,22.43762911558151,-0.04545454680919647
+Environment/Cumulative Reward,original,1220000,22.636052950223288,-0.3448275923728943
+Environment/Cumulative Reward,original,1230000,22.81318868001302,0.0
+Environment/Cumulative Reward,original,1240000,23.008225933710733,-0.125
+Environment/Cumulative Reward,original,1250000,23.200475601355233,0.0625
+Environment/Cumulative Reward,original,1260000,23.39481854836146,-0.20000000298023224
+Environment/Cumulative Reward,original,1270000,23.597131899992625,-0.2380952388048172
+Environment/Cumulative Reward,original,1280000,23.765907049179077,0.10000000149011612
+Environment/Cumulative Reward,original,1290000,23.965946884950004,-0.2222222238779068
+Environment/Cumulative Reward,original,1300000,24.140187215805053,-0.42105263471603394
+Environment/Cumulative Reward,original,1310000,24.355184082190195,-0.2800000011920929
+Environment/Cumulative Reward,original,1320000,24.55131641626358,0.0
+Environment/Cumulative Reward,original,1330000,24.721858517328897,-0.0625
+Environment/Cumulative Reward,original,1340000,24.93742804924647,-0.17391304671764374
+Environment/Cumulative Reward,continuation,1350000,25.10997314611304,-0.25
+Environment/Cumulative Reward,continuation,1360000,25.266324982635464,0.1666666716337204
+Environment/Cumulative Reward,continuation,1370000,25.400371886881477,0.1538461595773697
+Environment/Cumulative Reward,continuation,1380000,25.562933347217527,-0.2777777910232544
+Environment/Cumulative Reward,continuation,1390000,25.698381699713355,-0.05263157933950424
+Environment/Cumulative Reward,continuation,1400000,25.866535251927658,-0.1538461595773697
+Environment/Cumulative Reward,continuation,1410000,26.03871461708574,0.25
+Environment/Cumulative Reward,continuation,1420000,26.18255390086997,-0.20000000298023224
+Environment/Cumulative Reward,continuation,1430000,26.348491868965116,0.0
+Environment/Cumulative Reward,continuation,1440000,26.49210348287452,-0.0476190485060215
+Environment/Cumulative Reward,continuation,1450000,26.664420149318662,-0.1875
+Environment/Cumulative Reward,continuation,1460000,26.834951664599068,-0.3333333432674408
+Environment/Cumulative Reward,continuation,1470000,26.973218617431606,-0.3333333432674408
+Environment/Cumulative Reward,continuation,1480000,27.139850316040004,0.0
+Environment/Cumulative Reward,continuation,1490000,27.28345433234402,0.1818181872367859
+Environment/Cumulative Reward,continuation,1500000,27.466545432400988,-0.4444444477558136
+Environment/Cumulative Reward,continuation,1510000,27.62610654989112,-0.190476194024086
+Environment/Cumulative Reward,continuation,1520000,27.76994459787238,0.07692307978868484
+Environment/Cumulative Reward,continuation,1530000,27.942937415433214,0.0555555559694767
+Environment/Cumulative Reward,continuation,1540000,28.084019134036982,0.0
+Environment/Cumulative Reward,continuation,1550000,28.25555126825202,-0.0555555559694767
+Environment/Cumulative Reward,continuation,1560000,28.4290817634188,-0.0625
+Environment/Cumulative Reward,continuation,1570000,28.572762749187437,-0.1764705926179886
+Environment/Cumulative Reward,continuation,1580000,28.746197948448145,-0.0833333358168602
+Environment/Cumulative Reward,continuation,1590000,28.88999195257056,-0.4482758641242981
+Environment/Cumulative Reward,continuation,1600000,29.051392934314695,-0.13333334028720856
+Environment/Cumulative Reward,continuation,1610000,29.229858618569658,-0.1304347813129425
+Environment/Cumulative Reward,continuation,1620000,29.371941548180864,-0.47058823704719543
+Environment/Cumulative Reward,continuation,1630000,29.542390483212753,0.0
+Environment/Cumulative Reward,continuation,1640000,29.68919086614478,-0.13333334028720856
+Environment/Cumulative Reward,continuation,1650000,29.867629283261582,-0.1875
+Environment/Cumulative Reward,continuation,1660000,30.036188298058793,0.3571428656578064
+Environment/Cumulative Reward,continuation,1670000,30.18177508671312,0.0
+Environment/Cumulative Reward,continuation,1680000,30.36116254885225,0.125
+Environment/Cumulative Reward,continuation,1690000,30.511329501462267,-0.4375
+Environment/Cumulative Reward,continuation,1700000,30.678043414744025,-0.25
+Environment/Cumulative Reward,continuation,1710000,30.85739106892773,0.1599999964237213
+Environment/Cumulative Reward,continuation,1720000,31.007193165612502,0.0
+Environment/Cumulative Reward,continuation,1730000,31.17856003204215,-0.1428571492433548
+Environment/Cumulative Reward,continuation,1740000,31.360401413433042,-0.5
+Environment/Cumulative Reward,continuation,1750000,31.5082863346659,0.29411765933036804
+Environment/Cumulative Reward,continuation,1760000,31.684076334627754,0.1428571492433548
+Environment/Cumulative Reward,continuation,1770000,31.827511085661534,-0.1764705926179886
+Environment/Cumulative Reward,continuation,1780000,32.0030422663612,-0.05263157933950424
+Environment/Cumulative Reward,continuation,1790000,32.18384834686149,-0.0833333358168602
+Environment/Cumulative Reward,continuation,1800000,32.31958723226417,0.0
+Environment/Cumulative Reward,continuation,1810000,32.49972565332282,-0.2857142984867096
+Environment/Cumulative Reward,continuation,1820000,32.64905208110043,-0.1111111119389534
+Environment/Cumulative Reward,continuation,1830000,32.83249764997988,-0.11764705926179886
+Environment/Cumulative Reward,continuation,1840000,33.00125980138012,0.0
+Environment/Cumulative Reward,continuation,1850000,33.15347723324327,-0.2631579041481018
+Environment/Cumulative Reward,continuation,1860000,33.33131946483481,0.1111111119389534
+Environment/Cumulative Reward,continuation,1870000,33.477814966035176,0.125
+Environment/Cumulative Reward,continuation,1880000,33.65502631425091,0.13333334028720856
+Environment/Cumulative Reward,continuation,1890000,33.835802286458296,0.0
+Environment/Cumulative Reward,continuation,1900000,33.980386517040216,0.0
+Environment/Cumulative Reward,continuation,1910000,34.16025363365043,-0.1764705926179886
+Environment/Cumulative Reward,continuation,1920000,34.30737091461051,0.15789473056793213
+Environment/Cumulative Reward,continuation,1930000,34.482429784131334,-0.2666666805744171
+Environment/Cumulative Reward,continuation,1940000,34.65586371579993,0.06666667014360428
+Environment/Cumulative Reward,continuation,1950000,34.81055326619971,-0.15000000596046448
+Environment/Cumulative Reward,continuation,1960000,34.981818514657306,0.0
+Environment/Cumulative Reward,continuation,1970000,35.133559649777695,-0.2857142984867096
+Environment/Cumulative Reward,continuation,1980000,35.30786918162533,-0.0476190485060215
+Environment/Cumulative Reward,continuation,1990000,35.488660881511656,0.3125
+Environment/Cumulative Reward,continuation,2000000,35.63629050015637,-0.11764705926179886
+Environment/Cumulative Reward,continuation,2010000,35.81051250059633,0.1304347813129425
+Environment/Cumulative Reward,continuation,2020000,35.968265515160844,-0.29411765933036804
+Environment/Cumulative Reward,continuation,2030000,36.14142381508379,0.0
+Environment/Cumulative Reward,continuation,2040000,36.31304841597109,0.3571428656578064
+Environment/Cumulative Reward,continuation,2050000,36.4668350831591,-0.1304347813129425
+Environment/Cumulative Reward,continuation,2060000,36.64733687002687,0.05882352963089943
+Environment/Cumulative Reward,continuation,2070000,36.80704108237454,0.190476194024086
+Environment/Cumulative Reward,continuation,2080000,36.98596660056937,-0.2916666567325592
+Environment/Cumulative Reward,continuation,2090000,37.16759938557176,0.0
+Environment/Cumulative Reward,continuation,2100000,37.32561040082801,0.5
+Environment/Cumulative Reward,continuation,2110000,37.51369395016857,-0.03999999910593033
+Environment/Cumulative Reward,continuation,2120000,37.69397691646445,0.0
+Environment/Cumulative Reward,continuation,2130000,37.85411246775814,-0.20000000298023224
+Environment/Cumulative Reward,continuation,2140000,38.03291554609168,0.4285714328289032
+Environment/Cumulative Reward,continuation,2150000,38.19042161861289,-0.23076923191547394
+Environment/Cumulative Reward,continuation,2160000,38.378196050318365,-0.07692307978868484
+Environment/Cumulative Reward,continuation,2170000,38.56584131478497,0.2857142984867096
+Environment/Cumulative Reward,continuation,2180000,38.7349599973284,0.1428571492433548
+Environment/Cumulative Reward,continuation,2190000,38.92098811625668,-0.190476194024086
+Environment/Cumulative Reward,continuation,2200000,39.08597095170844,-0.20000000298023224
+Environment/Cumulative Reward,continuation,2210000,39.26751899877418,0.1111111119389534
+Environment/Cumulative Reward,continuation,2220000,39.449724465203566,0.0
+Environment/Cumulative Reward,continuation,2230000,39.60937194982398,-0.0833333358168602
+Environment/Cumulative Reward,continuation,2240000,39.79802827993262,0.21052631735801697
+Environment/Cumulative Reward,continuation,2250000,39.96984873373537,0.29411765933036804
+Environment/Cumulative Reward,continuation,2260000,40.150359934163376,0.05000000074505806
+Environment/Cumulative Reward,continuation,2270000,40.33446590263872,-0.2857142984867096
+Environment/Cumulative Reward,continuation,2280000,40.502944598190275,0.0
+Environment/Cumulative Reward,continuation,2290000,40.69665881950883,-0.3076923191547394
+Environment/Cumulative Reward,continuation,2300000,40.84715265193809,0.0833333358168602
+Environment/Cumulative Reward,continuation,2310000,41.04557253280509,0.31578946113586426
+Environment/Cumulative Reward,continuation,2320000,41.22791501441825,0.05000000074505806
+Environment/Cumulative Reward,continuation,2330000,41.377608968409184,0.25
+Environment/Cumulative Reward,continuation,2340000,41.56169469912081,0.2666666805744171
+Environment/Cumulative Reward,continuation,2350000,41.72358728408047,0.0
+Environment/Cumulative Reward,continuation,2360000,41.907196785601265,0.04545454680919647
+Environment/Cumulative Reward,continuation,2370000,42.09653459945548,0.3076923191547394
+Environment/Cumulative Reward,continuation,2380000,42.266133317939726,-0.11764705926179886
+Environment/Cumulative Reward,continuation,2390000,42.459688581617954,0.15789473056793213
+Environment/Cumulative Reward,continuation,2400000,42.61833040077715,0.4444444477558136
+Environment/Cumulative Reward,continuation,2410000,42.80407384792197,0.05882352963089943
+Environment/Cumulative Reward,continuation,2420000,42.99347464799114,0.3181818127632141
+Environment/Cumulative Reward,continuation,2430000,43.15438283442685,0.3214285671710968
+Environment/Cumulative Reward,continuation,2440000,43.34254890043764,0.23529411852359772
+Environment/Cumulative Reward,continuation,2450000,43.5005618309898,0.375
+Environment/Cumulative Reward,continuation,2460000,43.691115885567946,0.17391304671764374
+Environment/Cumulative Reward,continuation,2470000,43.88037343580751,0.05000000074505806
+Environment/Cumulative Reward,continuation,2480000,44.050290268254564,0.0714285746216774
+Environment/Cumulative Reward,continuation,2490000,44.23425562937288,0.125
+Environment/Cumulative Reward,continuation,2500000,44.42679621934124,0.5600000023841858
+Environment/Cumulative Reward,continuation,2510000,44.594499518068915,0.27272728085517883
+Environment/Cumulative Reward,continuation,2520000,44.7855372166557,-0.0555555559694767
+Environment/Cumulative Reward,continuation,2530000,44.9411346650047,0.32258063554763794
+Environment/Cumulative Reward,continuation,2540000,45.141263498457555,0.0
+Environment/Cumulative Reward,continuation,2550000,45.33340713341264,0.3076923191547394
+Environment/Cumulative Reward,continuation,2560000,45.49083338339357,0.2777777910232544
+Environment/Cumulative Reward,continuation,2570000,45.68167584895321,0.0
+Environment/Cumulative Reward,continuation,2580000,45.855414332541116,0.3181818127632141
+Environment/Cumulative Reward,continuation,2590000,46.047862280996924,0.06666667014360428
+Environment/Cumulative Reward,continuation,2600000,46.22482626993685,0.1785714328289032
+Environment/Cumulative Reward,continuation,2610000,46.38743968168128,0.13333334028720856
+Environment/Cumulative Reward,continuation,2620000,46.57564414897788,0.09375
+Environment/Cumulative Reward,continuation,2630000,46.75392481644182,0.40909090638160706
+Environment/Cumulative Reward,continuation,2640000,46.9399670338554,0.05263157933950424
+Environment/Cumulative Reward,continuation,2650000,47.124396965496025,0.2631579041481018
+Environment/Cumulative Reward,continuation,2660000,47.296763886603,0.6363636255264282
+Environment/Cumulative Reward,continuation,2670000,47.48548783222068,0.3913043439388275
+Environment/Cumulative Reward,continuation,2680000,47.65441268443295,0.3333333432674408
+Environment/Cumulative Reward,continuation,2690000,47.84102426528164,0.18518517911434174
+Environment/Cumulative Reward,continuation,2700000,48.02100521484245,0.31578946113586426
+Environment/Cumulative Reward,continuation,2710000,48.184292079599985,0.25925925374031067
+Environment/Cumulative Reward,continuation,2720000,48.37616449752677,0.3928571343421936
+Environment/Cumulative Reward,continuation,2730000,48.55102248350013,0.1818181872367859
+Environment/Cumulative Reward,continuation,2740000,48.743261366677565,0.3513513505458832
+Environment/Cumulative Reward,continuation,2750000,48.951336949658675,0.2916666567325592
+Environment/Cumulative Reward,continuation,2760000,49.12311064957806,0.22580644488334656
+Environment/Cumulative Reward,continuation,2770000,49.32218430200446,0.2222222238779068
+Environment/Cumulative Reward,continuation,2780000,49.53393566369244,0.4399999976158142
+Environment/Cumulative Reward,continuation,2790000,49.72761943101116,0.4000000059604645
+Environment/Cumulative Reward,continuation,2800000,49.93380336522289,0.3333333432674408
+Environment/Cumulative Reward,continuation,2810000,50.099156750830296,0.4166666567325592
+Environment/Cumulative Reward,continuation,2820000,50.293152349782275,0.5384615659713745
+Environment/Cumulative Reward,continuation,2830000,50.489567917180345,0.4583333432674408
+Environment/Cumulative Reward,continuation,2840000,50.64787780204642,0.25
+Environment/Cumulative Reward,continuation,2850000,50.84130221366116,0.695652186870575
+Environment/Cumulative Reward,continuation,2860000,51.005529349637314,0.3928571343421936
+Environment/Cumulative Reward,continuation,2870000,51.19603581586707,0.20000000298023224
+Environment/Cumulative Reward,continuation,2880000,51.39529698450594,0.4166666567325592
+Environment/Cumulative Reward,continuation,2890000,51.55808100063829,0.23999999463558197
+Environment/Cumulative Reward,continuation,2900000,51.75023838042446,0.4000000059604645
+Environment/Cumulative Reward,continuation,2910000,51.92026936371355,0.37037035822868347
+Environment/Cumulative Reward,continuation,2920000,52.10758003551988,0.5333333611488342
+Environment/Cumulative Reward,continuation,2930000,52.303508664759285,0.2142857164144516
+Environment/Cumulative Reward,continuation,2940000,52.47248065232464,0.5757575631141663
+Environment/Cumulative Reward,continuation,2950000,52.66427181322603,0.31707316637039185
+Environment/Cumulative Reward,continuation,2960000,52.8261476850433,0.5
+Environment/Cumulative Reward,continuation,2970000,53.017983517639124,0.4333333373069763
+Environment/Cumulative Reward,continuation,2980000,53.2395339862429,0.5
+Environment/Cumulative Reward,continuation,2990000,53.49120741843411,0.4545454680919647
+Environment/Cumulative Reward,continuation,3000000,53.91104566811749,0.4000000059604645
+Environment/Cumulative Reward,continuation,3010000,54.32628341674038,0.3611111044883728
+Environment/Cumulative Reward,continuation,3020000,54.74769604761629,0.4166666567325592
+Environment/Cumulative Reward,continuation,3030000,54.94774200279741,0.36666667461395264
+Environment/Cumulative Reward,continuation,3040000,55.11236126581061,0.4375
+Environment/Cumulative Reward,continuation,3050000,55.30043408631512,0.4615384638309479
+Environment/Cumulative Reward,continuation,3060000,55.49190649747082,0.2857142984867096
+Environment/Cumulative Reward,continuation,3070000,55.658403565081244,0.4571428596973419
+Environment/Cumulative Reward,continuation,3080000,55.85031748373537,0.4054054021835327
+Environment/Cumulative Reward,continuation,3090000,56.01133686859636,0.5862069129943848
+Environment/Cumulative Reward,continuation,3100000,56.2005359188639,0.4444444477558136
+Environment/Cumulative Reward,continuation,3110000,56.398386285297356,0.3571428656578064
+Environment/Cumulative Reward,continuation,3120000,56.54834211825558,0.3235294222831726
+Environment/Cumulative Reward,continuation,3130000,56.74585929869839,0.5600000023841858
+Environment/Cumulative Reward,continuation,3140000,56.903980081868454,0.4444444477558136
+Environment/Cumulative Reward,continuation,3150000,57.0999963140411,0.5945945978164673
+Environment/Cumulative Reward,continuation,3160000,57.29938444852063,0.40909090638160706
+Environment/Cumulative Reward,continuation,3170000,57.45939839839169,0.6764705777168274
+Environment/Cumulative Reward,continuation,3180000,57.64306105136105,0.550000011920929
+Environment/Cumulative Reward,continuation,3190000,57.80812219936876,0.3333333432674408
+Environment/Cumulative Reward,continuation,3200000,58.01196005105206,0.4583333432674408
+Environment/Cumulative Reward,continuation,3210000,58.20385509887565,0.375
+Environment/Cumulative Reward,continuation,3220000,58.377423983407304,0.5384615659713745
+Environment/Cumulative Reward,continuation,3230000,58.56602325200268,0.4054054021835327
+Environment/Cumulative Reward,continuation,3240000,58.732811798246985,0.20000000298023224
+Environment/Cumulative Reward,continuation,3250000,58.92368674833803,0.5416666865348816
+Environment/Cumulative Reward,continuation,3260000,59.12899363199104,0.4117647111415863
+Environment/Cumulative Reward,continuation,3270000,59.29748424847154,0.41025641560554504
+Environment/Cumulative Reward,continuation,3280000,59.497166551741245,0.6785714030265808
+Environment/Cumulative Reward,continuation,3290000,59.6576209799372,0.5833333134651184
+Environment/Cumulative Reward,continuation,3300000,59.85320660034049,0.5625
+Environment/Cumulative Reward,continuation,3310000,60.05301426409908,0.6153846383094788
+Environment/Cumulative Reward,continuation,3320000,60.213395748130765,0.6486486196517944
+Environment/Cumulative Reward,continuation,3330000,60.40726046720374,0.37142857909202576
+Environment/Cumulative Reward,continuation,3340000,60.59894021907676,0.4444444477558136
+Environment/Cumulative Reward,continuation,3350000,60.76071056285728,0.46875
+Environment/Cumulative Reward,continuation,3360000,60.95766178527701,0.25
+Environment/Cumulative Reward,continuation,3370000,61.120564402731546,0.75
+Environment/Cumulative Reward,continuation,3380000,61.3080511983159,0.7575757503509521
+Environment/Cumulative Reward,continuation,3390000,61.50852559963096,0.17241379618644714
+Environment/Cumulative Reward,continuation,3400000,61.66821091730623,0.4000000059604645
+Environment/Cumulative Reward,continuation,3410000,61.86564055044679,0.5277777910232544
+Environment/Cumulative Reward,continuation,3420000,62.03202018498608,0.36666667461395264
+Environment/Cumulative Reward,continuation,3430000,62.22094860235084,0.6944444179534912
+Environment/Cumulative Reward,continuation,3440000,62.420062599174464,0.4615384638309479
+Environment/Cumulative Reward,continuation,3450000,62.58376828590262,0.6363636255264282
+Environment/Cumulative Reward,continuation,3460000,62.78416521707404,0.75
+Environment/Cumulative Reward,continuation,3470000,62.9547969357096,0.29729729890823364
+Environment/Cumulative Reward,continuation,3480000,63.139238184285446,0.4444444477558136
+Environment/Cumulative Reward,continuation,3490000,63.340095966649336,0.5714285969734192
+Environment/Cumulative Reward,continuation,3500000,63.50802621602246,0.6842105388641357
+Environment/Cumulative Reward,continuation,3510000,63.70656206765998,0.581818163394928
+Environment/Cumulative Reward,continuation,3520000,63.86635331470995,0.7692307829856873
+Environment/Cumulative Reward,continuation,3530000,64.0533574676437,0.46341463923454285
+Environment/Cumulative Reward,continuation,3540000,64.2501137987696,0.2916666567325592
+Environment/Cumulative Reward,continuation,3550000,64.42196521519848,0.5869565010070801
+Environment/Cumulative Reward,continuation,3560000,64.60606993197628,0.675000011920929
+Environment/Cumulative Reward,continuation,3570000,64.77220799683758,0.3870967626571655
+Environment/Cumulative Reward,continuation,3580000,64.97360704898068,0.5121951103210449
+Environment/Cumulative Reward,continuation,3590000,65.15882340033083,0.6315789222717285
+Environment/Cumulative Reward,continuation,3600000,65.33522089877951,0.5365853905677795
+Environment/Cumulative Reward,continuation,3610000,65.5264444168332,0.7857142686843872
+Environment/Cumulative Reward,continuation,3620000,65.6992490823987,0.5555555820465088
+Environment/Cumulative Reward,continuation,3630000,65.8896401659571,0.6206896305084229
+Environment/Cumulative Reward,continuation,3640000,66.07883033513257,0.45098039507865906
+Environment/Cumulative Reward,continuation,3650000,66.25419343073396,0.5901639461517334
+Environment/Cumulative Reward,continuation,3660000,66.43914408444591,0.6111111044883728
+Environment/Cumulative Reward,continuation,3670000,66.63907426753867,0.6875
+Environment/Cumulative Reward,continuation,3680000,66.81291633207826,0.7058823704719543
+Environment/Cumulative Reward,continuation,3690000,67.01240286587903,0.6842105388641357
+Environment/Cumulative Reward,continuation,3700000,67.17802704730857,0.47727271914482117
+Environment/Cumulative Reward,continuation,3710000,67.36484243630596,0.6666666865348816
+Environment/Cumulative Reward,continuation,3720000,67.55705351590343,0.8285714387893677
+Environment/Cumulative Reward,continuation,3730000,67.72483738421627,0.5428571701049805
+Environment/Cumulative Reward,continuation,3740000,67.91758145252098,0.5813953280448914
+Environment/Cumulative Reward,continuation,3750000,68.08730487981666,0.6600000262260437
+Environment/Cumulative Reward,continuation,3760000,68.2831846849047,0.8139534592628479
+Environment/Cumulative Reward,continuation,3770000,68.4829110002441,0.800000011920929
+Environment/Cumulative Reward,continuation,3780000,68.64896493513612,0.6734693646430969
+Environment/Cumulative Reward,continuation,3790000,68.84958879708478,0.4318181872367859
+Environment/Cumulative Reward,continuation,3800000,69.00982286690899,0.6315789222717285
+Environment/Cumulative Reward,continuation,3810000,69.19649191458254,0.6000000238418579
+Environment/Cumulative Reward,continuation,3820000,69.40456476767092,0.5909090638160706
+Environment/Cumulative Reward,continuation,3830000,69.5632124837163,0.6410256624221802
+Environment/Cumulative Reward,continuation,3840000,69.76097724993257,0.5555555820465088
+Environment/Cumulative Reward,continuation,3850000,69.93157941658525,0.6388888955116272
+Environment/Cumulative Reward,continuation,3860000,70.13840475240576,0.6333333253860474
+Environment/Cumulative Reward,continuation,3870000,70.32737171808112,0.5121951103210449
+Environment/Cumulative Reward,continuation,3880000,70.50147328137585,0.4523809552192688
+Environment/Cumulative Reward,continuation,3890000,70.69164126474885,0.5357142686843872
+Environment/Cumulative Reward,continuation,3900000,70.86454149642813,0.5098039507865906
+Environment/Cumulative Reward,continuation,3910000,71.05958831468452,0.23333333432674408
+Environment/Cumulative Reward,continuation,3920000,71.25495311577349,0.7111111283302307
+Environment/Cumulative Reward,continuation,3930000,71.43116778293479,0.7027027010917664
+Environment/Cumulative Reward,continuation,3940000,71.62140461364615,0.6774193644523621
+Environment/Cumulative Reward,continuation,3950000,71.784070700002,0.6944444179534912
+Environment/Cumulative Reward,continuation,3960000,71.98733404635617,0.7441860437393188
+Environment/Cumulative Reward,continuation,3970000,72.18368080217867,0.8421052694320679
+Environment/Cumulative Reward,continuation,3980000,72.34816080092618,0.6756756901741028
+Environment/Cumulative Reward,continuation,3990000,72.54371796607205,0.6603773832321167
+Environment/Cumulative Reward,continuation,4000000,72.73774531840512,0.4642857015132904
+Environment/Cumulative Reward,continuation,4010000,72.90048698345053,0.3513513505458832
+Environment/Cumulative Reward,continuation,4020000,73.09456553219982,0.7692307829856873
+Environment/Cumulative Reward,continuation,4030000,73.26173634687294,0.5454545617103577
+Environment/Cumulative Reward,continuation,4040000,73.45639869927594,0.5769230723381042
+Environment/Cumulative Reward,continuation,4050000,73.64646648326743,0.5306122303009033
+Environment/Cumulative Reward,continuation,4060000,73.81965693393576,0.6511628031730652
+Environment/Cumulative Reward,continuation,4070000,74.0139694309158,0.6585366129875183
+Environment/Cumulative Reward,continuation,4080000,74.18050961652625,0.6111111044883728
+Environment/Cumulative Reward,continuation,4090000,74.38014606792954,0.5952380895614624
+Environment/Cumulative Reward,continuation,4100000,74.5728431161168,0.21875
+Environment/Cumulative Reward,continuation,4110000,74.74577506938803,0.5675675868988037
+Environment/Cumulative Reward,continuation,4120000,74.93649888196815,0.6590909361839294
+Environment/Cumulative Reward,continuation,4130000,75.1086788829091,0.8684210777282715
+Environment/Cumulative Reward,continuation,4140000,75.3102522349281,0.6382978558540344
+Environment/Cumulative Reward,continuation,4150000,75.50693993329236,0.8205128312110901
+Environment/Cumulative Reward,continuation,4160000,75.68612493434776,0.6170212626457214
+Environment/Cumulative Reward,continuation,4170000,75.87662163336306,0.5869565010070801
+Environment/Cumulative Reward,continuation,4180000,76.0516977365735,0.7551020383834839
+Environment/Cumulative Reward,continuation,4190000,76.25132561682888,0.5897436141967773
+Environment/Cumulative Reward,continuation,4200000,76.45265104928839,0.5471698045730591
+Environment/Cumulative Reward,continuation,4210000,76.61697153408555,0.6341463327407837
+Environment/Cumulative Reward,continuation,4220000,76.81126864909359,0.4464285671710968
+Environment/Cumulative Reward,continuation,4230000,76.98502083380251,0.6818181872367859
+Environment/Cumulative Reward,continuation,4240000,77.17895046630728,0.7575757503509521
+Environment/Cumulative Reward,continuation,4250000,77.37507871944932,0.695652186870575
+Environment/Cumulative Reward,continuation,4260000,77.54616911569465,0.7708333134651184
+Environment/Cumulative Reward,continuation,4270000,77.74580623069633,0.5952380895614624
+Environment/Cumulative Reward,continuation,4280000,77.90888361691663,0.7777777910232544
+Environment/Cumulative Reward,continuation,4290000,78.1065152660929,0.7333333492279053
+Environment/Cumulative Reward,continuation,4300000,78.29922461667884,0.6800000071525574
+Environment/Cumulative Reward,continuation,4310000,78.48607100009151,0.6734693646430969
+Environment/Cumulative Reward,continuation,4320000,78.68490144967267,0.5833333134651184
+Environment/Cumulative Reward,continuation,4330000,78.87985701719154,0.8157894611358643
+Environment/Cumulative Reward,continuation,4340000,79.04034661610154,0.7254902124404907
+Environment/Cumulative Reward,continuation,4350000,79.24400075037508,0.6097561120986938
+Environment/Cumulative Reward,continuation,4360000,79.41276831785072,0.5762711763381958
+Environment/Cumulative Reward,continuation,4370000,79.61160551467765,0.6875
+Environment/Cumulative Reward,continuation,4380000,79.80127876360444,0.5681818127632141
+Environment/Cumulative Reward,continuation,4390000,79.9692681328379,0.7209302186965942
+Environment/Cumulative Reward,continuation,4400000,80.16829996664552,0.6000000238418579
+Environment/Cumulative Reward,continuation,4410000,80.33312593459317,0.574999988079071
+Environment/Cumulative Reward,continuation,4420000,80.52913616259126,0.574999988079071
+Environment/Cumulative Reward,continuation,4430000,80.72646663347113,0.7837837934494019
+Environment/Cumulative Reward,continuation,4440000,80.88751154898831,0.6470588445663452
+Environment/Cumulative Reward,continuation,4450000,81.07714474756746,0.7857142686843872
+Environment/Cumulative Reward,continuation,4460000,81.24353753486503,0.75
+Environment/Cumulative Reward,continuation,4470000,81.43787765263745,0.6774193644523621
+Environment/Cumulative Reward,continuation,4480000,81.63309285004168,0.7948718070983887
+Environment/Cumulative Reward,continuation,4490000,81.79221136330791,0.7446808218955994
+Environment/Cumulative Reward,continuation,4500000,81.98869551578392,0.7966101765632629
+Environment/Cumulative Reward,continuation,4510000,82.15201191662976,0.7179487347602844
+Environment/Cumulative Reward,continuation,4520000,82.34566963274507,0.6481481194496155
+Environment/Cumulative Reward,continuation,4530000,82.5431233342412,0.7941176295280457
+Environment/Cumulative Reward,continuation,4540000,82.70482806920239,0.5882353186607361
+Environment/Cumulative Reward,continuation,4550000,82.8970063821398,0.760869562625885
+Environment/Cumulative Reward,continuation,4560000,83.0589526510162,0.6000000238418579
+Environment/Cumulative Reward,continuation,4570000,83.25235926865766,0.6200000047683716
+Environment/Cumulative Reward,continuation,4580000,83.43567640144853,0.8275862336158752
+Environment/Cumulative Reward,continuation,4590000,83.60482773144274,0.6491228342056274
+Environment/Cumulative Reward,continuation,4600000,83.7915106669985,0.7457627058029175
+Environment/Cumulative Reward,continuation,4610000,83.99530404964317,0.6595744490623474
+Environment/Cumulative Reward,continuation,4620000,84.15275463421374,0.5348837375640869
+Environment/Cumulative Reward,continuation,4630000,84.37640799839525,0.6415094137191772
+Environment/Cumulative Reward,continuation,4640000,84.57695906717805,0.7317073345184326
+Environment/Cumulative Reward,continuation,4650000,84.7710880851669,0.694915235042572
+Environment/Cumulative Reward,continuation,4660000,84.96715098380277,0.5952380895614624
+Environment/Cumulative Reward,continuation,4670000,85.12819248596061,0.6585366129875183
+Environment/Cumulative Reward,continuation,4680000,85.32021483341086,0.699999988079071
+Environment/Cumulative Reward,continuation,4690000,85.48037109930543,0.6511628031730652
+Environment/Cumulative Reward,continuation,4700000,85.67145748296608,0.6734693646430969
+Environment/Cumulative Reward,continuation,4710000,85.87848448116807,0.7200000286102295
+Environment/Cumulative Reward,continuation,4720000,86.03508155106732,0.5348837375640869
+Environment/Cumulative Reward,continuation,4730000,86.23049431800077,0.7450980544090271
+Environment/Cumulative Reward,continuation,4740000,86.39539003133008,0.6666666865348816
+Environment/Cumulative Reward,continuation,4750000,86.58742186386614,0.7045454382896423
+Environment/Cumulative Reward,continuation,4760000,86.77963878074516,0.6521739363670349
+Environment/Cumulative Reward,continuation,4770000,86.94581716616182,0.6842105388641357
+Environment/Cumulative Reward,continuation,4780000,87.14454794882961,0.7872340679168701
+Environment/Cumulative Reward,continuation,4790000,87.30510754743446,0.7777777910232544
+Environment/Cumulative Reward,continuation,4800000,87.48880723475644,0.6037735939025879
+Environment/Cumulative Reward,continuation,4810000,87.68454358338543,0.8135592937469482
+Environment/Cumulative Reward,continuation,4820000,87.85230775037635,0.5833333134651184
+Environment/Cumulative Reward,continuation,4830000,88.04221343357591,0.6875
+Environment/Cumulative Reward,continuation,4840000,88.19531419832735,0.6666666865348816
+Environment/Cumulative Reward,continuation,4850000,88.39224756716915,0.875
+Environment/Cumulative Reward,continuation,4860000,88.57803641715873,0.7755101919174194
+Environment/Cumulative Reward,continuation,4870000,88.74861583073168,0.6603773832321167
+Environment/Cumulative Reward,continuation,4880000,88.9368649498545,0.6379310488700867
+Environment/Cumulative Reward,continuation,4890000,89.12978619892625,0.6315789222717285
+Environment/Cumulative Reward,continuation,4900000,89.28917538483171,0.6511628031730652
+Environment/Cumulative Reward,continuation,4910000,89.48646288473634,0.6779661178588867
+Environment/Cumulative Reward,continuation,4920000,89.6468764638824,0.6086956262588501
+Environment/Cumulative Reward,continuation,4930000,89.83754468519716,0.686274528503418
+Environment/Cumulative Reward,continuation,4940000,90.02971761782197,0.7627118825912476
+Environment/Cumulative Reward,continuation,4950000,90.19243225017416,0.6538461446762085
+Environment/Cumulative Reward,continuation,4960000,90.3905430332743,0.695652186870575
+Environment/Cumulative Reward,continuation,4970000,90.55494026501206,0.7017543911933899
+Environment/Cumulative Reward,continuation,4980000,90.74778513271836,0.6875
+Environment/Cumulative Reward,continuation,4990000,90.9361139472249,0.7631579041481018
+Environment/Cumulative Reward,continuation,5000000,91.10187230268347,0.7027027010917664
+GangFight/LearnerWin,original,10000,0.13718174695968627,0.20430107414722443
+GangFight/LearnerWin,original,20000,0.30065588156382245,0.19780220091342926
+GangFight/LearnerWin,original,30000,0.44159934918085736,0.20512820780277252
+GangFight/LearnerWin,original,40000,0.6054446816444397,0.20930232107639313
+GangFight/LearnerWin,original,50000,0.7754409193992615,0.22727273404598236
+GangFight/LearnerWin,original,60000,0.9132229487101237,0.1428571492433548
+GangFight/LearnerWin,original,70000,1.088353399435679,0.16455696523189545
+GangFight/LearnerWin,original,80000,1.229561197757721,0.2405063360929489
+GangFight/LearnerWin,original,90000,1.4030822316805522,0.1627907007932663
+GangFight/LearnerWin,original,100000,1.5819385290145873,0.21250000596046448
+GangFight/LearnerWin,original,110000,1.7295671820640564,0.20000000298023224
+GangFight/LearnerWin,original,120000,1.9073291023572285,0.232876718044281
+GangFight/LearnerWin,original,130000,2.049011218547821,0.31147539615631104
+GangFight/LearnerWin,original,140000,2.229893167813619,0.28358209133148193
+GangFight/LearnerWin,original,150000,2.4098215619723002,0.22857142984867096
+GangFight/LearnerWin,original,160000,2.5593157490094502,0.2222222238779068
+GangFight/LearnerWin,original,170000,2.7375228007634482,0.21739129722118378
+GangFight/LearnerWin,original,180000,2.8837798476219176,0.2881355881690979
+GangFight/LearnerWin,original,190000,3.060618583361308,0.2549019753932953
+GangFight/LearnerWin,original,200000,3.238092331091563,0.2068965584039688
+GangFight/LearnerWin,original,210000,3.3833831826845806,0.3095238208770752
+GangFight/LearnerWin,original,220000,3.5633544325828552,0.40816327929496765
+GangFight/LearnerWin,original,230000,3.7129540125528973,0.30188679695129395
+GangFight/LearnerWin,original,240000,3.895610535144806,0.32499998807907104
+GangFight/LearnerWin,original,250000,4.087429535388947,0.3125
+GangFight/LearnerWin,original,260000,4.242301766077677,0.2631579041481018
+GangFight/LearnerWin,original,270000,4.435435116291046,0.3636363744735718
+GangFight/LearnerWin,original,280000,4.622837483882904,0.3255814015865326
+GangFight/LearnerWin,original,290000,4.785068599383036,0.2195121943950653
+GangFight/LearnerWin,original,300000,4.984348364671072,0.32499998807907104
+GangFight/LearnerWin,original,310000,5.152545698483785,0.4054054021835327
+GangFight/LearnerWin,original,320000,5.3471424659093225,0.2857142984867096
+GangFight/LearnerWin,original,330000,5.545378967126211,0.3333333432674408
+GangFight/LearnerWin,original,340000,5.707601165771484,0.29629629850387573
+GangFight/LearnerWin,original,350000,5.900873998800914,0.20000000298023224
+GangFight/LearnerWin,original,360000,6.076510949929555,0.34210526943206787
+GangFight/LearnerWin,original,370000,6.285592945416768,0.4736842215061188
+GangFight/LearnerWin,original,380000,6.501026666164398,0.2857142984867096
+GangFight/LearnerWin,original,390000,6.668075585365296,0.36000001430511475
+GangFight/LearnerWin,original,400000,6.8642283320426944,0.2857142984867096
+GangFight/LearnerWin,original,410000,7.041989763577779,0.37037035822868347
+GangFight/LearnerWin,original,420000,7.231562149524689,0.3636363744735718
+GangFight/LearnerWin,original,430000,7.421627314885457,0.1428571492433548
+GangFight/LearnerWin,original,440000,7.591161382198334,0.4761904776096344
+GangFight/LearnerWin,original,450000,7.7879244963328045,0.5
+GangFight/LearnerWin,original,460000,7.960680615901947,0.47058823704719543
+GangFight/LearnerWin,original,470000,8.154402363300324,0.4000000059604645
+GangFight/LearnerWin,original,480000,8.346932117144267,0.4444444477558136
+GangFight/LearnerWin,original,490000,8.518696431318919,0.4736842215061188
+GangFight/LearnerWin,original,500000,8.717696384588878,0.3333333432674408
+GangFight/LearnerWin,original,510000,8.897832413514456,0.3076923191547394
+GangFight/LearnerWin,original,520000,9.103831799825032,0.3636363744735718
+GangFight/LearnerWin,original,530000,9.304262252648671,0.3125
+GangFight/LearnerWin,original,540000,9.490054031213125,0.3181818127632141
+GangFight/LearnerWin,original,550000,9.71537739833196,0.3684210479259491
+GangFight/LearnerWin,original,560000,9.921144231160481,0.30000001192092896
+GangFight/LearnerWin,original,570000,10.09780445098877,0.4761904776096344
+GangFight/LearnerWin,original,580000,10.30606654882431,0.40909090638160706
+GangFight/LearnerWin,original,590000,10.480095549424489,0.3448275923728943
+GangFight/LearnerWin,original,600000,10.686073784033457,0.3571428656578064
+GangFight/LearnerWin,original,610000,10.892411613464356,0.2142857164144516
+GangFight/LearnerWin,original,620000,11.069966967900594,0.5600000023841858
+GangFight/LearnerWin,original,630000,11.276074012120565,0.3571428656578064
+GangFight/LearnerWin,original,640000,11.45709368387858,0.3333333432674408
+GangFight/LearnerWin,original,650000,11.660238750775655,0.25
+GangFight/LearnerWin,original,660000,11.876131717363993,0.5
+GangFight/LearnerWin,original,670000,12.062184166908263,0.46666666865348816
+GangFight/LearnerWin,original,680000,12.273420083522797,0.3499999940395355
+GangFight/LearnerWin,original,690000,12.448538565635682,0.4117647111415863
+GangFight/LearnerWin,original,700000,12.66052416563034,0.36000001430511475
+GangFight/LearnerWin,original,710000,12.869500680764515,0.3478260934352875
+GangFight/LearnerWin,original,720000,13.06082573334376,0.2666666805744171
+GangFight/LearnerWin,original,730000,13.263116947809856,0.4444444477558136
+GangFight/LearnerWin,original,740000,13.447196181615194,0.4000000059604645
+GangFight/LearnerWin,original,750000,13.659172817071278,0.375
+GangFight/LearnerWin,original,760000,13.864108967781068,0.1764705926179886
+GangFight/LearnerWin,original,770000,14.042749532063802,0.3571428656578064
+GangFight/LearnerWin,original,780000,14.232931665579478,0.4285714328289032
+GangFight/LearnerWin,original,790000,14.4067107518514,0.1764705926179886
+GangFight/LearnerWin,original,800000,14.60517479578654,0.30434781312942505
+GangFight/LearnerWin,original,810000,14.813646785418193,0.42105263471603394
+GangFight/LearnerWin,original,820000,14.9753564675649,0.42105263471603394
+GangFight/LearnerWin,original,830000,15.166968047618866,0.3181818127632141
+GangFight/LearnerWin,original,840000,15.34415389696757,0.3333333432674408
+GangFight/LearnerWin,original,850000,15.533387430508931,0.4399999976158142
+GangFight/LearnerWin,original,860000,15.735833048820496,0.40909090638160706
+GangFight/LearnerWin,original,870000,15.899988766511282,0.2380952388048172
+GangFight/LearnerWin,original,880000,16.107312281926472,0.3076923191547394
+GangFight/LearnerWin,original,890000,16.303081115086872,0.4545454680919647
+GangFight/LearnerWin,original,900000,16.47415571610133,0.32258063554763794
+GangFight/LearnerWin,original,910000,16.67807866334915,0.4000000059604645
+GangFight/LearnerWin,original,920000,16.837620329856872,0.31578946113586426
+GangFight/LearnerWin,original,930000,17.04023591677348,0.4444444477558136
+GangFight/LearnerWin,original,940000,17.23428253332774,0.2666666805744171
+GangFight/LearnerWin,original,950000,17.408187798659007,0.4166666567325592
+GangFight/LearnerWin,original,960000,17.60819878578186,0.23076923191547394
+GangFight/LearnerWin,original,970000,17.776303931077322,0.36000001430511475
+GangFight/LearnerWin,original,980000,17.979183451334634,0.3571428656578064
+GangFight/LearnerWin,original,990000,18.18260306517283,0.38461539149284363
+GangFight/LearnerWin,original,1000000,18.350979514916737,0.375
+GangFight/LearnerWin,original,1010000,18.56121516227722,0.46666666865348816
+GangFight/LearnerWin,original,1020000,18.71638303200404,0.27272728085517883
+GangFight/LearnerWin,original,1030000,18.921047163009643,0.4285714328289032
+GangFight/LearnerWin,original,1040000,19.12991348107656,0.4000000059604645
+GangFight/LearnerWin,original,1050000,19.302990567684173,0.25
+GangFight/LearnerWin,original,1060000,19.505132416884106,0.260869562625885
+GangFight/LearnerWin,original,1070000,19.687462663650514,0.4166666567325592
+GangFight/LearnerWin,original,1080000,19.903544799486795,0.30000001192092896
+GangFight/LearnerWin,original,1090000,20.106868314743043,0.47826087474823
+GangFight/LearnerWin,original,1100000,20.28371783097585,0.1538461595773697
+GangFight/LearnerWin,original,1110000,20.476449914773305,0.20000000298023224
+GangFight/LearnerWin,original,1120000,20.65089931488037,0.5
+GangFight/LearnerWin,original,1130000,20.856396198272705,0.3499999940395355
+GangFight/LearnerWin,original,1140000,21.053834501902262,0.29411765933036804
+GangFight/LearnerWin,original,1150000,21.23293591340383,0.3684210479259491
+GangFight/LearnerWin,original,1160000,21.42502764860789,0.3529411852359772
+GangFight/LearnerWin,original,1170000,21.620314633846284,0.4166666567325592
+GangFight/LearnerWin,original,1180000,21.837434101104737,0.3076923191547394
+GangFight/LearnerWin,original,1190000,22.056030865510305,0.4000000059604645
+GangFight/LearnerWin,original,1200000,22.229812149206797,0.3684210479259491
+GangFight/LearnerWin,original,1210000,22.43762685060501,0.3913043439388275
+GangFight/LearnerWin,original,1220000,22.63609635035197,0.3214285671710968
+GangFight/LearnerWin,original,1230000,22.813186764717102,0.3571428656578064
+GangFight/LearnerWin,original,1240000,23.008223513762157,0.375
+GangFight/LearnerWin,original,1250000,23.200473697980247,0.4375
+GangFight/LearnerWin,original,1260000,23.394815850257874,0.25
+GangFight/LearnerWin,original,1270000,23.59712976614634,0.3636363744735718
+GangFight/LearnerWin,original,1280000,23.765956314404807,0.42105263471603394
+GangFight/LearnerWin,original,1290000,23.965944917996726,0.2222222238779068
+GangFight/LearnerWin,original,1300000,24.140184700489044,0.21052631735801697
+GangFight/LearnerWin,original,1310000,24.35518219868342,0.3199999928474426
+GangFight/LearnerWin,original,1320000,24.55131424665451,0.4375
+GangFight/LearnerWin,original,1330000,24.721856367588043,0.3529411852359772
+GangFight/LearnerWin,original,1340000,24.93747559785843,0.3181818127632141
+GangFight/LearnerWin,continuation,1350000,25.109969685070002,0.3499999940395355
+GangFight/LearnerWin,continuation,1360000,25.266323186548835,0.5
+GangFight/LearnerWin,continuation,1370000,25.400369780850692,0.4285714328289032
+GangFight/LearnerWin,continuation,1380000,25.562971132588668,0.1666666716337204
+GangFight/LearnerWin,continuation,1390000,25.69841938176978,0.42105263471603394
+GangFight/LearnerWin,continuation,1400000,25.866572918089513,0.3076923191547394
+GangFight/LearnerWin,continuation,1410000,26.038751250100418,0.46666666865348816
+GangFight/LearnerWin,continuation,1420000,26.18255250214764,0.20000000298023224
+GangFight/LearnerWin,continuation,1430000,26.348490366928065,0.3571428656578064
+GangFight/LearnerWin,continuation,1440000,26.492101933153755,0.4285714328289032
+GangFight/LearnerWin,continuation,1450000,26.664418313495602,0.3125
+GangFight/LearnerWin,continuation,1460000,26.834949514858213,0.1666666716337204
+GangFight/LearnerWin,continuation,1470000,26.97321698426434,0.2222222238779068
+GangFight/LearnerWin,continuation,1480000,27.139848849765745,0.4375
+GangFight/LearnerWin,continuation,1490000,27.283452583941106,0.3333333432674408
+GangFight/LearnerWin,continuation,1500000,27.466587485464697,0.1764705926179886
+GangFight/LearnerWin,continuation,1510000,27.626104916723854,0.3333333432674408
+GangFight/LearnerWin,continuation,1520000,27.76994305212526,0.4615384638309479
+GangFight/LearnerWin,continuation,1530000,27.942935750476803,0.42105263471603394
+GangFight/LearnerWin,continuation,1540000,28.08405668496319,0.2222222238779068
+GangFight/LearnerWin,continuation,1550000,28.255549333087888,0.3684210479259491
+GangFight/LearnerWin,continuation,1560000,28.429122183315243,0.3333333432674408
+GangFight/LearnerWin,continuation,1570000,28.57276100078452,0.29411765933036804
+GangFight/LearnerWin,continuation,1580000,28.746196351043668,0.3333333432674408
+GangFight/LearnerWin,continuation,1590000,28.889990367087012,0.17241379618644714
+GangFight/LearnerWin,continuation,1600000,29.0513914004885,0.375
+GangFight/LearnerWin,continuation,1610000,29.22989984908927,0.3478260934352875
+GangFight/LearnerWin,continuation,1620000,29.37198278267412,0.1875
+GangFight/LearnerWin,continuation,1630000,29.54238821823625,0.43478259444236755
+GangFight/LearnerWin,continuation,1640000,29.68918906608451,0.3333333432674408
+GangFight/LearnerWin,continuation,1650000,29.867627352071093,0.3125
+GangFight/LearnerWin,continuation,1660000,30.03618575095364,0.5333333611488342
+GangFight/LearnerWin,continuation,1670000,30.181814246964738,0.4000000059604645
+GangFight/LearnerWin,continuation,1680000,30.36120229720303,0.4000000059604645
+GangFight/LearnerWin,continuation,1690000,30.511327800743068,0.1875
+GangFight/LearnerWin,continuation,1700000,30.67804184912869,0.3076923191547394
+GangFight/LearnerWin,continuation,1710000,30.857430984171515,0.5
+GangFight/LearnerWin,continuation,1720000,31.00719141720959,0.3571428656578064
+GangFight/LearnerWin,continuation,1730000,31.178557866406724,0.3571428656578064
+GangFight/LearnerWin,continuation,1740000,31.36039981602856,0.1875
+GangFight/LearnerWin,continuation,1750000,31.508284280292475,0.529411792755127
+GangFight/LearnerWin,continuation,1760000,31.68407468159227,0.4285714328289032
+GangFight/LearnerWin,continuation,1770000,31.827509432626055,0.29411765933036804
+GangFight/LearnerWin,continuation,1780000,32.00304061729936,0.3684210479259491
+GangFight/LearnerWin,continuation,1790000,32.18384659845857,0.3333333432674408
+GangFight/LearnerWin,continuation,1800000,32.319585463993036,0.3125
+GangFight/LearnerWin,continuation,1810000,32.49972374994783,0.2380952388048172
+GangFight/LearnerWin,continuation,1820000,32.6490502015673,0.42105263471603394
+GangFight/LearnerWin,continuation,1830000,32.8325378831151,0.3125
+GangFight/LearnerWin,continuation,1840000,33.00125804900357,0.4285714328289032
+GangFight/LearnerWin,continuation,1850000,33.153475198738064,0.31578946113586426
+GangFight/LearnerWin,continuation,1860000,33.33131765285361,0.4444444477558136
+GangFight/LearnerWin,continuation,1870000,33.477812768610605,0.47058823704719543
+GangFight/LearnerWin,continuation,1880000,33.65506523211031,0.5
+GangFight/LearnerWin,continuation,1890000,33.83580051818717,0.3499999940395355
+GangFight/LearnerWin,continuation,1900000,33.98038483618924,0.380952388048172
+GangFight/LearnerWin,continuation,1910000,34.160293350212065,0.3125
+GangFight/LearnerWin,continuation,1920000,34.30736913441845,0.4736842215061188
+GangFight/LearnerWin,continuation,1930000,34.48242816685864,0.2666666805744171
+GangFight/LearnerWin,continuation,1940000,34.6558618362668,0.375
+GangFight/LearnerWin,continuation,1950000,34.810593614570585,0.3684210479259491
+GangFight/LearnerWin,continuation,1960000,34.98181686956911,0.3333333432674408
+GangFight/LearnerWin,continuation,1970000,35.13355783382285,0.2857142984867096
+GangFight/LearnerWin,continuation,1980000,35.30786651531089,0.380952388048172
+GangFight/LearnerWin,continuation,1990000,35.48865923244981,0.5625
+GangFight/LearnerWin,continuation,2000000,35.636288715990666,0.3333333432674408
+GangFight/LearnerWin,continuation,2010000,35.81055296817649,0.5
+GangFight/LearnerWin,continuation,2020000,35.96826316673784,0.23529411852359772
+GangFight/LearnerWin,continuation,2030000,36.14142198323437,0.4285714328289032
+GangFight/LearnerWin,continuation,2040000,36.31304639736045,0.5714285969734192
+GangFight/LearnerWin,continuation,2050000,36.46683329899339,0.3333333432674408
+GangFight/LearnerWin,continuation,2060000,36.647376880638085,0.4375
+GangFight/LearnerWin,continuation,2070000,36.80703921873598,0.5714285969734192
+GangFight/LearnerWin,continuation,2080000,36.985964915744745,0.2916666567325592
+GangFight/LearnerWin,continuation,2090000,37.167596981517754,0.4285714328289032
+GangFight/LearnerWin,continuation,2100000,37.32560854911038,0.5714285969734192
+GangFight/LearnerWin,continuation,2110000,37.5136920666618,0.4000000059604645
+GangFight/LearnerWin,continuation,2120000,37.69397525150804,0.4000000059604645
+GangFight/LearnerWin,continuation,2130000,37.85415616591005,0.4285714328289032
+GangFight/LearnerWin,continuation,2140000,38.03291351556012,0.5714285969734192
+GangFight/LearnerWin,continuation,2150000,38.19041985034176,0.2857142984867096
+GangFight/LearnerWin,continuation,2160000,38.37823886632153,0.4000000059604645
+GangFight/LearnerWin,continuation,2170000,38.56583939948905,0.5714285969734192
+GangFight/LearnerWin,continuation,2180000,38.734958213162706,0.4285714328289032
+GangFight/LearnerWin,continuation,2190000,38.920985366495735,0.2857142984867096
+GangFight/LearnerWin,continuation,2200000,39.0859692192001,0.3333333432674408
+GangFight/LearnerWin,continuation,2210000,39.26751661458839,0.42105263471603394
+GangFight/LearnerWin,continuation,2220000,39.44976284662116,0.3333333432674408
+GangFight/LearnerWin,continuation,2230000,39.60941368102261,0.4166666567325592
+GangFight/LearnerWin,continuation,2240000,39.79807128269701,0.5
+GangFight/LearnerWin,continuation,2250000,39.96984623034029,0.5
+GangFight/LearnerWin,continuation,2260000,40.15040378331371,0.4736842215061188
+GangFight/LearnerWin,continuation,2270000,40.334464082710234,0.2142857164144516
+GangFight/LearnerWin,continuation,2280000,40.50294290144472,0.4166666567325592
+GangFight/LearnerWin,continuation,2290000,40.696657019448566,0.2857142984867096
+GangFight/LearnerWin,continuation,2300000,40.84719461758165,0.47826087474823
+GangFight/LearnerWin,continuation,2310000,41.045570049278226,0.5789473652839661
+GangFight/LearnerWin,continuation,2320000,41.22791316667426,0.4285714328289032
+GangFight/LearnerWin,continuation,2330000,41.37765178441235,0.5652173757553101
+GangFight/LearnerWin,continuation,2340000,41.561692998401604,0.6000000238418579
+GangFight/LearnerWin,continuation,2350000,41.72358566680778,0.40909090638160706
+GangFight/LearnerWin,continuation,2360000,41.90719483056891,0.4545454680919647
+GangFight/LearnerWin,continuation,2370000,42.096532866947136,0.5384615659713745
+GangFight/LearnerWin,continuation,2380000,42.2661311523043,0.3529411852359772
+GangFight/LearnerWin,continuation,2390000,42.459685565622934,0.5263158082962036
+GangFight/LearnerWin,continuation,2400000,42.61832846561301,0.5789473652839661
+GangFight/LearnerWin,continuation,2410000,42.804116699687924,0.4117647111415863
+GangFight/LearnerWin,continuation,2420000,42.99352003096768,0.6190476417541504
+GangFight/LearnerWin,continuation,2430000,43.15438086747357,0.5714285969734192
+GangFight/LearnerWin,continuation,2440000,43.342546102992976,0.529411792755127
+GangFight/LearnerWin,continuation,2450000,43.50055971701173,0.625
+GangFight/LearnerWin,continuation,2460000,43.69111403385032,0.43478259444236755
+GangFight/LearnerWin,continuation,2470000,43.880371898007674,0.4761904776096344
+GangFight/LearnerWin,continuation,2480000,44.05033231734463,0.4642857015132904
+GangFight/LearnerWin,continuation,2490000,44.23429926792014,0.47826087474823
+GangFight/LearnerWin,continuation,2500000,44.42679398218024,0.7200000286102295
+GangFight/LearnerWin,continuation,2510000,44.59449691533276,0.5454545617103577
+GangFight/LearnerWin,continuation,2520000,44.78553538480628,0.4444444477558136
+GangFight/LearnerWin,continuation,2530000,44.94113281328706,0.59375
+GangFight/LearnerWin,continuation,2540000,45.14130841651786,0.4583333432674408
+GangFight/LearnerWin,continuation,2550000,45.33340508301286,0.6153846383094788
+GangFight/LearnerWin,continuation,2560000,45.490831682674376,0.5789473652839661
+GangFight/LearnerWin,continuation,2570000,45.68172048488486,0.4761904776096344
+GangFight/LearnerWin,continuation,2580000,45.855411964249896,0.5909090638160706
+GangFight/LearnerWin,continuation,2590000,46.04786048093665,0.4000000059604645
+GangFight/LearnerWin,continuation,2600000,46.224824231457994,0.5357142686843872
+GangFight/LearnerWin,continuation,2610000,46.38743786572643,0.46666666865348816
+GangFight/LearnerWin,continuation,2620000,46.57564223368196,0.5
+GangFight/LearnerWin,continuation,2630000,46.75392275014747,0.6818181872367859
+GangFight/LearnerWin,continuation,2640000,46.93996473311611,0.44999998807907104
+GangFight/LearnerWin,continuation,2650000,47.124442499470995,0.5945945978164673
+GangFight/LearnerWin,continuation,2660000,47.29676163354743,0.7272727489471436
+GangFight/LearnerWin,continuation,2670000,47.48548559903332,0.6666666865348816
+GangFight/LearnerWin,continuation,2680000,47.654456466031355,0.65625
+GangFight/LearnerWin,continuation,2690000,47.84102278311281,0.5714285969734192
+GangFight/LearnerWin,continuation,2700000,48.02104878186413,0.5789473652839661
+GangFight/LearnerWin,continuation,2710000,48.18434066533276,0.5925925970077515
+GangFight/LearnerWin,continuation,2720000,48.376208930802626,0.6428571343421936
+GangFight/LearnerWin,continuation,2730000,48.551067898265806,0.523809552192688
+GangFight/LearnerWin,continuation,2740000,48.743259352040575,0.6216216087341309
+GangFight/LearnerWin,continuation,2750000,48.95133511383562,0.5833333134651184
+GangFight/LearnerWin,continuation,2760000,49.12310871838757,0.5625
+GangFight/LearnerWin,continuation,2770000,49.32222991545229,0.6296296119689941
+GangFight/LearnerWin,continuation,2780000,49.53398333151369,0.625
+GangFight/LearnerWin,continuation,2790000,49.72761696735252,0.7096773982048035
+GangFight/LearnerWin,continuation,2800000,49.933845883202835,0.6666666865348816
+GangFight/LearnerWin,continuation,2810000,50.099203000061,0.6521739363670349
+GangFight/LearnerWin,continuation,2820000,50.29315036693443,0.692307710647583
+GangFight/LearnerWin,continuation,2830000,50.48956602969993,0.6399999856948853
+GangFight/LearnerWin,continuation,2840000,50.647923117471024,0.5925925970077515
+GangFight/LearnerWin,continuation,2850000,50.84129965066143,0.782608687877655
+GangFight/LearnerWin,continuation,2860000,51.00552746613054,0.6071428656578064
+GangFight/LearnerWin,continuation,2870000,51.196033368102995,0.6000000238418579
+GangFight/LearnerWin,continuation,2880000,51.39529468376665,0.6666666865348816
+GangFight/LearnerWin,continuation,2890000,51.55807901779044,0.5600000023841858
+GangFight/LearnerWin,continuation,2900000,51.750236632021554,0.6829268336296082
+GangFight/LearnerWin,continuation,2910000,51.92031583546826,0.692307710647583
+GangFight/LearnerWin,continuation,2920000,52.10757778246431,0.7333333492279053
+GangFight/LearnerWin,continuation,2930000,52.30350620110063,0.5714285969734192
+GangFight/LearnerWin,continuation,2940000,52.472478582056645,0.7575757503509521
+GangFight/LearnerWin,continuation,2950000,52.66426958401232,0.6190476417541504
+GangFight/LearnerWin,continuation,2960000,52.82619425216544,0.7647058963775635
+GangFight/LearnerWin,continuation,2970000,53.01802918274431,0.6896551847457886
+GangFight/LearnerWin,continuation,2980000,53.2395319159749,0.7222222089767456
+GangFight/LearnerWin,continuation,2990000,53.49120548326997,0.7272727489471436
+GangFight/LearnerWin,continuation,3000000,53.91104140042492,0.6000000238418579
+GangFight/LearnerWin,continuation,3010000,54.32627651849616,0.6388888955116272
+GangFight/LearnerWin,continuation,3020000,54.74769345282742,0.6666666865348816
+GangFight/LearnerWin,continuation,3030000,54.94774026631543,0.6451612710952759
+GangFight/LearnerWin,continuation,3040000,55.11240540106325,0.7096773982048035
+GangFight/LearnerWin,continuation,3050000,55.300432198834706,0.7250000238418579
+GangFight/LearnerWin,continuation,3060000,55.491945868325516,0.6341463327407837
+GangFight/LearnerWin,continuation,3070000,55.65840181667833,0.7222222089767456
+GangFight/LearnerWin,continuation,3080000,55.85036405085751,0.6486486196517944
+GangFight/LearnerWin,continuation,3090000,56.011381985338815,0.7857142686843872
+GangFight/LearnerWin,continuation,3100000,56.200534249933845,0.7222222089767456
+GangFight/LearnerWin,continuation,3110000,56.39838450113166,0.6896551847457886
+GangFight/LearnerWin,continuation,3120000,56.54839138348131,0.6363636255264282
+GangFight/LearnerWin,continuation,3130000,56.74585683503974,0.7200000286102295
+GangFight/LearnerWin,continuation,3140000,56.903978401017476,0.6111111044883728
+GangFight/LearnerWin,continuation,3150000,57.099994251720396,0.7567567825317383
+GangFight/LearnerWin,continuation,3160000,57.29938256501385,0.6818181872367859
+GangFight/LearnerWin,continuation,3170000,57.459396649988776,0.7941176295280457
+GangFight/LearnerWin,continuation,3180000,57.64305854796597,0.75
+GangFight/LearnerWin,continuation,3190000,57.808119517159746,0.6486486196517944
+GangFight/LearnerWin,continuation,3200000,58.01200769900509,0.6666666865348816
+GangFight/LearnerWin,continuation,3210000,58.20390008051424,0.6774193644523621
+GangFight/LearnerWin,continuation,3220000,58.37742146809129,0.7692307829856873
+GangFight/LearnerWin,continuation,3230000,58.566021249286614,0.6486486196517944
+GangFight/LearnerWin,continuation,3240000,58.732809799504565,0.6000000238418579
+GangFight/LearnerWin,continuation,3250000,58.92368499993511,0.7083333134651184
+GangFight/LearnerWin,continuation,3260000,59.12899176835247,0.6111111044883728
+GangFight/LearnerWin,continuation,3270000,59.297527016790994,0.6842105388641357
+GangFight/LearnerWin,continuation,3280000,59.497164735786406,0.8214285969734192
+GangFight/LearnerWin,continuation,3290000,59.65761903285214,0.7200000286102295
+GangFight/LearnerWin,continuation,3300000,59.85325873453645,0.8064516186714172
+GangFight/LearnerWin,continuation,3310000,60.053012281251235,0.800000011920929
+GangFight/LearnerWin,continuation,3320000,60.213442418567624,0.7777777910232544
+GangFight/LearnerWin,continuation,3330000,60.407258313489244,0.6388888955116272
+GangFight/LearnerWin,continuation,3340000,60.59898038466005,0.7142857313156128
+GangFight/LearnerWin,continuation,3350000,60.760708234302484,0.71875
+GangFight/LearnerWin,continuation,3360000,60.95766018389889,0.59375
+GangFight/LearnerWin,continuation,3370000,61.12056211788683,0.8461538553237915
+GangFight/LearnerWin,continuation,3380000,61.30804950157035,0.8787878751754761
+GangFight/LearnerWin,continuation,3390000,61.50852381546526,0.517241358757019
+GangFight/LearnerWin,continuation,3400000,61.66820903379946,0.6829268336296082
+GangFight/LearnerWin,continuation,3410000,61.86568258364229,0.75
+GangFight/LearnerWin,continuation,3420000,62.03206340232718,0.6551724076271057
+GangFight/LearnerWin,continuation,3430000,62.220946949315355,0.8055555820465088
+GangFight/LearnerWin,continuation,3440000,62.42006071566769,0.692307710647583
+GangFight/LearnerWin,continuation,3450000,62.58376666862993,0.7647058963775635
+GangFight/LearnerWin,continuation,3460000,62.784208899331375,0.8571428656578064
+GangFight/LearnerWin,continuation,3470000,62.9548429346008,0.6486486196517944
+GangFight/LearnerWin,continuation,3480000,63.139282367221796,0.6944444179534912
+GangFight/LearnerWin,continuation,3490000,63.340141401283226,0.7857142686843872
+GangFight/LearnerWin,continuation,3500000,63.50807098308432,0.8421052694320679
+GangFight/LearnerWin,continuation,3510000,63.706605583024306,0.7818182110786438
+GangFight/LearnerWin,continuation,3520000,63.86639911491899,0.8846153616905212
+GangFight/LearnerWin,continuation,3530000,64.05340076445766,0.6829268336296082
+GangFight/LearnerWin,continuation,3540000,64.25015858172604,0.6458333134651184
+GangFight/LearnerWin,continuation,3550000,64.42200770138928,0.760869562625885
+GangFight/LearnerWin,continuation,3560000,64.60611473480094,0.800000011920929
+GangFight/LearnerWin,continuation,3570000,64.77225316523739,0.7096773982048035
+GangFight/LearnerWin,continuation,3580000,64.97365258295564,0.7317073345184326
+GangFight/LearnerWin,continuation,3590000,65.15886682032773,0.7894737124443054
+GangFight/LearnerWin,continuation,3600000,65.33526368299354,0.7560975551605225
+GangFight/LearnerWin,continuation,3610000,65.52648681560386,0.8518518805503845
+GangFight/LearnerWin,continuation,3620000,65.69924688497413,0.7555555701255798
+GangFight/LearnerWin,continuation,3630000,65.88963833410769,0.7931034564971924
+GangFight/LearnerWin,continuation,3640000,66.07882866620251,0.692307710647583
+GangFight/LearnerWin,continuation,3650000,66.25423853555549,0.800000011920929
+GangFight/LearnerWin,continuation,3660000,66.43914136647412,0.8108108043670654
+GangFight/LearnerWin,continuation,3670000,66.63911475101341,0.8125
+GangFight/LearnerWin,continuation,3680000,66.81296210049817,0.8235294222831726
+GangFight/LearnerWin,continuation,3690000,67.01246378579962,0.8157894611358643
+GangFight/LearnerWin,continuation,3700000,67.17807044743725,0.7272727489471436
+GangFight/LearnerWin,continuation,3710000,67.36488756894299,0.8536585569381714
+GangFight/LearnerWin,continuation,3720000,67.55705068269599,0.8857142925262451
+GangFight/LearnerWin,continuation,3730000,67.72483508347699,0.7428571581840515
+GangFight/LearnerWin,continuation,3740000,67.91757972001263,0.7954545617103577
+GangFight/LearnerWin,continuation,3750000,68.08734941640724,0.800000011920929
+GangFight/LearnerWin,continuation,3760000,68.28322994867194,0.930232584476471
+GangFight/LearnerWin,continuation,3770000,68.48295660177101,0.8823529481887817
+GangFight/LearnerWin,continuation,3780000,68.64896291652549,0.800000011920929
+GangFight/LearnerWin,continuation,3790000,68.84963425158688,0.7209302186965942
+GangFight/LearnerWin,continuation,3800000,69.00982055027514,0.8157894611358643
+GangFight/LearnerWin,continuation,3810000,69.19649001518118,0.782608687877655
+GangFight/LearnerWin,continuation,3820000,69.40461189905037,0.7906976938247681
+GangFight/LearnerWin,continuation,3830000,69.56321065186688,0.7948718070983887
+GangFight/LearnerWin,continuation,3840000,69.76097490150957,0.7636363506317139
+GangFight/LearnerWin,continuation,3850000,69.93162473200985,0.8285714387893677
+GangFight/LearnerWin,continuation,3860000,70.13840234835176,0.800000011920929
+GangFight/LearnerWin,continuation,3870000,70.32736988225807,0.7142857313156128
+GangFight/LearnerWin,continuation,3880000,70.50151888290274,0.738095223903656
+GangFight/LearnerWin,continuation,3890000,70.691685483448,0.6785714030265808
+GangFight/LearnerWin,continuation,3900000,70.86458643435665,0.7400000095367432
+GangFight/LearnerWin,continuation,3910000,71.05958658217618,0.5666666626930237
+GangFight/LearnerWin,continuation,3920000,71.25495141902793,0.8444444537162781
+GangFight/LearnerWin,continuation,3930000,71.43116574842958,0.837837815284729
+GangFight/LearnerWin,continuation,3940000,71.62140282948046,0.8125
+GangFight/LearnerWin,continuation,3950000,71.78411605118939,0.8055555820465088
+GangFight/LearnerWin,continuation,3960000,71.98738969722618,0.8809523582458496
+GangFight/LearnerWin,continuation,3970000,72.18367890277732,0.9210526347160339
+GangFight/LearnerWin,continuation,3980000,72.3481589174194,0.8108108043670654
+GangFight/LearnerWin,continuation,3990000,72.54371596732963,0.8113207817077637
+GangFight/LearnerWin,continuation,4000000,72.73774264811703,0.6896551847457886
+GangFight/LearnerWin,continuation,4010000,72.90053046702572,0.7027027010917664
+GangFight/LearnerWin,continuation,4020000,73.09461236555605,0.8421052694320679
+GangFight/LearnerWin,continuation,4030000,73.26173476536302,0.75
+GangFight/LearnerWin,continuation,4040000,73.45639654953509,0.7407407164573669
+GangFight/LearnerWin,continuation,4050000,73.64651134967038,0.75
+GangFight/LearnerWin,continuation,4060000,73.81965491532513,0.8139534592628479
+GangFight/LearnerWin,continuation,4070000,74.01396766661831,0.8292682766914368
+GangFight/LearnerWin,continuation,4080000,74.18050751844275,0.7777777910232544
+GangFight/LearnerWin,continuation,4090000,74.38014406521349,0.7441860437393188
+GangFight/LearnerWin,continuation,4100000,74.57288711626558,0.5806451439857483
+GangFight/LearnerWin,continuation,4110000,74.74577311832932,0.7297297120094299
+GangFight/LearnerWin,continuation,4120000,74.93649705011873,0.8222222328186035
+GangFight/LearnerWin,continuation,4130000,75.10872551360953,0.9210526347160339
+GangFight/LearnerWin,continuation,4140000,75.31029896894324,0.804347813129425
+GangFight/LearnerWin,continuation,4150000,75.50693790276078,0.8974359035491943
+GangFight/LearnerWin,continuation,4160000,75.68612251439917,0.7872340679168701
+GangFight/LearnerWin,continuation,4170000,75.87661971806713,0.7872340679168701
+GangFight/LearnerWin,continuation,4180000,76.05174376725384,0.875
+GangFight/LearnerWin,continuation,4190000,76.2513234829826,0.7692307829856873
+GangFight/LearnerWin,continuation,4200000,76.4526485816561,0.7777777910232544
+GangFight/LearnerWin,continuation,4210000,76.61701611835984,0.7804877758026123
+GangFight/LearnerWin,continuation,4220000,76.81131291547645,0.7321428656578064
+GangFight/LearnerWin,continuation,4230000,76.98506646711854,0.8409090638160706
+GangFight/LearnerWin,continuation,4240000,77.17899570225903,0.8484848737716675
+GangFight/LearnerWin,continuation,4250000,77.37512533028153,0.8260869383811951
+GangFight/LearnerWin,continuation,4260000,77.54621598084002,0.8723404407501221
+GangFight/LearnerWin,continuation,4270000,77.74580436705777,0.7857142686843872
+GangFight/LearnerWin,continuation,4280000,77.90888128438819,0.837837815284729
+GangFight/LearnerWin,continuation,4290000,78.10657023349631,0.8666666746139526
+GangFight/LearnerWin,continuation,4300000,78.29926879961519,0.8399999737739563
+GangFight/LearnerWin,continuation,4310000,78.4861157313906,0.8125
+GangFight/LearnerWin,continuation,4320000,78.68489928403724,0.7837837934494019
+GangFight/LearnerWin,continuation,4330000,78.87990223327506,0.8947368264198303
+GangFight/LearnerWin,continuation,4340000,79.04039236465323,0.843137264251709
+GangFight/LearnerWin,continuation,4350000,79.24404813606768,0.800000011920929
+GangFight/LearnerWin,continuation,4360000,79.41276635089744,0.7796609997749329
+GangFight/LearnerWin,continuation,4370000,79.61160351990887,0.8333333134651184
+GangFight/LearnerWin,continuation,4380000,79.80127673307288,0.7777777910232544
+GangFight/LearnerWin,continuation,4390000,79.96931458472439,0.8604651093482971
+GangFight/LearnerWin,continuation,4400000,80.16834511517712,0.75
+GangFight/LearnerWin,continuation,4410000,80.33317176659135,0.7948718070983887
+GangFight/LearnerWin,continuation,4420000,80.52913431882092,0.7749999761581421
+GangFight/LearnerWin,continuation,4430000,80.72646468638608,0.8648648858070374
+GangFight/LearnerWin,continuation,4440000,80.8875089979095,0.800000011920929
+GangFight/LearnerWin,continuation,4450000,81.07718835035193,0.8536585569381714
+GangFight/LearnerWin,continuation,4460000,81.24353538512418,0.8367347121238708
+GangFight/LearnerWin,continuation,4470000,81.43792234817374,0.8387096524238586
+GangFight/LearnerWin,continuation,4480000,81.63313644885251,0.8974359035491943
+GangFight/LearnerWin,continuation,4490000,81.79225808540214,0.8510638475418091
+GangFight/LearnerWin,continuation,4500000,81.98874160209525,0.8965517282485962
+GangFight/LearnerWin,continuation,4510000,82.15201021591056,0.8500000238418579
+GangFight/LearnerWin,continuation,4520000,82.34571234940717,0.8113207817077637
+GangFight/LearnerWin,continuation,4530000,82.54312153418093,0.8571428656578064
+GangFight/LearnerWin,continuation,4540000,82.70487074612805,0.7647058963775635
+GangFight/LearnerWin,continuation,4550000,82.89705036639401,0.8666666746139526
+GangFight/LearnerWin,continuation,4560000,83.05895066816835,0.7560975551605225
+GangFight/LearnerWin,continuation,4570000,83.25241666793058,0.795918345451355
+GangFight/LearnerWin,continuation,4580000,83.43567404905188,0.8983050584793091
+GangFight/LearnerWin,continuation,4590000,83.60487238326895,0.8392857313156128
+GangFight/LearnerWin,continuation,4600000,83.79150851725765,0.8644067645072937
+GangFight/LearnerWin,continuation,4610000,83.99530243237047,0.8297872543334961
+GangFight/LearnerWin,continuation,4620000,84.15275286991624,0.75
+GangFight/LearnerWin,continuation,4630000,84.37645196675489,0.807692289352417
+GangFight/LearnerWin,continuation,4640000,84.5769569174372,0.8571428656578064
+GangFight/LearnerWin,continuation,4650000,84.77113448539603,0.8305084705352783
+GangFight/LearnerWin,continuation,4660000,84.9671976343714,0.8095238208770752
+GangFight/LearnerWin,continuation,4670000,85.12823598145673,0.824999988079071
+GangFight/LearnerWin,continuation,4680000,85.32021260022351,0.8500000238418579
+GangFight/LearnerWin,continuation,4690000,85.4803692833506,0.7906976938247681
+GangFight/LearnerWin,continuation,4700000,85.67145561932752,0.8199999928474426
+GangFight/LearnerWin,continuation,4710000,85.87853209733197,0.8571428656578064
+GangFight/LearnerWin,continuation,4720000,86.0350796635869,0.75
+GangFight/LearnerWin,continuation,4730000,86.23053691545356,0.8627451062202454
+GangFight/LearnerWin,continuation,4740000,86.39543611366777,0.8222222328186035
+GangFight/LearnerWin,continuation,4750000,86.58746551830797,0.8409090638160706
+GangFight/LearnerWin,continuation,4760000,86.779684950503,0.804347813129425
+GangFight/LearnerWin,continuation,4770000,86.94585989871848,0.8421052694320679
+GangFight/LearnerWin,continuation,4780000,87.14459366559215,0.8913043737411499
+GangFight/LearnerWin,continuation,4790000,87.3051047499898,0.8611111044883728
+GangFight/LearnerWin,continuation,4800000,87.48880485057065,0.7962962985038757
+GangFight/LearnerWin,continuation,4810000,87.68458870012789,0.8983050584793091
+GangFight/LearnerWin,continuation,4820000,87.85235273201494,0.7872340679168701
+GangFight/LearnerWin,continuation,4830000,88.04221068381497,0.8367347121238708
+GangFight/LearnerWin,continuation,4840000,88.1953562831802,0.8181818127632141
+GangFight/LearnerWin,continuation,4850000,88.39230228423305,0.8999999761581421
+GangFight/LearnerWin,continuation,4860000,88.57808078288265,0.8775510191917419
+GangFight/LearnerWin,continuation,4870000,88.74866202035773,0.8301886916160583
+GangFight/LearnerWin,continuation,4880000,88.93691311438111,0.8103448152542114
+GangFight/LearnerWin,continuation,4890000,89.12982336838273,0.8157894611358643
+GangFight/LearnerWin,continuation,4900000,89.28921869754025,0.8139534592628479
+GangFight/LearnerWin,continuation,4910000,89.48650831539659,0.8305084705352783
+GangFight/LearnerWin,continuation,4920000,89.64692196606823,0.804347813129425
+GangFight/LearnerWin,continuation,4930000,89.83758663494615,0.843137264251709
+GangFight/LearnerWin,continuation,4940000,90.02976290145743,0.8793103694915771
+GangFight/LearnerWin,continuation,4950000,90.19243011632788,0.8113207817077637
+GangFight/LearnerWin,continuation,4960000,90.39058673142621,0.8478260636329651
+GangFight/LearnerWin,continuation,4970000,90.55498320022453,0.8421052694320679
+GangFight/LearnerWin,continuation,4980000,90.74782996733217,0.8297872543334961
+GangFight/LearnerWin,continuation,4990000,90.9361121630592,0.8717948794364929
+GangFight/LearnerWin,continuation,5000000,91.10191640217333,0.8108108043670654
+GangFight/Timeout,original,10000,0.13717821439107258,0.0
+GangFight/Timeout,original,20000,0.3006532152493795,0.0
+GangFight/Timeout,original,30000,0.44159584840138755,0.0
+GangFight/Timeout,original,40000,0.6054410139719645,0.0
+GangFight/Timeout,original,50000,0.7754377643267314,0.0
+GangFight/Timeout,original,60000,0.9132194797197978,0.0
+GangFight/Timeout,original,70000,1.0883502165476482,0.0
+GangFight/Timeout,original,80000,1.2295572996139525,0.0
+GangFight/Timeout,original,90000,1.4030789494514466,0.0
+GangFight/Timeout,original,100000,1.5819347341855368,0.0
+GangFight/Timeout,original,110000,1.7295636137326558,0.0
+GangFight/Timeout,original,120000,1.9073250810305278,0.0
+GangFight/Timeout,original,130000,2.0490065654118856,0.0
+GangFight/Timeout,original,140000,2.2298889636993406,0.0
+GangFight/Timeout,original,150000,2.409817934036255,0.0
+GangFight/Timeout,original,160000,2.5593122482299804,0.0
+GangFight/Timeout,original,170000,2.7375192165374758,0.0
+GangFight/Timeout,original,180000,2.8837761680285134,0.0
+GangFight/Timeout,original,190000,3.0606148997942606,0.0
+GangFight/Timeout,original,200000,3.2380885521570844,0.0
+GangFight/Timeout,original,210000,3.383379797140757,0.0
+GangFight/Timeout,original,220000,3.5633503476778667,0.0
+GangFight/Timeout,original,230000,3.7129494667053224,0.0
+GangFight/Timeout,original,240000,3.8956067164738974,0.0
+GangFight/Timeout,original,250000,4.087425065040589,0.0
+GangFight/Timeout,original,260000,4.242298396428426,0.0
+GangFight/Timeout,original,270000,4.435431098937988,0.0
+GangFight/Timeout,original,280000,4.622833462556203,0.0
+GangFight/Timeout,original,290000,4.785063898563385,0.0
+GangFight/Timeout,original,300000,4.984344045321147,0.0
+GangFight/Timeout,original,310000,5.152541399002075,0.0
+GangFight/Timeout,original,320000,5.347137848536174,0.0
+GangFight/Timeout,original,330000,5.545374898115794,0.06060606241226196
+GangFight/Timeout,original,340000,5.707597148418427,0.03703703731298447
+GangFight/Timeout,original,350000,5.900869747002919,0.0
+GangFight/Timeout,original,360000,6.0765061497688295,0.05263157933950424
+GangFight/Timeout,original,370000,6.285588232676188,0.10526315867900848
+GangFight/Timeout,original,380000,6.501023117701212,0.1428571492433548
+GangFight/Timeout,original,390000,6.668070447444916,0.07999999821186066
+GangFight/Timeout,original,400000,6.864224350452423,0.4285714328289032
+GangFight/Timeout,original,410000,7.0419856349627175,0.14814814925193787
+GangFight/Timeout,original,420000,7.231558215618134,0.09090909361839294
+GangFight/Timeout,original,430000,7.421622482935588,0.0
+GangFight/Timeout,original,440000,7.5911566336949665,0.2857142984867096
+GangFight/Timeout,original,450000,7.787919449806213,0.05000000074505806
+GangFight/Timeout,original,460000,7.960676848888397,0.23529411852359772
+GangFight/Timeout,original,470000,8.154398699601492,0.25
+GangFight/Timeout,original,480000,8.346928334236145,0.2222222238779068
+GangFight/Timeout,original,490000,8.518692115942637,0.15789473056793213
+GangFight/Timeout,original,500000,8.71769158442815,0.06666667014360428
+GangFight/Timeout,original,510000,8.897828582922617,0.26923078298568726
+GangFight/Timeout,original,520000,9.103828199704488,0.04545454680919647
+GangFight/Timeout,original,530000,9.304257635275523,0.3125
+GangFight/Timeout,original,540000,9.490049084027609,0.1818181872367859
+GangFight/Timeout,original,550000,9.715373980998994,0.2631579041481018
+GangFight/Timeout,original,560000,9.921139780680338,0.10000000149011612
+GangFight/Timeout,original,570000,10.097800449530284,0.0476190485060215
+GangFight/Timeout,original,580000,10.306062583128611,0.09090909361839294
+GangFight/Timeout,original,590000,10.480090816815695,0.1034482792019844
+GangFight/Timeout,original,600000,10.686069317658742,0.2142857164144516
+GangFight/Timeout,original,610000,10.89240640004476,0.3571428656578064
+GangFight/Timeout,original,620000,11.0699631134669,0.07999999821186066
+GangFight/Timeout,original,630000,11.276069450378419,0.0714285746216774
+GangFight/Timeout,original,640000,11.457088649272919,0.2857142984867096
+GangFight/Timeout,original,650000,11.660235448678334,0.1666666716337204
+GangFight/Timeout,original,660000,11.876126849651337,0.13636364042758942
+GangFight/Timeout,original,670000,12.062179148197174,0.20000000298023224
+GangFight/Timeout,original,680000,12.273414981365203,0.20000000298023224
+GangFight/Timeout,original,690000,12.44853306611379,0.1764705926179886
+GangFight/Timeout,original,700000,12.660519047578175,0.1599999964237213
+GangFight/Timeout,original,710000,12.869496814409892,0.1304347813129425
+GangFight/Timeout,original,720000,13.060820484161377,0.20000000298023224
+GangFight/Timeout,original,730000,13.26311254898707,0.07407407462596893
+GangFight/Timeout,original,740000,13.447191532452901,0.2666666805744171
+GangFight/Timeout,original,750000,13.659168847401936,0.125
+GangFight/Timeout,original,760000,13.864103468259176,0.29411765933036804
+GangFight/Timeout,original,770000,14.042745331923166,0.1785714328289032
+GangFight/Timeout,original,780000,14.23292579650879,0.1428571492433548
+GangFight/Timeout,original,790000,14.406705915927887,0.1764705926179886
+GangFight/Timeout,original,800000,14.605169149239858,0.043478261679410934
+GangFight/Timeout,original,810000,14.813641881942749,0.10526315867900848
+GangFight/Timeout,original,820000,14.975352581342062,0.10526315867900848
+GangFight/Timeout,original,830000,15.166964248816173,0.1818181872367859
+GangFight/Timeout,original,840000,15.344149847825369,0.06666667014360428
+GangFight/Timeout,original,850000,15.533383667469025,0.20000000298023224
+GangFight/Timeout,original,860000,15.73582864999771,0.09090909361839294
+GangFight/Timeout,original,870000,15.899984733263652,0.0476190485060215
+GangFight/Timeout,original,880000,16.10730783144633,0.07692307978868484
+GangFight/Timeout,original,890000,16.303076815605163,0.1818181872367859
+GangFight/Timeout,original,900000,16.474150550365447,0.16129031777381897
+GangFight/Timeout,original,910000,16.67807456254959,0.06666667014360428
+GangFight/Timeout,original,920000,16.83761599858602,0.2631579041481018
+GangFight/Timeout,original,930000,17.04023115237554,0.1111111119389534
+GangFight/Timeout,original,940000,17.23427878220876,0.3333333432674408
+GangFight/Timeout,original,950000,17.408182549476624,0.125
+GangFight/Timeout,original,960000,17.60819435119629,0.3076923191547394
+GangFight/Timeout,original,970000,17.776300164063773,0.11999999731779099
+GangFight/Timeout,original,980000,17.979178563753763,0.1071428582072258
+GangFight/Timeout,original,990000,18.18259876569112,0.0
+GangFight/Timeout,original,1000000,18.350975879033406,0.0416666679084301
+GangFight/Timeout,original,1010000,18.561211049556732,0.06666667014360428
+GangFight/Timeout,original,1020000,18.716378116607665,0.1818181872367859
+GangFight/Timeout,original,1030000,18.921043368180595,0.0476190485060215
+GangFight/Timeout,original,1040000,19.12990878423055,0.15000000596046448
+GangFight/Timeout,original,1050000,19.302986816565195,0.125
+GangFight/Timeout,original,1060000,19.50512803395589,0.1304347813129425
+GangFight/Timeout,original,1070000,19.687458833058674,0.0416666679084301
+GangFight/Timeout,original,1080000,19.903539566198983,0.20000000298023224
+GangFight/Timeout,original,1090000,20.106862731774648,0.043478261679410934
+GangFight/Timeout,original,1100000,20.283714179197947,0.3076923191547394
+GangFight/Timeout,original,1110000,20.47644592920939,0.13333334028720856
+GangFight/Timeout,original,1120000,20.65089539686839,0.1538461595773697
+GangFight/Timeout,original,1130000,20.856391414006552,0.15000000596046448
+GangFight/Timeout,original,1140000,21.053830567995707,0.1764705926179886
+GangFight/Timeout,original,1150000,21.232930580774944,0.15789473056793213
+GangFight/Timeout,original,1160000,21.425023583571114,0.11764705926179886
+GangFight/Timeout,original,1170000,21.62030961513519,0.0416666679084301
+GangFight/Timeout,original,1180000,21.837429396311443,0.1538461595773697
+GangFight/Timeout,original,1190000,22.056026065349577,0.10000000149011612
+GangFight/Timeout,original,1200000,22.229807380835215,0.15789473056793213
+GangFight/Timeout,original,1210000,22.437622714042664,0.08695652335882187
+GangFight/Timeout,original,1220000,22.636093000570934,0.0357142873108387
+GangFight/Timeout,original,1230000,22.813181563218436,0.2857142984867096
+GangFight/Timeout,original,1240000,23.00821929772695,0.125
+GangFight/Timeout,original,1250000,23.200468663374583,0.1875
+GangFight/Timeout,original,1260000,23.394810851415,0.30000001192092896
+GangFight/Timeout,original,1270000,23.597125899791717,0.0
+GangFight/Timeout,original,1280000,23.76595196723938,0.31578946113586426
+GangFight/Timeout,original,1290000,23.965940697987875,0.3333333432674408
+GangFight/Timeout,original,1300000,24.14018023411433,0.15789473056793213
+GangFight/Timeout,original,1310000,24.355176762739816,0.03999999910593033
+GangFight/Timeout,original,1320000,24.55131005048752,0.125
+GangFight/Timeout,original,1330000,24.721851849555968,0.29411765933036804
+GangFight/Timeout,original,1340000,24.937471814950307,0.13636364042758942
+GangFight/Timeout,continuation,1350000,25.10996551671851,0.0
+GangFight/Timeout,continuation,1360000,25.266318831436124,0.1666666716337204
+GangFight/Timeout,continuation,1370000,25.400365819128638,0.3571428656578064
+GangFight/Timeout,continuation,1380000,25.562968251697505,0.2777777910232544
+GangFight/Timeout,continuation,1390000,25.698416282328253,0.10526315867900848
+GangFight/Timeout,continuation,1400000,25.866569735201484,0.3076923191547394
+GangFight/Timeout,continuation,1410000,26.03874834934104,0.3333333432674408
+GangFight/Timeout,continuation,1420000,26.182549768281266,0.4000000059604645
+GangFight/Timeout,continuation,1430000,26.348486782702093,0.2857142984867096
+GangFight/Timeout,continuation,1440000,26.4920980826937,0.095238097012043
+GangFight/Timeout,continuation,1450000,26.66441398619839,0.1875
+GangFight/Timeout,continuation,1460000,26.834946284286463,0.3333333432674408
+GangFight/Timeout,continuation,1470000,26.973213233145362,0.2222222238779068
+GangFight/Timeout,continuation,1480000,27.13984566687771,0.125
+GangFight/Timeout,continuation,1490000,27.283448451352402,0.5
+GangFight/Timeout,continuation,1500000,27.46658348003257,0.1764705926179886
+GangFight/Timeout,continuation,1510000,27.626102202725694,0.1428571492433548
+GangFight/Timeout,continuation,1520000,27.769939650686865,0.1538461595773697
+GangFight/Timeout,continuation,1530000,27.94293221790819,0.21052631735801697
+GangFight/Timeout,continuation,1540000,28.08405338286587,0.4444444477558136
+GangFight/Timeout,continuation,1550000,28.25554511705268,0.2631579041481018
+GangFight/Timeout,continuation,1560000,28.4291182136459,0.20000000298023224
+GangFight/Timeout,continuation,1570000,28.57275703111518,0.23529411852359772
+GangFight/Timeout,continuation,1580000,28.74619228203325,0.25
+GangFight/Timeout,continuation,1590000,28.889986751071895,0.2068965584039688
+GangFight/Timeout,continuation,1600000,29.051388114285754,0.125
+GangFight/Timeout,continuation,1610000,29.229895915182716,0.1304347813129425
+GangFight/Timeout,continuation,1620000,29.371978634190842,0.1875
+GangFight/Timeout,continuation,1630000,29.542384697588567,0.1304347813129425
+GangFight/Timeout,continuation,1640000,29.68918481826016,0.20000000298023224
+GangFight/Timeout,continuation,1650000,29.86762389897534,0.1875
+GangFight/Timeout,continuation,1660000,30.036182417067174,0.2666666805744171
+GangFight/Timeout,continuation,1670000,30.181810499819402,0.25
+GangFight/Timeout,continuation,1680000,30.361198931527422,0.2666666805744171
+GangFight/Timeout,continuation,1690000,30.511323580734217,0.1875
+GangFight/Timeout,continuation,1700000,30.67803856292594,0.07692307978868484
+GangFight/Timeout,continuation,1710000,30.857427833072627,0.2083333283662796
+GangFight/Timeout,continuation,1720000,31.007187598538682,0.2857142984867096
+GangFight/Timeout,continuation,1730000,31.178554115287746,0.1428571492433548
+GangFight/Timeout,continuation,1740000,31.360396080804154,0.125
+GangFight/Timeout,continuation,1750000,31.508279996705337,0.23529411852359772
+GangFight/Timeout,continuation,1760000,31.68407063245007,0.2142857164144516
+GangFight/Timeout,continuation,1770000,31.827506066950445,0.23529411852359772
+GangFight/Timeout,continuation,1780000,32.0030364330533,0.21052631735801697
+GangFight/Timeout,continuation,1790000,32.183842751972165,0.25
+GangFight/Timeout,continuation,1800000,32.31958216586936,0.375
+GangFight/Timeout,continuation,1810000,32.4997205670598,0.2380952388048172
+GangFight/Timeout,continuation,1820000,32.64904598553209,0.10526315867900848
+GangFight/Timeout,continuation,1830000,32.83253444988756,0.1875
+GangFight/Timeout,continuation,1840000,33.00125373362729,0.1428571492433548
+GangFight/Timeout,continuation,1850000,33.15347173372138,0.10526315867900848
+GangFight/Timeout,continuation,1860000,33.33131357986955,0.2222222238779068
+GangFight/Timeout,continuation,1870000,33.477808469128895,0.1764705926179886
+GangFight/Timeout,continuation,1880000,33.65506184656648,0.1428571492433548
+GangFight/Timeout,continuation,1890000,33.835796449176755,0.30000001192092896
+GangFight/Timeout,continuation,1900000,33.98038133143612,0.190476194024086
+GangFight/Timeout,continuation,1910000,34.160289614987654,0.125
+GangFight/Timeout,continuation,1920000,34.30736481506853,0.21052631735801697
+GangFight/Timeout,continuation,1930000,34.48242386737693,0.20000000298023224
+GangFight/Timeout,continuation,1940000,34.65585720299908,0.3125
+GangFight/Timeout,continuation,1950000,34.810590133659325,0.10526315867900848
+GangFight/Timeout,continuation,1960000,34.981813082687346,0.3333333432674408
+GangFight/Timeout,continuation,1970000,35.13355343102642,0.095238097012043
+GangFight/Timeout,continuation,1980000,35.30786229927568,0.190476194024086
+GangFight/Timeout,continuation,1990000,35.488655517093626,0.1875
+GangFight/Timeout,continuation,2000000,35.63628461519111,0.2777777910232544
+GangFight/Timeout,continuation,2010000,35.81054963429003,0.09090909361839294
+GangFight/Timeout,continuation,2020000,35.968259781194014,0.23529411852359772
+GangFight/Timeout,continuation,2030000,36.141417584411585,0.1428571492433548
+GangFight/Timeout,continuation,2040000,36.31304229656089,0.2142857164144516
+GangFight/Timeout,continuation,2050000,36.46682963529456,0.2083333283662796
+GangFight/Timeout,continuation,2060000,36.64737349906791,0.1875
+GangFight/Timeout,continuation,2070000,36.80703519740928,0.0476190485060215
+GangFight/Timeout,continuation,2080000,36.985960715604115,0.125
+GangFight/Timeout,continuation,2090000,37.167593182715066,0.1428571492433548
+GangFight/Timeout,continuation,2100000,37.325604150287596,0.3571428656578064
+GangFight/Timeout,continuation,2110000,37.51368776718009,0.1599999964237213
+GangFight/Timeout,continuation,2120000,37.693971150708485,0.15000000596046448
+GangFight/Timeout,continuation,2130000,37.85415248631664,0.0
+GangFight/Timeout,continuation,2140000,38.03290906507997,0.2857142984867096
+GangFight/Timeout,continuation,2150000,38.19041618266929,0.1428571492433548
+GangFight/Timeout,continuation,2160000,38.37823421715924,0.11999999731779099
+GangFight/Timeout,continuation,2170000,38.565835652343715,0.1428571492433548
+GangFight/Timeout,continuation,2180000,38.734953762682565,0.2857142984867096
+GangFight/Timeout,continuation,2190000,38.92098169882326,0.190476194024086
+GangFight/Timeout,continuation,2200000,39.085965865445424,0.13333334028720856
+GangFight/Timeout,continuation,2210000,39.267511981320666,0.2631579041481018
+GangFight/Timeout,continuation,2220000,39.44975943326184,0.3333333432674408
+GangFight/Timeout,continuation,2230000,39.609409218621536,0.125
+GangFight/Timeout,continuation,2240000,39.798067249449375,0.1666666716337204
+GangFight/Timeout,continuation,2250000,39.96984181562293,0.2777777910232544
+GangFight/Timeout,continuation,2260000,40.15039999643195,0.10526315867900848
+GangFight/Timeout,continuation,2270000,40.334460681271835,0.2857142984867096
+GangFight/Timeout,continuation,2280000,40.50293831586071,0.1666666716337204
+GangFight/Timeout,continuation,2290000,40.69665270009864,0.1428571492433548
+GangFight/Timeout,continuation,2300000,40.8471913313789,0.1304347813129425
+GangFight/Timeout,continuation,2310000,41.04556651670961,0.15789473056793213
+GangFight/Timeout,continuation,2320000,41.22790838240811,0.1428571492433548
+GangFight/Timeout,continuation,2330000,41.377647699507364,0.17391304671764374
+GangFight/Timeout,continuation,2340000,41.56168956914771,0.06666667014360428
+GangFight/Timeout,continuation,2350000,41.723581633560144,0.1818181872367859
+GangFight/Timeout,continuation,2360000,41.90719051916628,0.13636364042758942
+GangFight/Timeout,continuation,2370000,42.09652805089184,0.23076923191547394
+GangFight/Timeout,continuation,2380000,42.26612635214357,0.1764705926179886
+GangFight/Timeout,continuation,2390000,42.45968169926831,0.10526315867900848
+GangFight/Timeout,continuation,2400000,42.61832415023673,0.31578946113586426
+GangFight/Timeout,continuation,2410000,42.8041118995272,0.11764705926179886
+GangFight/Timeout,continuation,2420000,42.99351586658983,0.095238097012043
+GangFight/Timeout,continuation,2430000,43.15437618254849,0.1785714328289032
+GangFight/Timeout,continuation,2440000,43.34253775039542,0.1764705926179886
+GangFight/Timeout,continuation,2450000,43.50055624802141,0.125
+GangFight/Timeout,continuation,2460000,43.69110998470811,0.260869562625885
+GangFight/Timeout,continuation,2470000,43.880368599884,0.1428571492433548
+GangFight/Timeout,continuation,2480000,44.05032845099001,0.0714285746216774
+GangFight/Timeout,continuation,2490000,44.234295051884935,0.17391304671764374
+GangFight/Timeout,continuation,2500000,44.426789897275256,0.11999999731779099
+GangFight/Timeout,continuation,2510000,44.59449283042777,0.1818181872367859
+GangFight/Timeout,continuation,2520000,44.78553076743313,0.0555555559694767
+GangFight/Timeout,continuation,2530000,44.94112854956814,0.15625
+GangFight/Timeout,continuation,2540000,45.141304816397316,0.0416666679084301
+GangFight/Timeout,continuation,2550000,45.33339981396227,0.07692307978868484
+GangFight/Timeout,continuation,2560000,45.49082771697867,0.05263157933950424
+GangFight/Timeout,continuation,2570000,45.68171698013175,0.095238097012043
+GangFight/Timeout,continuation,2580000,45.85540793497591,0.13636364042758942
+GangFight/Timeout,continuation,2590000,46.047856153639444,0.2666666805744171
+GangFight/Timeout,continuation,2600000,46.22481963395306,0.1071428582072258
+GangFight/Timeout,continuation,2610000,46.38743433315782,0.20000000298023224
+GangFight/Timeout,continuation,2620000,46.575637965989394,0.09375
+GangFight/Timeout,continuation,2630000,46.753918367219256,0.04545454680919647
+GangFight/Timeout,continuation,2640000,46.93996003229646,0.20000000298023224
+GangFight/Timeout,continuation,2650000,47.124438080779996,0.054054055362939835
+GangFight/Timeout,continuation,2660000,47.29675756453701,0.1818181872367859
+GangFight/Timeout,continuation,2670000,47.4854813353144,0.0833333358168602
+GangFight/Timeout,continuation,2680000,47.65445288180538,0.0
+GangFight/Timeout,continuation,2690000,47.841019683671284,0.0714285746216774
+GangFight/Timeout,continuation,2700000,48.02104528505831,0.05263157933950424
+GangFight/Timeout,continuation,2710000,48.18433691421378,0.14814814925193787
+GangFight/Timeout,continuation,2720000,48.376204531979845,0.1071428582072258
+GangFight/Timeout,continuation,2730000,48.551063435864734,0.0476190485060215
+GangFight/Timeout,continuation,2740000,48.74325528303016,0.0810810774564743
+GangFight/Timeout,continuation,2750000,48.95132984875866,0.125
+GangFight/Timeout,continuation,2760000,49.12310401359427,0.0625
+GangFight/Timeout,continuation,2770000,49.32222571928529,0.03703703731298447
+GangFight/Timeout,continuation,2780000,49.53397901613741,0.1666666716337204
+GangFight/Timeout,continuation,2790000,49.7276127870801,0.0
+GangFight/Timeout,continuation,2800000,49.93384236652879,0.0
+GangFight/Timeout,continuation,2810000,50.099198784025795,0.08695652335882187
+GangFight/Timeout,continuation,2820000,50.29314533232876,0.1538461595773697
+GangFight/Timeout,continuation,2830000,50.489561765981,0.11999999731779099
+GangFight/Timeout,continuation,2840000,50.64791938224662,0.1111111119389534
+GangFight/Timeout,continuation,2850000,50.84129581609595,0.1304347813129425
+GangFight/Timeout,continuation,2860000,51.00552263418067,0.1428571492433548
+GangFight/Timeout,continuation,2870000,51.19602939843365,0.0
+GangFight/Timeout,continuation,2880000,51.39528988360592,0.0833333358168602
+GangFight/Timeout,continuation,2890000,51.55807476599245,0.11999999731779099
+GangFight/Timeout,continuation,2900000,51.750232698115,0.0
+GangFight/Timeout,continuation,2910000,51.92031129756797,0.03846153989434242
+GangFight/Timeout,continuation,2920000,52.10757301409273,0.06666667014360428
+GangFight/Timeout,continuation,2930000,52.3035023983243,0.0714285746216774
+GangFight/Timeout,continuation,2940000,52.472474016340854,0.03030303120613098
+GangFight/Timeout,continuation,2950000,52.664264529538436,0.0476190485060215
+GangFight/Timeout,continuation,2960000,52.82619033415346,0.029411764815449715
+GangFight/Timeout,continuation,2970000,53.01802531638968,0.03448275849223137
+GangFight/Timeout,continuation,2980000,53.239526766133594,0.0555555559694767
+GangFight/Timeout,continuation,2990000,53.49120028574495,0.0
+GangFight/Timeout,continuation,3000000,53.91103205044298,0.20000000298023224
+GangFight/Timeout,continuation,3010000,54.32626806655753,0.0555555559694767
+GangFight/Timeout,continuation,3020000,54.747689518920865,0.0833333358168602
+GangFight/Timeout,continuation,3030000,54.94773570059964,0.06451612710952759
+GangFight/Timeout,continuation,3040000,55.11240158239234,0.032258063554763794
+GangFight/Timeout,continuation,3050000,55.300427633118915,0.02500000037252903
+GangFight/Timeout,continuation,3060000,55.491942299994115,0.0
+GangFight/Timeout,continuation,3070000,55.658398351661646,0.02777777798473835
+GangFight/Timeout,continuation,3080000,55.85035888512163,0.054054055362939835
+GangFight/Timeout,continuation,3090000,56.011378297798124,0.0714285746216774
+GangFight/Timeout,continuation,3100000,56.20053010145057,0.0
+GangFight/Timeout,continuation,3110000,56.39838049967317,0.0
+GangFight/Timeout,continuation,3120000,56.54838489849596,0.03030303120613098
+GangFight/Timeout,continuation,3130000,56.74585228124488,0.11999999731779099
+GangFight/Timeout,continuation,3140000,56.9039748167915,0.2222222238779068
+GangFight/Timeout,continuation,3150000,57.099989435665094,0.0810810774564743
+GangFight/Timeout,continuation,3160000,57.299377935719775,0.04545454680919647
+GangFight/Timeout,continuation,3170000,57.4593917345924,0.05882352963089943
+GangFight/Timeout,continuation,3180000,57.64305483260978,0.05000000074505806
+GangFight/Timeout,continuation,3190000,57.80811526536175,0.054054055362939835
+GangFight/Timeout,continuation,3200000,58.01200231471885,0.0416666679084301
+GangFight/Timeout,continuation,3210000,58.20389613468675,0.06451612710952759
+GangFight/Timeout,continuation,3220000,58.37741748252738,0.0
+GangFight/Timeout,continuation,3230000,58.56601571797558,0.10810811072587967
+GangFight/Timeout,continuation,3240000,58.732805198025986,0.0
+GangFight/Timeout,continuation,3250000,58.92368076800533,0.125
+GangFight/Timeout,continuation,3260000,59.128987135084756,0.0555555559694767
+GangFight/Timeout,continuation,3270000,59.29752276896664,0.07894736528396606
+GangFight/Timeout,continuation,3280000,59.49716018199154,0.0357142873108387
+GangFight/Timeout,continuation,3290000,59.65761455058285,0.07999999821186066
+GangFight/Timeout,continuation,3300000,59.8532552814407,0.0
+GangFight/Timeout,continuation,3310000,60.05300754864244,0.02500000037252903
+GangFight/Timeout,continuation,3320000,60.21343850055564,0.0555555559694767
+GangFight/Timeout,continuation,3330000,60.40725456634391,0.0555555559694767
+GangFight/Timeout,continuation,3340000,60.59897646664807,0.02857142873108387
+GangFight/Timeout,continuation,3350000,60.76070238112637,0.03125
+GangFight/Timeout,continuation,3360000,60.95765611886212,0.0625
+GangFight/Timeout,continuation,3370000,61.12055785019426,0.03846153989434242
+GangFight/Timeout,continuation,3380000,61.30804490009177,0.0
+GangFight/Timeout,continuation,3390000,61.50851915040839,0.13793103396892548
+GangFight/Timeout,continuation,3400000,61.66820468266039,0.024390242993831635
+GangFight/Timeout,continuation,3410000,61.8656784987373,0.02777777798473835
+GangFight/Timeout,continuation,3420000,62.03205981810121,0.03448275849223137
+GangFight/Timeout,continuation,3430000,62.22094336508938,0.0833333358168602
+GangFight/Timeout,continuation,3440000,62.42005596716432,0.07692307978868484
+GangFight/Timeout,continuation,3450000,62.58376214662421,0.05882352963089943
+GangFight/Timeout,continuation,3460000,62.7842052316589,0.0714285746216774
+GangFight/Timeout,continuation,3470000,62.95483843246329,0.027027027681469917
+GangFight/Timeout,continuation,3480000,63.139277984293585,0.0555555559694767
+GangFight/Timeout,continuation,3490000,63.34013743161389,0.0
+GangFight/Timeout,continuation,3500000,63.50806743462114,0.0
+GangFight/Timeout,continuation,3510000,63.706601001413944,0.0181818176060915
+GangFight/Timeout,continuation,3520000,63.866394350521055,0.0
+GangFight/Timeout,continuation,3530000,64.05339714844256,0.09756097197532654
+GangFight/Timeout,continuation,3540000,64.2501547511342,0.0
+GangFight/Timeout,continuation,3550000,64.42200311580527,0.0
+GangFight/Timeout,continuation,3560000,64.60611064989595,0.02500000037252903
+GangFight/Timeout,continuation,3570000,64.77224926709363,0.032258063554763794
+GangFight/Timeout,continuation,3580000,64.9736486689173,0.024390242993831635
+GangFight/Timeout,continuation,3590000,65.15886293013124,0.05263157933950424
+GangFight/Timeout,continuation,3600000,65.33526043255357,0.024390242993831635
+GangFight/Timeout,continuation,3610000,65.52648293335466,0.07407407462596893
+GangFight/Timeout,continuation,3620000,65.69924343187837,0.04444444552063942
+GangFight/Timeout,continuation,3630000,65.88963410217791,0.03448275849223137
+GangFight/Timeout,continuation,3640000,66.07882508197653,0.03846153989434242
+GangFight/Timeout,continuation,3650000,66.25423471688458,0.0
+GangFight/Timeout,continuation,3660000,66.43913753588228,0.0
+GangFight/Timeout,continuation,3670000,66.63911059855648,0.03125
+GangFight/Timeout,continuation,3680000,66.81295691886771,0.05882352963089943
+GangFight/Timeout,continuation,3690000,67.01245733260342,0.0
+GangFight/Timeout,continuation,3700000,67.1780668830795,0.022727273404598236
+GangFight/Timeout,continuation,3710000,67.36488376616666,0.0
+GangFight/Timeout,continuation,3720000,67.55704701502351,0.05714285746216774
+GangFight/Timeout,continuation,3730000,67.7248303985519,0.05714285746216774
+GangFight/Timeout,continuation,3740000,67.91757571458051,0.0
+GangFight/Timeout,continuation,3750000,68.08734603483705,0.019999999552965164
+GangFight/Timeout,continuation,3760000,68.28322540282437,0.0
+GangFight/Timeout,continuation,3770000,68.48295258441794,0.029411764815449715
+GangFight/Timeout,continuation,3780000,68.64895890314607,0.03999999910593033
+GangFight/Timeout,continuation,3790000,68.8496305640462,0.023255813866853714
+GangFight/Timeout,continuation,3800000,69.00981639781821,0.0
+GangFight/Timeout,continuation,3810000,69.19648546933361,0.0
+GangFight/Timeout,continuation,3820000,69.40460806448488,0.04651162773370743
+GangFight/Timeout,continuation,3830000,69.56320604641466,0.025641025975346565
+GangFight/Timeout,continuation,3840000,69.76096994637676,0.0
+GangFight/Timeout,continuation,3850000,69.93162084976066,0.02857142873108387
+GangFight/Timeout,continuation,3860000,70.13839815218476,0.03333333507180214
+GangFight/Timeout,continuation,3870000,70.32736463307567,0.0476190485060215
+GangFight/Timeout,continuation,3880000,70.50151446818539,0.0
+GangFight/Timeout,continuation,3890000,70.69168078262834,0.1785714328289032
+GangFight/Timeout,continuation,3900000,70.86458279847332,0.0
+GangFight/Timeout,continuation,3910000,71.05958250124483,0.10000000149011612
+GangFight/Timeout,continuation,3920000,71.2549479500376,0.02222222276031971
+GangFight/Timeout,continuation,3930000,71.43116109926729,0.027027027681469917
+GangFight/Timeout,continuation,3940000,71.62139863331346,0.0625
+GangFight/Timeout,continuation,3950000,71.78411219675569,0.02777777798473835
+GangFight/Timeout,continuation,3960000,71.98738586663434,0.02380952425301075
+GangFight/Timeout,continuation,3970000,72.18367459932196,0.0
+GangFight/Timeout,continuation,3980000,72.34815481661984,0.054054055362939835
+GangFight/Timeout,continuation,3990000,72.54371114730068,0.01886792480945587
+GangFight/Timeout,continuation,4000000,72.73773904799648,0.03448275849223137
+GangFight/Timeout,continuation,4010000,72.90052678345867,0.0
+GangFight/Timeout,continuation,4020000,73.0946074342651,0.07894736528396606
+GangFight/Timeout,continuation,4030000,73.26173103013862,0.022727273404598236
+GangFight/Timeout,continuation,4040000,73.4563920672658,0.1111111119389534
+GangFight/Timeout,continuation,4050000,73.64650708197782,0.02083333395421505
+GangFight/Timeout,continuation,4060000,73.81965069928992,0.023255813866853714
+GangFight/Timeout,continuation,4070000,74.0139639671567,0.0
+GangFight/Timeout,continuation,4080000,74.18050283351768,0.0555555559694767
+GangFight/Timeout,continuation,4090000,74.38013988494107,0.06976744532585144
+GangFight/Timeout,continuation,4100000,74.57288321414816,0.06451612710952759
+GangFight/Timeout,continuation,4110000,74.74576788106788,0.10810811072587967
+GangFight/Timeout,continuation,4120000,74.93649271884787,0.02222222276031971
+GangFight/Timeout,continuation,4130000,75.10872161546577,0.02631578966975212
+GangFight/Timeout,continuation,4140000,75.31029485224911,0.021739130839705467
+GangFight/Timeout,continuation,4150000,75.50693299928534,0.025641025975346565
+GangFight/Timeout,continuation,4160000,75.68611811557639,0.042553190141916275
+GangFight/Timeout,continuation,4170000,75.87661531527071,0.021276595070958138
+GangFight/Timeout,continuation,4180000,76.0517399644775,0.0
+GangFight/Timeout,continuation,4190000,76.25132011730699,0.05128205195069313
+GangFight/Timeout,continuation,4200000,76.4526438848101,0.0
+GangFight/Timeout,continuation,4210000,76.61701185066728,0.024390242993831635
+GangFight/Timeout,continuation,4220000,76.81130920012025,0.01785714365541935
+GangFight/Timeout,continuation,4230000,76.98506288289258,0.0
+GangFight/Timeout,continuation,4240000,77.1789920663757,0.03030303120613098
+GangFight/Timeout,continuation,4250000,77.37512063343553,0.06521739065647125
+GangFight/Timeout,continuation,4260000,77.54621220190553,0.021276595070958138
+GangFight/Timeout,continuation,4270000,77.74579953113425,0.02380952425301075
+GangFight/Timeout,continuation,4280000,77.90887766837308,0.054054055362939835
+GangFight/Timeout,continuation,4290000,78.10656544923016,0.0
+GangFight/Timeout,continuation,4300000,78.29926488160321,0.019999999552965164
+GangFight/Timeout,continuation,4310000,78.48611186503598,0.02083333395421505
+GangFight/Timeout,continuation,4320000,78.68489554881283,0.027027027681469917
+GangFight/Timeout,continuation,4330000,78.8798977351112,0.02631578966975212
+GangFight/Timeout,continuation,4340000,79.04038849829861,0.03921568766236305
+GangFight/Timeout,continuation,4350000,79.24404380082318,0.0
+GangFight/Timeout,continuation,4360000,79.41276170173515,0.016949152573943138
+GangFight/Timeout,continuation,4370000,79.61159829854199,0.02083333395421505
+GangFight/Timeout,continuation,4380000,79.80127193291216,0.02222222276031971
+GangFight/Timeout,continuation,4390000,79.96930996735124,0.0
+GangFight/Timeout,continuation,4400000,80.16834089914191,0.07500000298023224
+GangFight/Timeout,continuation,4410000,80.33316753466157,0.0
+GangFight/Timeout,continuation,4420000,80.52913069883216,0.02500000037252903
+GangFight/Timeout,continuation,4430000,80.72646088360973,0.054054055362939835
+GangFight/Timeout,continuation,4440000,80.88750496863553,0.02857142873108387
+GangFight/Timeout,continuation,4450000,81.0771838998718,0.0731707289814949
+GangFight/Timeout,continuation,4460000,81.2435306366208,0.020408162847161293
+GangFight/Timeout,continuation,4470000,81.4379178976936,0.0
+GangFight/Timeout,continuation,4480000,81.63313268183896,0.025641025975346565
+GangFight/Timeout,continuation,4490000,81.79225298324454,0.06382978707551956
+GangFight/Timeout,continuation,4500000,81.98873769997785,0.0
+GangFight/Timeout,continuation,4510000,82.15200596808621,0.02500000037252903
+GangFight/Timeout,continuation,4520000,82.34570811350373,0.01886792480945587
+GangFight/Timeout,continuation,4530000,82.54311655123261,0.05714285746216774
+GangFight/Timeout,continuation,4540000,82.70486689964164,0.05882352963089943
+GangFight/Timeout,continuation,4550000,82.89704666693238,0.02222222276031971
+GangFight/Timeout,continuation,4560000,83.05894688128659,0.04878048598766327
+GangFight/Timeout,continuation,4570000,83.25241293270616,0.06122449040412903
+GangFight/Timeout,continuation,4580000,83.43566873231757,0.0
+GangFight/Timeout,continuation,4590000,83.60486806789268,0.0
+GangFight/Timeout,continuation,4600000,83.79150493303169,0.0
+GangFight/Timeout,continuation,4610000,83.99529838322827,0.0
+GangFight/Timeout,continuation,4620000,84.15274923403291,0.022727273404598236
+GangFight/Timeout,continuation,4630000,84.37644759972123,0.01923076994717121
+GangFight/Timeout,continuation,4640000,84.57695101657737,0.02380952425301075
+GangFight/Timeout,continuation,4650000,84.77112980047096,0.0
+GangFight/Timeout,continuation,4660000,84.96719356933463,0.02380952425301075
+GangFight/Timeout,continuation,4670000,85.12823261578112,0.0
+GangFight/Timeout,continuation,4680000,85.32020883320996,0.0
+GangFight/Timeout,continuation,4690000,85.4803651984456,0.06976744532585144
+GangFight/Timeout,continuation,4700000,85.67145104963808,0.03999999910593033
+GangFight/Timeout,continuation,4710000,85.87852655012635,0.0
+GangFight/Timeout,continuation,4720000,86.03507556676098,0.04545454680919647
+GangFight/Timeout,continuation,4730000,86.23053346633145,0.019607843831181526
+GangFight/Timeout,continuation,4740000,86.39543238241701,0.02222222276031971
+GangFight/Timeout,continuation,4750000,86.58746198573935,0.022727273404598236
+GangFight/Timeout,continuation,4760000,86.77968073049415,0.0
+GangFight/Timeout,continuation,4770000,86.94585646549095,0.05263157933950424
+GangFight/Timeout,continuation,4780000,87.14458949724067,0.0
+GangFight/Timeout,continuation,4790000,87.30510006903836,0.0555555559694767
+GangFight/Timeout,continuation,4800000,87.48880053122072,0.018518518656492233
+GangFight/Timeout,continuation,4810000,87.68458426554231,0.0
+GangFight/Timeout,continuation,4820000,87.85234843253323,0.0
+GangFight/Timeout,continuation,4830000,88.04220684924948,0.020408162847161293
+GangFight/Timeout,continuation,4840000,88.19535266716508,0.03030303120613098
+GangFight/Timeout,continuation,4850000,88.39229860066601,0.07500000298023224
+GangFight/Timeout,continuation,4860000,88.57807708342104,0.020408162847161293
+GangFight/Timeout,continuation,4870000,88.74865833281704,0.0
+GangFight/Timeout,continuation,4880000,88.93690824666847,0.017241379246115685
+GangFight/Timeout,continuation,4890000,89.12982023317842,0.0
+GangFight/Timeout,continuation,4900000,89.28921525239178,0.023255813866853714
+GangFight/Timeout,continuation,4910000,89.48650360265601,0.016949152573943138
+GangFight/Timeout,continuation,4920000,89.64691733280051,0.0
+GangFight/Timeout,continuation,4930000,89.8375828679326,0.0
+GangFight/Timeout,continuation,4940000,90.02975948015083,0.0
+GangFight/Timeout,continuation,4950000,90.19242514927416,0.01886792480945587
+GangFight/Timeout,continuation,4960000,90.39058241604992,0.0
+GangFight/Timeout,continuation,4970000,90.55498008091477,0.017543859779834747
+GangFight/Timeout,continuation,4980000,90.7478255327466,0.021276595070958138
+GangFight/Timeout,continuation,4990000,90.93610831657278,0.025641025975346565
+GangFight/Timeout,continuation,5000000,91.10191291728843,0.0810810774564743
+GangFight/RoundSeconds,original,10000,0.137179962793986,4.332902908325195
+GangFight/RoundSeconds,original,20000,0.30065456628799436,4.243516445159912
+GangFight/RoundSeconds,original,30000,0.44159770011901855,5.2541022300720215
+GangFight/RoundSeconds,original,40000,0.6054429491360982,4.503720760345459
+GangFight/RoundSeconds,original,50000,0.7754393458366394,4.662727355957031
+GangFight/RoundSeconds,original,60000,0.9132212122281392,5.174805164337158
+GangFight/RoundSeconds,original,70000,1.0883518179257712,5.063037872314453
+GangFight/RoundSeconds,original,80000,1.2295592506726583,5.090632915496826
+GangFight/RoundSeconds,original,90000,1.403080733617147,4.611627578735352
+GangFight/RoundSeconds,original,100000,1.5819363315900168,4.994999885559082
+GangFight/RoundSeconds,original,110000,1.7295654654502868,5.538769245147705
+GangFight/RoundSeconds,original,120000,1.9073271791140238,5.943287372589111
+GangFight/RoundSeconds,original,130000,2.04900918006897,6.68491792678833
+GangFight/RoundSeconds,original,140000,2.229891133308411,5.889850616455078
+GangFight/RoundSeconds,original,150000,2.4098196307818096,5.7031426429748535
+GangFight/RoundSeconds,original,160000,2.559313917160034,6.881111145019531
+GangFight/RoundSeconds,original,170000,2.7375211000442503,6.260579586029053
+GangFight/RoundSeconds,original,180000,2.8837778170903525,6.525084495544434
+GangFight/RoundSeconds,original,190000,3.06061688264211,7.206666469573975
+GangFight/RoundSeconds,original,200000,3.238090535004934,6.965517044067383
+GangFight/RoundSeconds,original,210000,3.383381549517314,9.786666870117188
+GangFight/RoundSeconds,original,220000,3.5633522987365724,8.224897384643555
+GangFight/RoundSeconds,original,230000,3.712951449553172,7.849433898925781
+GangFight/RoundSeconds,original,240000,3.895608715216319,8.649999618530273
+GangFight/RoundSeconds,original,250000,4.087426964441935,8.760000228881836
+GangFight/RoundSeconds,original,260000,4.242300117015839,9.632104873657227
+GangFight/RoundSeconds,original,270000,4.435433085759481,11.225454330444336
+GangFight/RoundSeconds,original,280000,4.6228355169296265,9.794883728027344
+GangFight/RoundSeconds,original,290000,4.785066596666971,10.927316665649414
+GangFight/RoundSeconds,original,300000,4.984346449375153,10.290499687194824
+GangFight/RoundSeconds,original,310000,5.152543449401856,9.440540313720703
+GangFight/RoundSeconds,original,320000,5.347140248616537,11.989285469055176
+GangFight/RoundSeconds,original,330000,5.545376932621002,14.216362953186035
+GangFight/RoundSeconds,original,340000,5.707599214712778,15.685184478759766
+GangFight/RoundSeconds,original,350000,5.900871729850769,13.255199432373047
+GangFight/RoundSeconds,original,360000,6.076508434613546,12.051578521728516
+GangFight/RoundSeconds,original,370000,6.285590914885203,17.217893600463867
+GangFight/RoundSeconds,original,380000,6.501024945576986,17.913333892822266
+GangFight/RoundSeconds,original,390000,6.668073399861654,20.150400161743164
+GangFight/RoundSeconds,original,400000,6.86422624985377,31.242856979370117
+GangFight/RoundSeconds,original,410000,7.041987586021423,18.361480712890625
+GangFight/RoundSeconds,original,420000,7.231560218334198,22.00181770324707
+GangFight/RoundSeconds,original,430000,7.421625165144603,18.894285202026367
+GangFight/RoundSeconds,original,440000,7.59115879535675,21.58761978149414
+GangFight/RoundSeconds,original,450000,7.78792188167572,18.334999084472656
+GangFight/RoundSeconds,original,460000,7.960678732395172,22.341176986694336
+GangFight/RoundSeconds,original,470000,8.154400630791981,24.250999450683594
+GangFight/RoundSeconds,original,480000,8.346930181980133,23.038888931274414
+GangFight/RoundSeconds,original,490000,8.518694599469503,22.371578216552734
+GangFight/RoundSeconds,original,500000,8.7176944176356,14.350666046142578
+GangFight/RoundSeconds,original,510000,8.897830418745677,22.926923751831055
+GangFight/RoundSeconds,original,520000,9.103829999764761,14.371817588806152
+GangFight/RoundSeconds,original,530000,9.304260301589967,26.321250915527344
+GangFight/RoundSeconds,original,540000,9.490051996707916,16.798181533813477
+GangFight/RoundSeconds,original,550000,9.715375713507335,22.657894134521484
+GangFight/RoundSeconds,original,560000,9.921142315864563,21.970998764038086
+GangFight/RoundSeconds,original,570000,10.097802515824636,15.294285774230957
+GangFight/RoundSeconds,original,580000,10.306064466635386,17.50363540649414
+GangFight/RoundSeconds,original,590000,10.480093117554983,16.119998931884766
+GangFight/RoundSeconds,original,600000,10.686071713765463,23.9228572845459
+GangFight/RoundSeconds,original,610000,10.89240871667862,29.5
+GangFight/RoundSeconds,original,620000,11.06996510028839,17.52159881591797
+GangFight/RoundSeconds,original,630000,11.276071949799855,20.50857162475586
+GangFight/RoundSeconds,original,640000,11.45709151426951,23.93238067626953
+GangFight/RoundSeconds,original,650000,11.66023713350296,27.34000015258789
+GangFight/RoundSeconds,original,660000,11.876129364967346,22.114545822143555
+GangFight/RoundSeconds,original,670000,12.062181214491526,24.113332748413086
+GangFight/RoundSeconds,original,680000,12.273417365550994,20.923999786376953
+GangFight/RoundSeconds,original,690000,12.44853552977244,20.20705795288086
+GangFight/RoundSeconds,original,700000,12.660521348317465,17.213600158691406
+GangFight/RoundSeconds,original,710000,12.86949879725774,20.385217666625977
+GangFight/RoundSeconds,original,720000,13.060822717348735,20.733333587646484
+GangFight/RoundSeconds,original,730000,13.263114432493845,16.496295928955078
+GangFight/RoundSeconds,original,740000,13.447194198767344,29.454666137695312
+GangFight/RoundSeconds,original,750000,13.659170949459076,16.764999389648438
+GangFight/RoundSeconds,original,760000,13.864105931917827,23.147058486938477
+GangFight/RoundSeconds,original,770000,14.04274751742681,20.3799991607666
+GangFight/RoundSeconds,original,780000,14.232928431034088,25.76285743713379
+GangFight/RoundSeconds,original,790000,14.406708733240764,22.827058792114258
+GangFight/RoundSeconds,original,800000,14.60517259836197,16.911304473876953
+GangFight/RoundSeconds,original,810000,14.813644162813823,20.429473876953125
+GangFight/RoundSeconds,original,820000,14.97535456418991,17.911579132080078
+GangFight/RoundSeconds,original,830000,15.16696621576945,24.278181076049805
+GangFight/RoundSeconds,original,840000,15.34415198167165,12.12933349609375
+GangFight/RoundSeconds,original,850000,15.533385531107585,21.84239959716797
+GangFight/RoundSeconds,original,860000,15.735830513636271,19.957271575927734
+GangFight/RoundSeconds,original,870000,15.899986831347148,17.819047927856445
+GangFight/RoundSeconds,original,880000,16.107309718926746,17.0484619140625
+GangFight/RoundSeconds,original,890000,16.30307878255844,18.80727195739746
+GangFight/RoundSeconds,original,900000,16.47415283123652,19.70838737487793
+GangFight/RoundSeconds,original,910000,16.67807678381602,16.317333221435547
+GangFight/RoundSeconds,original,920000,16.837617882092793,25.271577835083008
+GangFight/RoundSeconds,original,930000,17.04023334980011,18.725555419921875
+GangFight/RoundSeconds,original,940000,17.234280701478323,28.46666717529297
+GangFight/RoundSeconds,original,950000,17.408184882005056,18.495832443237305
+GangFight/RoundSeconds,original,960000,17.60819681882858,25.746152877807617
+GangFight/RoundSeconds,original,970000,17.776302031675975,19.833599090576172
+GangFight/RoundSeconds,original,980000,17.979180816809336,15.542142868041992
+GangFight/RoundSeconds,original,990000,18.182600796222687,13.178461074829102
+GangFight/RoundSeconds,original,1000000,18.350977830092113,16.565000534057617
+GangFight/RoundSeconds,original,1010000,18.561212984720864,13.612666130065918
+GangFight/RoundSeconds,original,1020000,18.716380949815115,18.975454330444336
+GangFight/RoundSeconds,original,1030000,18.921045299371084,13.004761695861816
+GangFight/RoundSeconds,original,1040000,19.12991138299306,25.375
+GangFight/RoundSeconds,original,1050000,19.30298869609833,24.14124870300293
+GangFight/RoundSeconds,original,1060000,19.505130151907604,20.149564743041992
+GangFight/RoundSeconds,original,1070000,19.68746066490809,11.540833473205566
+GangFight/RoundSeconds,original,1080000,19.903541815280914,24.899999618530273
+GangFight/RoundSeconds,original,1090000,20.106865199406943,14.553043365478516
+GangFight/RoundSeconds,original,1100000,20.28371591567993,27.95846176147461
+GangFight/RoundSeconds,original,1110000,20.476447931925456,24.868000030517578
+GangFight/RoundSeconds,original,1120000,20.650897284348805,18.1276912689209
+GangFight/RoundSeconds,original,1130000,20.856393496195476,22.72800064086914
+GangFight/RoundSeconds,original,1140000,21.05383256673813,20.47529411315918
+GangFight/RoundSeconds,original,1150000,21.232933183511097,21.09684181213379
+GangFight/RoundSeconds,original,1160000,21.425025582313538,23.171764373779297
+GangFight/RoundSeconds,original,1170000,21.620311685403188,16.4858341217041
+GangFight/RoundSeconds,original,1180000,21.83743215004603,26.495384216308594
+GangFight/RoundSeconds,original,1190000,22.056028083960214,22.626998901367188
+GangFight/RoundSeconds,original,1200000,22.22980953057607,21.134737014770508
+GangFight/RoundSeconds,original,1210000,22.437624831994373,20.10087013244629
+GangFight/RoundSeconds,original,1220000,22.636094681421916,12.102856636047363
+GangFight/RoundSeconds,original,1230000,22.81318457921346,26.885713577270508
+GangFight/RoundSeconds,original,1240000,23.008221447467804,22.447500228881836
+GangFight/RoundSeconds,original,1250000,23.200471301873524,24.508750915527344
+GangFight/RoundSeconds,original,1260000,23.394812881946564,26.04400062561035
+GangFight/RoundSeconds,original,1270000,23.597127878665923,13.989999771118164
+GangFight/RoundSeconds,original,1280000,23.765954013665517,25.896841049194336
+GangFight/RoundSeconds,original,1290000,23.965942664941153,38.06888961791992
+GangFight/RoundSeconds,original,1300000,24.140182268619537,22.089473724365234
+GangFight/RoundSeconds,original,1310000,24.355179866154987,15.104000091552734
+GangFight/RoundSeconds,original,1320000,24.551312200228374,18.74625015258789
+GangFight/RoundSeconds,original,1330000,24.72185443242391,29.242353439331055
+GangFight/RoundSeconds,original,1340000,24.937473801771798,16.583637237548828
+GangFight/RoundSeconds,continuation,1350000,25.109967499566363,10.036999702453613
+GangFight/RoundSeconds,continuation,1360000,25.266321247411057,22.989999771118164
+GangFight/RoundSeconds,continuation,1370000,25.400367531768765,30.312856674194336
+GangFight/RoundSeconds,continuation,1380000,25.56296974976091,24.987777709960938
+GangFight/RoundSeconds,continuation,1390000,25.698417867811806,21.0
+GangFight/RoundSeconds,continuation,1400000,25.866571364395107,25.789230346679688
+GangFight/RoundSeconds,continuation,1410000,26.03874979972073,27.187999725341797
+GangFight/RoundSeconds,continuation,1420000,26.18255111534624,41.16999816894531
+GangFight/RoundSeconds,continuation,1430000,26.3484888172073,32.452857971191406
+GangFight/RoundSeconds,continuation,1440000,26.4921002642237,18.222856521606445
+GangFight/RoundSeconds,continuation,1450000,26.664416215412107,25.6612491607666
+GangFight/RoundSeconds,continuation,1460000,26.834948000900233,30.171667098999023
+GangFight/RoundSeconds,continuation,1470000,26.973215299439712,24.573333740234375
+GangFight/RoundSeconds,continuation,1480000,27.13984731593955,23.011249542236328
+GangFight/RoundSeconds,continuation,1490000,27.283450716328904,34.77666473388672
+GangFight/RoundSeconds,continuation,1500000,27.466585148962622,21.744705200195312
+GangFight/RoundSeconds,continuation,1510000,27.62610358555345,21.117143630981445
+GangFight/RoundSeconds,continuation,1520000,27.769941383195206,21.85230827331543
+GangFight/RoundSeconds,continuation,1530000,27.942934168966893,26.11684226989746
+GangFight/RoundSeconds,continuation,1540000,28.084055067690496,33.95333480834961
+GangFight/RoundSeconds,continuation,1550000,28.255547517133042,28.429473876953125
+GangFight/RoundSeconds,continuation,1560000,28.42912051438519,21.61866569519043
+GangFight/RoundSeconds,continuation,1570000,28.572758799386307,24.665882110595703
+GangFight/RoundSeconds,continuation,1580000,28.746194550983393,25.95833396911621
+GangFight/RoundSeconds,continuation,1590000,28.889988463712022,21.771724700927734
+GangFight/RoundSeconds,continuation,1600000,29.051389799110378,16.487499237060547
+GangFight/RoundSeconds,continuation,1610000,29.22989753245541,20.48086929321289
+GangFight/RoundSeconds,continuation,1620000,29.371981034271204,20.763750076293945
+GangFight/RoundSeconds,continuation,1630000,29.54238646983334,19.46956443786621
+GangFight/RoundSeconds,continuation,1640000,29.689186832897153,24.444000244140625
+GangFight/RoundSeconds,continuation,1650000,29.867625448696103,25.272499084472656
+GangFight/RoundSeconds,continuation,1660000,30.036184082023585,26.869333267211914
+GangFight/RoundSeconds,continuation,1670000,30.181812701217616,23.159000396728516
+GangFight/RoundSeconds,continuation,1680000,30.361200747482265,22.70133399963379
+GangFight/RoundSeconds,continuation,1690000,30.511325531792924,28.912500381469727
+GangFight/RoundSeconds,continuation,1700000,30.678040180198636,18.475383758544922
+GangFight/RoundSeconds,continuation,1710000,30.85742941855618,20.861665725708008
+GangFight/RoundSeconds,continuation,1720000,31.007189303231524,27.194286346435547
+GangFight/RoundSeconds,continuation,1730000,31.178555947137163,22.51285743713379
+GangFight/RoundSeconds,continuation,1740000,31.360397582841202,26.864999771118164
+GangFight/RoundSeconds,continuation,1750000,31.508281935843115,27.102352142333984
+GangFight/RoundSeconds,continuation,1760000,31.684072917294785,25.404285430908203
+GangFight/RoundSeconds,continuation,1770000,31.827507783564215,24.077646255493164
+GangFight/RoundSeconds,continuation,1780000,32.00303826490271,22.458946228027344
+GangFight/RoundSeconds,continuation,1790000,32.183844766609155,29.145000457763672
+GangFight/RoundSeconds,continuation,1800000,32.31958395003506,25.96125030517578
+GangFight/RoundSeconds,continuation,1810000,32.49972220022707,22.114286422729492
+GangFight/RoundSeconds,continuation,1820000,32.649048365744235,19.287368774414062
+GangFight/RoundSeconds,continuation,1830000,32.83253623405326,22.57124900817871
+GangFight/RoundSeconds,continuation,1840000,33.00125624894329,21.43238067626953
+GangFight/RoundSeconds,continuation,1850000,33.15347351788708,18.042104721069336
+GangFight/RoundSeconds,continuation,1860000,33.3313159322662,26.925554275512695
+GangFight/RoundSeconds,continuation,1870000,33.47781082947282,20.789411544799805
+GangFight/RoundSeconds,continuation,1880000,33.655063618811255,22.50428581237793
+GangFight/RoundSeconds,continuation,1890000,33.835798718126895,27.76599884033203
+GangFight/RoundSeconds,continuation,1900000,33.980383183153755,18.783809661865234
+GangFight/RoundSeconds,continuation,1910000,34.16029139915336,16.912500381469727
+GangFight/RoundSeconds,continuation,1920000,34.307367250911675,23.586315155029297
+GangFight/RoundSeconds,continuation,1930000,34.48242596546042,24.15999984741211
+GangFight/RoundSeconds,continuation,1940000,34.65585928518801,29.2862491607666
+GangFight/RoundSeconds,continuation,1950000,34.81059191782503,20.347368240356445
+GangFight/RoundSeconds,continuation,1960000,34.98181490261583,29.619998931884766
+GangFight/RoundSeconds,continuation,1970000,35.1335553979797,15.089523315429688
+GangFight/RoundSeconds,continuation,1980000,35.307864683461474,20.374284744262695
+GangFight/RoundSeconds,continuation,1990000,35.488657567493405,22.64875030517578
+GangFight/RoundSeconds,continuation,2000000,35.63628701527147,22.61111068725586
+GangFight/RoundSeconds,continuation,2010000,35.810551366798364,20.419090270996094
+GangFight/RoundSeconds,continuation,2020000,35.96826133091478,22.875293731689453
+GangFight/RoundSeconds,continuation,2030000,36.141419563285794,21.924760818481445
+GangFight/RoundSeconds,continuation,2040000,36.313044585379245,22.095714569091797
+GangFight/RoundSeconds,continuation,2050000,36.466831332040115,21.730833053588867
+GangFight/RoundSeconds,continuation,2060000,36.64737526733904,19.363750457763672
+GangFight/RoundSeconds,continuation,2070000,36.807037100784264,17.93047523498535
+GangFight/RoundSeconds,continuation,2080000,36.985963167341836,19.940834045410156
+GangFight/RoundSeconds,continuation,2090000,37.16759489932883,20.559999465942383
+GangFight/RoundSeconds,continuation,2100000,37.32560623247652,30.299999237060547
+GangFight/RoundSeconds,continuation,2110000,37.51368949968843,17.451200485229492
+GangFight/RoundSeconds,continuation,2120000,37.693972962689685,25.081998825073242
+GangFight/RoundSeconds,continuation,2130000,37.85415440161257,12.984285354614258
+GangFight/RoundSeconds,continuation,2140000,38.03291163205334,24.619998931884766
+GangFight/RoundSeconds,continuation,2150000,38.190418101938846,25.279998779296875
+GangFight/RoundSeconds,continuation,2160000,38.37823628345359,18.928800582885742
+GangFight/RoundSeconds,continuation,2170000,38.56583710272341,22.887142181396484
+GangFight/RoundSeconds,continuation,2180000,38.73495636541872,27.411428451538086
+GangFight/RoundSeconds,continuation,2190000,38.92098341941067,22.261903762817383
+GangFight/RoundSeconds,continuation,2200000,39.08596761782198,24.07466697692871
+GangFight/RoundSeconds,continuation,2210000,39.26751463571418,25.376842498779297
+GangFight/RoundSeconds,continuation,2220000,39.449761185638394,30.331666946411133
+GangFight/RoundSeconds,continuation,2230000,39.60941181738405,17.274166107177734
+GangFight/RoundSeconds,continuation,2240000,39.798069514425876,19.123332977294922
+GangFight/RoundSeconds,continuation,2250000,39.96984428325523,24.732221603393555
+GangFight/RoundSeconds,continuation,2260000,40.15040171701936,20.930526733398438
+GangFight/RoundSeconds,continuation,2270000,40.33446243364839,21.965713500976562
+GangFight/RoundSeconds,continuation,2280000,40.50294093449144,21.792499542236328
+GangFight/RoundSeconds,continuation,2290000,40.6966551836255,22.722856521606445
+GangFight/RoundSeconds,continuation,2300000,40.847192932757025,19.180870056152344
+GangFight/RoundSeconds,continuation,2310000,41.04556824921795,18.059999465942383
+GangFight/RoundSeconds,continuation,2320000,41.22791116793184,23.079999923706055
+GangFight/RoundSeconds,continuation,2330000,41.37764956711956,17.75304412841797
+GangFight/RoundSeconds,continuation,2340000,41.561691301656055,19.288000106811523
+GangFight/RoundSeconds,continuation,2350000,41.72358380316921,19.291818618774414
+GangFight/RoundSeconds,continuation,2360000,41.907192251674616,21.327272415161133
+GangFight/RoundSeconds,continuation,2370000,42.09653093178301,27.59384536743164
+GangFight/RoundSeconds,continuation,2380000,42.266128835670436,23.008235931396484
+GangFight/RoundSeconds,continuation,2390000,42.459683650327015,18.214736938476562
+GangFight/RoundSeconds,continuation,2400000,42.61832604963808,28.02842140197754
+GangFight/RoundSeconds,continuation,2410000,42.80411441881685,21.03999900817871
+GangFight/RoundSeconds,continuation,2420000,42.9935182030919,17.056190490722656
+GangFight/RoundSeconds,continuation,2430000,43.154378880652075,17.30714225769043
+GangFight/RoundSeconds,continuation,2440000,43.34254138230511,21.917646408081055
+GangFight/RoundSeconds,continuation,2450000,43.500557932846036,18.797500610351562
+GangFight/RoundSeconds,continuation,2460000,43.69111171721646,22.31217384338379
+GangFight/RoundSeconds,continuation,2470000,43.88037029662955,17.663808822631836
+GangFight/RoundSeconds,continuation,2480000,44.05033066430915,14.289285659790039
+GangFight/RoundSeconds,continuation,2490000,44.23429741620251,16.572174072265625
+GangFight/RoundSeconds,continuation,2500000,44.42679221390912,16.696800231933594
+GangFight/RoundSeconds,continuation,2510000,44.594494849038405,21.260908126831055
+GangFight/RoundSeconds,continuation,2520000,44.785533382090215,12.732222557067871
+GangFight/RoundSeconds,continuation,2530000,44.941130349628416,17.912500381469727
+GangFight/RoundSeconds,continuation,2540000,45.141306664141304,14.299166679382324
+GangFight/RoundSeconds,continuation,2550000,45.333402285568205,15.895383834838867
+GangFight/RoundSeconds,continuation,2560000,45.49082981903582,19.7431583404541
+GangFight/RoundSeconds,continuation,2570000,45.68171874840288,17.852380752563477
+GangFight/RoundSeconds,continuation,2580000,45.85541006882219,17.149089813232422
+GangFight/RoundSeconds,continuation,2590000,46.04785871663917,29.198665618896484
+GangFight/RoundSeconds,continuation,2600000,46.22482174793113,15.680713653564453
+GangFight/RoundSeconds,continuation,2610000,46.387436149112666,21.691999435424805
+GangFight/RoundSeconds,continuation,2620000,46.57564008394111,15.65999984741211
+GangFight/RoundSeconds,continuation,2630000,46.753920214963244,14.701817512512207
+GangFight/RoundSeconds,continuation,2640000,46.939962734373694,20.43000030517578
+GangFight/RoundSeconds,continuation,2650000,47.12444004773327,12.130270004272461
+GangFight/RoundSeconds,continuation,2660000,47.2967596983833,17.920909881591797
+GangFight/RoundSeconds,continuation,2670000,47.48548366784283,17.38833236694336
+GangFight/RoundSeconds,continuation,2680000,47.65445471762845,11.167499542236328
+GangFight/RoundSeconds,continuation,2690000,47.84102126915483,16.86642837524414
+GangFight/RoundSeconds,continuation,2700000,48.02104704935579,15.574736595153809
+GangFight/RoundSeconds,continuation,2710000,48.184338750036844,16.341482162475586
+GangFight/RoundSeconds,continuation,2720000,48.376206614168765,15.645713806152344
+GangFight/RoundSeconds,continuation,2730000,48.55106603462725,14.294285774230957
+GangFight/RoundSeconds,continuation,2740000,48.74325731753537,14.1054048538208
+GangFight/RoundSeconds,continuation,2750000,48.951332952173836,15.501666069030762
+GangFight/RoundSeconds,continuation,2760000,49.12310625075528,13.974374771118164
+GangFight/RoundSeconds,continuation,2770000,49.32222807962923,12.097036361694336
+GangFight/RoundSeconds,continuation,2780000,49.53398101487983,16.949167251586914
+GangFight/RoundSeconds,continuation,2790000,49.72761488516359,14.031612396240234
+GangFight/RoundSeconds,continuation,2800000,49.93384418248364,12.442666053771973
+GangFight/RoundSeconds,continuation,2810000,50.09920068342714,17.370433807373047
+GangFight/RoundSeconds,continuation,2820000,50.29314814964164,25.815383911132812
+GangFight/RoundSeconds,continuation,2830000,50.48956370114514,16.38319969177246
+GangFight/RoundSeconds,continuation,2840000,50.647921218069676,15.549629211425781
+GangFight/RoundSeconds,continuation,2850000,50.841297683708156,15.593043327331543
+GangFight/RoundSeconds,continuation,2860000,51.005525435598976,18.479999542236328
+GangFight/RoundSeconds,continuation,2870000,51.19603158393729,11.98799991607666
+GangFight/RoundSeconds,continuation,2880000,51.39529193003206,15.219444274902344
+GangFight/RoundSeconds,continuation,2890000,51.55807679652401,15.554399490356445
+GangFight/RoundSeconds,continuation,2900000,51.750234585595415,10.879511833190918
+GangFight/RoundSeconds,continuation,2910000,51.92031368175376,14.405384063720703
+GangFight/RoundSeconds,continuation,2920000,52.10757570027538,12.25333309173584
+GangFight/RoundSeconds,continuation,2930000,52.30350428580471,14.031428337097168
+GangFight/RoundSeconds,continuation,2940000,52.47247661510337,11.3703031539917
+GangFight/RoundSeconds,continuation,2950000,52.66426676669944,10.914285659790039
+GangFight/RoundSeconds,continuation,2960000,52.826192233554806,11.178823471069336
+GangFight/RoundSeconds,continuation,2970000,53.01802731910575,12.328275680541992
+GangFight/RoundSeconds,continuation,2980000,53.239528947663594,11.969999313354492
+GangFight/RoundSeconds,continuation,2990000,53.49120321431983,15.899999618530273
+GangFight/RoundSeconds,continuation,3000000,53.911036365819264,26.18400001525879
+GangFight/RoundSeconds,continuation,3010000,54.326272866718256,12.823332786560059
+GangFight/RoundSeconds,continuation,3020000,54.74769131898113,12.057222366333008
+GangFight/RoundSeconds,continuation,3030000,54.94773838280865,11.989031791687012
+GangFight/RoundSeconds,continuation,3040000,55.112403601002974,12.381290435791016
+GangFight/RoundSeconds,continuation,3050000,55.300429699413264,11.135499954223633
+GangFight/RoundSeconds,continuation,3060000,55.49194406826525,9.005853652954102
+GangFight/RoundSeconds,continuation,3070000,55.65840011595913,10.22944450378418
+GangFight/RoundSeconds,continuation,3080000,55.85036121765006,11.628108024597168
+GangFight/RoundSeconds,continuation,3090000,56.01138011375296,12.479999542236328
+GangFight/RoundSeconds,continuation,3100000,56.2005325174255,12.43388843536377
+GangFight/RoundSeconds,continuation,3110000,56.39838241496909,13.124137878417969
+GangFight/RoundSeconds,continuation,3120000,56.54838855027386,11.378787994384766
+GangFight/RoundSeconds,continuation,3130000,56.745854351512875,15.17039966583252
+GangFight/RoundSeconds,continuation,3140000,56.90397665261456,21.6744441986084
+GangFight/RoundSeconds,continuation,3150000,57.09999140261837,13.555675506591797
+GangFight/RoundSeconds,continuation,3160000,57.29937991459398,15.441818237304688
+GangFight/RoundSeconds,continuation,3170000,57.45939454793164,12.523529052734375
+GangFight/RoundSeconds,continuation,3180000,57.643056668432834,15.880999565124512
+GangFight/RoundSeconds,continuation,3190000,57.80811763365297,13.048108100891113
+GangFight/RoundSeconds,continuation,3200000,58.01200510024258,14.984166145324707
+GangFight/RoundSeconds,continuation,3210000,58.20389804998267,14.032258033752441
+GangFight/RoundSeconds,continuation,3220000,58.377419449480655,12.587692260742188
+GangFight/RoundSeconds,continuation,3230000,58.56601853131482,13.149188995361328
+GangFight/RoundSeconds,continuation,3240000,58.73280714908469,9.597143173217773
+GangFight/RoundSeconds,continuation,3250000,58.92368269919583,18.93833351135254
+GangFight/RoundSeconds,continuation,3260000,59.128989268931036,14.74666690826416
+GangFight/RoundSeconds,continuation,3270000,59.29752523262529,13.320526123046875
+GangFight/RoundSeconds,continuation,3280000,59.49716276883313,15.739999771118164
+GangFight/RoundSeconds,continuation,3290000,59.657616501641556,16.919198989868164
+GangFight/RoundSeconds,continuation,3300000,59.853256950370756,11.883871078491211
+GangFight/RoundSeconds,continuation,3310000,60.053010298403386,9.041999816894531
+GangFight/RoundSeconds,continuation,3320000,60.21344034829963,11.631111145019531
+GangFight/RoundSeconds,continuation,3330000,60.407256366404184,10.69444465637207
+GangFight/RoundSeconds,continuation,3340000,60.59897860049435,10.895428657531738
+GangFight/RoundSeconds,continuation,3350000,60.760705202412886,13.729374885559082
+GangFight/RoundSeconds,continuation,3360000,60.95765839973319,10.866874694824219
+GangFight/RoundSeconds,continuation,3370000,61.120559650254535,9.991538047790527
+GangFight/RoundSeconds,continuation,3380000,61.308047566406216,7.397575378417969
+GangFight/RoundSeconds,continuation,3390000,61.508521832617404,17.019309997558594
+GangFight/RoundSeconds,continuation,3400000,61.668206597956306,9.478048324584961
+GangFight/RoundSeconds,continuation,3410000,61.86568074781923,12.2122220993042
+GangFight/RoundSeconds,continuation,3420000,62.032061618161485,11.433103561401367
+GangFight/RoundSeconds,continuation,3430000,62.22094526449073,12.153888702392578
+GangFight/RoundSeconds,continuation,3440000,62.42005876858263,16.30769157409668
+GangFight/RoundSeconds,continuation,3450000,62.58376423676042,11.614117622375488
+GangFight/RoundSeconds,continuation,3460000,62.78420718271761,13.955714225769043
+GangFight/RoundSeconds,continuation,3470000,62.95484064975608,9.142162322998047
+GangFight/RoundSeconds,continuation,3480000,63.13928048371502,14.176666259765625
+GangFight/RoundSeconds,continuation,3490000,63.34013929922609,8.032381057739258
+GangFight/RoundSeconds,continuation,3500000,63.508069302233345,10.061052322387695
+GangFight/RoundSeconds,continuation,3510000,63.70660365183382,8.507272720336914
+GangFight/RoundSeconds,continuation,3520000,63.86639684994249,8.90461540222168
+GangFight/RoundSeconds,continuation,3530000,64.05339905181754,14.169755935668945
+GangFight/RoundSeconds,continuation,3540000,64.25015683332313,8.111666679382324
+GangFight/RoundSeconds,continuation,3550000,64.42200510262677,8.007390975952148
+GangFight/RoundSeconds,continuation,3560000,64.60611265261201,10.595499992370605
+GangFight/RoundSeconds,continuation,3570000,64.7722513174934,12.067741394042969
+GangFight/RoundSeconds,continuation,3580000,64.9736506835543,9.403414726257324
+GangFight/RoundSeconds,continuation,3590000,65.15886498450466,10.681052207946777
+GangFight/RoundSeconds,continuation,3600000,65.33526213327278,8.69804859161377
+GangFight/RoundSeconds,continuation,3610000,65.52648461420564,13.925185203552246
+GangFight/RoundSeconds,continuation,3620000,65.69924521604408,10.445333480834961
+GangFight/RoundSeconds,continuation,3630000,65.88963576713431,11.277240753173828
+GangFight/RoundSeconds,continuation,3640000,66.07882689793138,9.805768966674805
+GangFight/RoundSeconds,continuation,3650000,66.25423678715258,6.6483330726623535
+GangFight/RoundSeconds,continuation,3660000,66.43913935183713,9.894594192504883
+GangFight/RoundSeconds,continuation,3670000,66.63911238272219,11.85374927520752
+GangFight/RoundSeconds,continuation,3680000,66.81295948186744,13.265294075012207
+GangFight/RoundSeconds,continuation,3690000,67.01245958168535,10.296841621398926
+GangFight/RoundSeconds,continuation,3700000,67.17806881426999,9.390454292297363
+GangFight/RoundSeconds,continuation,3710000,67.36488578477729,8.702439308166504
+GangFight/RoundSeconds,continuation,3720000,67.55704891442487,10.40914249420166
+GangFight/RoundSeconds,continuation,3730000,67.72483256418734,11.29371452331543
+GangFight/RoundSeconds,continuation,3740000,67.91757784842679,9.412727355957031
+GangFight/RoundSeconds,continuation,3750000,68.08734761634696,9.27400016784668
+GangFight/RoundSeconds,continuation,3760000,68.28322800158688,8.409767150878906
+GangFight/RoundSeconds,continuation,3770000,68.48295459905493,9.644705772399902
+GangFight/RoundSeconds,continuation,3780000,68.64896078267921,10.032400131225586
+GangFight/RoundSeconds,continuation,3790000,68.84963233629097,9.614418029785156
+GangFight/RoundSeconds,continuation,3800000,69.00981831311414,9.642631530761719
+GangFight/RoundSeconds,continuation,3810000,69.19648809988527,8.15434741973877
+GangFight/RoundSeconds,continuation,3820000,69.4046101466738,9.879534721374512
+GangFight/RoundSeconds,continuation,3830000,69.56320864915081,10.967179298400879
+GangFight/RoundSeconds,continuation,3840000,69.76097208022306,7.358545303344727
+GangFight/RoundSeconds,continuation,3850000,69.9316226657155,9.756570816040039
+GangFight/RoundSeconds,continuation,3860000,70.13840011913804,12.527999877929688
+GangFight/RoundSeconds,continuation,3870000,70.32736741859941,11.228570938110352
+GangFight/RoundSeconds,continuation,3880000,70.5015169000549,7.088571071624756
+GangFight/RoundSeconds,continuation,3890000,70.69168269792426,18.37071418762207
+GangFight/RoundSeconds,continuation,3900000,70.86458468595374,6.7475996017456055
+GangFight/RoundSeconds,continuation,3910000,71.05958468674847,13.338666915893555
+GangFight/RoundSeconds,continuation,3920000,71.25494973420331,9.517333030700684
+GangFight/RoundSeconds,continuation,3930000,71.43116318145621,9.044323921203613
+GangFight/RoundSeconds,continuation,3940000,71.62140043337374,13.3306245803833
+GangFight/RoundSeconds,continuation,3950000,71.78411404847333,10.201666831970215
+GangFight/RoundSeconds,continuation,3960000,71.9873878971659,11.032856941223145
+GangFight/RoundSeconds,continuation,3970000,72.18367688416669,9.824736595153809
+GangFight/RoundSeconds,continuation,3980000,72.34815676767855,10.567567825317383
+GangFight/RoundSeconds,continuation,3990000,72.5437138851407,8.69584846496582
+GangFight/RoundSeconds,continuation,4000000,72.73774071692654,12.812413215637207
+GangFight/RoundSeconds,continuation,4010000,72.90052854775617,8.828107833862305
+GangFight/RoundSeconds,continuation,4020000,73.09461013236869,12.035263061523438
+GangFight/RoundSeconds,continuation,4030000,73.26173295338182,9.235908508300781
+GangFight/RoundSeconds,continuation,4040000,73.45639396666714,15.434074401855469
+GangFight/RoundSeconds,continuation,4050000,73.6465090687993,7.810832977294922
+GangFight/RoundSeconds,continuation,4060000,73.81965306758114,9.416278839111328
+GangFight/RoundSeconds,continuation,4070000,74.01396585066347,10.052194595336914
+GangFight/RoundSeconds,continuation,4080000,74.18050485212831,10.147777557373047
+GangFight/RoundSeconds,continuation,4090000,74.38014174857963,10.125580787658691
+GangFight/RoundSeconds,continuation,4100000,74.57288508573401,10.092903137207031
+GangFight/RoundSeconds,continuation,4110000,74.7457706189079,13.441081047058105
+GangFight/RoundSeconds,continuation,4120000,74.93649461427557,9.465777397155762
+GangFight/RoundSeconds,continuation,4130000,75.10872364997097,8.89578914642334
+GangFight/RoundSeconds,continuation,4140000,75.31029703377911,9.175651550292969
+GangFight/RoundSeconds,continuation,4150000,75.50693518478899,9.515896797180176
+GangFight/RoundSeconds,continuation,4160000,75.68612063486604,9.894893646240234
+GangFight/RoundSeconds,continuation,4170000,75.87661721864569,8.874893188476562
+GangFight/RoundSeconds,continuation,4180000,76.05174206653464,6.579166412353516
+GangFight/RoundSeconds,continuation,4190000,76.25132181405255,11.321025848388672
+GangFight/RoundSeconds,continuation,4200000,76.45264658291369,7.33036994934082
+GangFight/RoundSeconds,continuation,4210000,76.61701409974921,8.953170776367188
+GangFight/RoundSeconds,continuation,4220000,76.81131094852317,8.253213882446289
+GangFight/RoundSeconds,continuation,4230000,76.98506458361177,8.459545135498047
+GangFight/RoundSeconds,continuation,4240000,77.17899383464683,10.347878456115723
+GangFight/RoundSeconds,continuation,4250000,77.37512256859966,9.423478126525879
+GangFight/RoundSeconds,continuation,4260000,77.54621418475338,9.021276473999023
+GangFight/RoundSeconds,continuation,4270000,77.74580238420991,8.84238052368164
+GangFight/RoundSeconds,continuation,4280000,77.90887956777442,11.710810661315918
+GangFight/RoundSeconds,continuation,4290000,78.10656758307644,9.18488883972168
+GangFight/RoundSeconds,continuation,4300000,78.29926684855648,7.333199977874756
+GangFight/RoundSeconds,continuation,4310000,78.48611361343889,8.388333320617676
+GangFight/RoundSeconds,continuation,4320000,78.68489744821417,10.12486457824707
+GangFight/RoundSeconds,continuation,4330000,78.8798995192769,9.70421028137207
+GangFight/RoundSeconds,continuation,4340000,79.0403904851201,9.689019203186035
+GangFight/RoundSeconds,continuation,4350000,79.24404614924619,8.03600025177002
+GangFight/RoundSeconds,continuation,4360000,79.41276430049766,7.756948947906494
+GangFight/RoundSeconds,continuation,4370000,79.6116007304115,7.34874963760376
+GangFight/RoundSeconds,continuation,4380000,79.80127461909481,10.071110725402832
+GangFight/RoundSeconds,continuation,4390000,79.96931263366568,8.588836669921875
+GangFight/RoundSeconds,continuation,4400000,80.16834286609519,11.056499481201172
+GangFight/RoundSeconds,continuation,4410000,80.3331696168505,7.901538372039795
+GangFight/RoundSeconds,continuation,4420000,80.52913253465522,9.986000061035156
+GangFight/RoundSeconds,continuation,4430000,80.72646296579866,10.831892013549805
+GangFight/RoundSeconds,continuation,4440000,80.88750682035315,10.918285369873047
+GangFight/RoundSeconds,continuation,4450000,81.07718648273973,12.01073169708252
+GangFight/RoundSeconds,continuation,4460000,81.24353275059887,8.677959442138672
+GangFight/RoundSeconds,continuation,4470000,81.43791974941124,6.280967712402344
+GangFight/RoundSeconds,continuation,4480000,81.63313470044959,8.973846435546875
+GangFight/RoundSeconds,continuation,4490000,81.79225596745043,9.762978553771973
+GangFight/RoundSeconds,continuation,4500000,81.98873978216676,6.456551551818848
+GangFight/RoundSeconds,continuation,4510000,82.15200779993562,9.28849983215332
+GangFight/RoundSeconds,continuation,4520000,82.34571053345232,8.104150772094727
+GangFight/RoundSeconds,continuation,4530000,82.54311940033465,10.079428672790527
+GangFight/RoundSeconds,continuation,4540000,82.70486863214998,9.059215545654297
+GangFight/RoundSeconds,continuation,4550000,82.89704855043917,7.125777721405029
+GangFight/RoundSeconds,continuation,4560000,83.05894870121507,9.403414726257324
+GangFight/RoundSeconds,continuation,4570000,83.25241496721137,9.8497953414917
+GangFight/RoundSeconds,continuation,4580000,83.4356709813995,6.8949151039123535
+GangFight/RoundSeconds,continuation,4590000,83.60487043221025,7.122142791748047
+GangFight/RoundSeconds,continuation,4600000,83.79150676885475,6.593220233917236
+GangFight/RoundSeconds,continuation,4610000,83.99530066409935,8.360851287841797
+GangFight/RoundSeconds,continuation,4620000,84.15275111356604,7.66136360168457
+GangFight/RoundSeconds,continuation,4630000,84.37644978125124,8.337307929992676
+GangFight/RoundSeconds,continuation,4640000,84.57695428688554,10.052380561828613
+GangFight/RoundSeconds,continuation,4650000,84.77113185087073,6.804406642913818
+GangFight/RoundSeconds,continuation,4660000,84.9671958502057,9.056190490722656
+GangFight/RoundSeconds,continuation,4670000,85.1282342330538,9.94950008392334
+GangFight/RoundSeconds,continuation,4680000,85.32021071671673,8.089499473571777
+GangFight/RoundSeconds,continuation,4690000,85.48036699850587,11.417208671569824
+GangFight/RoundSeconds,continuation,4700000,85.67145306824871,8.702799797058105
+GangFight/RoundSeconds,continuation,4710000,85.8785297806981,6.607754707336426
+GangFight/RoundSeconds,continuation,4720000,86.03507754960883,9.679999351501465
+GangFight/RoundSeconds,continuation,4730000,86.230535218708,8.658039093017578
+GangFight/RoundSeconds,continuation,4740000,86.39543428579199,7.376444339752197
+GangFight/RoundSeconds,continuation,4750000,86.58746369837948,9.852272987365723
+GangFight/RoundSeconds,continuation,4760000,86.77968280076215,8.477391242980957
+GangFight/RoundSeconds,continuation,4770000,86.94585803507992,11.399473190307617
+GangFight/RoundSeconds,continuation,4780000,87.14459164698152,7.5734782218933105
+GangFight/RoundSeconds,continuation,4790000,87.30510271945823,10.937222480773926
+GangFight/RoundSeconds,continuation,4800000,87.48880268096157,8.819258689880371
+GangFight/RoundSeconds,continuation,4810000,87.68458673317461,6.770508289337158
+GangFight/RoundSeconds,continuation,4820000,87.85235016901521,7.256595611572266
+GangFight/RoundSeconds,continuation,4830000,88.04220860162604,9.164081573486328
+GangFight/RoundSeconds,continuation,4840000,88.19535446722536,8.097576141357422
+GangFight/RoundSeconds,continuation,4850000,88.39230043251543,12.145500183105469
+GangFight/RoundSeconds,continuation,4860000,88.57807885169217,9.19836711883545
+GangFight/RoundSeconds,continuation,4870000,88.74866021632381,6.801886558532715
+GangFight/RoundSeconds,continuation,4880000,88.93691038051475,7.652758598327637
+GangFight/RoundSeconds,continuation,4890000,89.12982169945268,8.032631874084473
+GangFight/RoundSeconds,continuation,4900000,89.28921706437298,9.965580940246582
+GangFight/RoundSeconds,continuation,4910000,89.48650631665417,7.653220176696777
+GangFight/RoundSeconds,continuation,4920000,89.64691939909487,8.882173538208008
+GangFight/RoundSeconds,continuation,4930000,89.83758466799287,6.8474507331848145
+GangFight/RoundSeconds,continuation,4940000,90.02976126431652,7.163103103637695
+GangFight/RoundSeconds,continuation,4950000,90.19242738246152,8.293207168579102
+GangFight/RoundSeconds,continuation,4960000,90.39058473268378,7.232608795166016
+GangFight/RoundSeconds,continuation,4970000,90.55498158295183,7.5933332443237305
+GangFight/RoundSeconds,continuation,4980000,90.74782811561454,7.048084735870361
+GangFight/RoundSeconds,continuation,4990000,90.93611038286714,10.336410522460938
+GangFight/RoundSeconds,continuation,5000000,91.10191449879834,11.8870267868042
+Policy/Entropy,original,10000,0.13717056512832643,6.356077194213867
+Policy/Entropy,original,20000,0.3006502668062846,6.345104217529297
+Policy/Entropy,original,30000,0.4415919502576192,6.325623035430908
+Policy/Entropy,original,40000,0.6054364681243897,6.29858922958374
+Policy/Entropy,original,50000,0.7754338463147481,6.285265922546387
+Policy/Entropy,original,60000,0.9132149338722229,6.269582271575928
+Policy/Entropy,original,70000,1.0883461674054464,6.267762660980225
+Policy/Entropy,original,80000,1.2295530676841735,6.261929988861084
+Policy/Entropy,original,90000,1.403075400988261,6.2555036544799805
+Policy/Entropy,original,100000,1.5819310148557026,6.245806694030762
+Policy/Entropy,original,110000,1.7295597155888875,6.233246803283691
+Policy/Entropy,original,120000,1.9073216636975607,6.220733642578125
+Policy/Entropy,original,130000,2.0490023652712503,6.211670875549316
+Policy/Entropy,original,140000,2.229884652296702,6.178571701049805
+Policy/Entropy,original,150000,2.409813431898753,6.184157371520996
+Policy/Entropy,original,160000,2.5593074997266134,6.179309368133545
+Policy/Entropy,original,170000,2.7375147302945453,6.159224987030029
+Policy/Entropy,original,180000,2.8837720155715942,6.150590419769287
+Policy/Entropy,original,190000,3.0606112360954283,6.132927894592285
+Policy/Entropy,original,200000,3.2380842844645183,6.120459079742432
+Policy/Entropy,original,210000,3.3833755016326905,6.108217716217041
+Policy/Entropy,original,220000,3.563345217704773,6.1103835105896
+Policy/Entropy,original,230000,3.7129444320996603,6.098095893859863
+Policy/Entropy,original,240000,3.8956024845441184,6.116490840911865
+Policy/Entropy,original,250000,4.08741979598999,6.105835437774658
+Policy/Entropy,original,260000,4.24229431549708,6.124807357788086
+Policy/Entropy,original,270000,4.435426580905914,6.121851921081543
+Policy/Entropy,original,280000,4.622828451792399,6.118711948394775
+Policy/Entropy,original,290000,4.785059531529744,6.101219654083252
+Policy/Entropy,original,300000,4.9843376994133,6.090960502624512
+Policy/Entropy,original,310000,5.152535196145376,6.086653232574463
+Policy/Entropy,original,320000,5.347132766246796,6.088185787200928
+Policy/Entropy,original,330000,5.545370932420095,6.055721282958984
+Policy/Entropy,original,340000,5.707590631643931,6.049136638641357
+Policy/Entropy,original,350000,5.900864199797312,6.082266330718994
+Policy/Entropy,original,360000,6.076500916481018,6.047468185424805
+Policy/Entropy,original,370000,6.2855835318565365,6.075868606567383
+Policy/Entropy,original,380000,6.501018631458282,6.047098159790039
+Policy/Entropy,original,390000,6.668064884344736,6.0311055183410645
+Policy/Entropy,original,400000,6.864219331741333,6.0720930099487305
+Policy/Entropy,original,410000,7.041980346043904,6.032976150512695
+Policy/Entropy,original,420000,7.231553550561269,6.030932903289795
+Policy/Entropy,original,430000,7.421617615222931,6.066225528717041
+Policy/Entropy,original,440000,7.591151265303294,6.016794681549072
+Policy/Entropy,original,450000,7.787914534409841,6.003087043762207
+Policy/Entropy,original,460000,7.96067138115565,6.0451483726501465
+Policy/Entropy,original,470000,8.154383714993795,5.979682445526123
+Policy/Entropy,original,480000,8.34692314863205,5.990494251251221
+Policy/Entropy,original,490000,8.518687164783477,5.971273422241211
+Policy/Entropy,original,500000,8.717685413360595,6.034388542175293
+Policy/Entropy,original,510000,8.897823417186737,5.993552207946777
+Policy/Entropy,original,520000,9.103814848264058,5.97714376449585
+Policy/Entropy,original,530000,9.304252914587657,6.0551438331604
+Policy/Entropy,original,540000,9.490043584505717,6.042784690856934
+Policy/Entropy,original,550000,9.715370198090872,6.031917572021484
+Policy/Entropy,original,560000,9.921135083834331,6.014149188995361
+Policy/Entropy,original,570000,10.097794198989869,5.958629608154297
+Policy/Entropy,original,580000,10.30605841477712,6.026310920715332
+Policy/Entropy,original,590000,10.480083517233531,5.974217891693115
+Policy/Entropy,original,600000,10.686062550544738,6.0172600746154785
+Policy/Entropy,original,610000,10.892400149504343,6.076008319854736
+Policy/Entropy,original,620000,11.069958364963531,5.946337699890137
+Policy/Entropy,original,630000,11.276063632965087,6.044355869293213
+Policy/Entropy,original,640000,11.457083813349406,6.016484260559082
+Policy/Entropy,original,650000,11.660222148895263,6.014488220214844
+Policy/Entropy,original,660000,11.876121966044108,5.982428073883057
+Policy/Entropy,original,670000,12.062173283100128,5.98826789855957
+Policy/Entropy,original,680000,12.27340881427129,5.957843780517578
+Policy/Entropy,original,690000,12.44852855205536,5.983747959136963
+Policy/Entropy,original,700000,12.660513166586558,5.858397483825684
+Policy/Entropy,original,710000,12.869492101669312,5.984436988830566
+Policy/Entropy,original,720000,13.060815600554148,5.990047931671143
+Policy/Entropy,original,730000,13.263107232252757,5.910246849060059
+Policy/Entropy,original,740000,13.447186648845673,5.992657661437988
+Policy/Entropy,original,750000,13.659163280328114,5.982204437255859
+Policy/Entropy,original,760000,13.864098930358887,5.970871925354004
+Policy/Entropy,original,770000,14.042738763491313,5.929677486419678
+Policy/Entropy,original,780000,14.232919482390086,5.99931001663208
+Policy/Entropy,original,790000,14.406700233618418,5.989999771118164
+Policy/Entropy,original,800000,14.605163081487019,5.938048362731934
+Policy/Entropy,original,810000,14.813636215527852,6.003217697143555
+Policy/Entropy,original,820000,14.975346450010935,5.996612548828125
+Policy/Entropy,original,830000,15.166959683100382,5.92979097366333
+Policy/Entropy,original,840000,15.34414561589559,6.0417799949646
+Policy/Entropy,original,850000,15.533379097779592,6.013204574584961
+Policy/Entropy,original,860000,15.7358234167099,6.0174126625061035
+Policy/Entropy,original,870000,15.89997969865799,5.986139297485352
+Policy/Entropy,original,880000,16.10730228026708,5.9780144691467285
+Policy/Entropy,original,890000,16.30307221810023,6.043210029602051
+Policy/Entropy,original,900000,16.474145750204723,5.966405391693115
+Policy/Entropy,original,910000,16.678070513407388,6.060874938964844
+Policy/Entropy,original,920000,16.837610681851704,6.041783332824707
+Policy/Entropy,original,930000,17.040225565433502,6.029927730560303
+Policy/Entropy,original,940000,17.234273314476013,6.008069038391113
+Policy/Entropy,original,950000,17.408177848656972,5.969301700592041
+Policy/Entropy,original,960000,17.608189717928568,6.041668891906738
+Policy/Entropy,original,970000,17.776293913523357,5.979677677154541
+Policy/Entropy,original,980000,17.979172547658283,5.968996524810791
+Policy/Entropy,original,990000,18.18259332974752,5.946936130523682
+Policy/Entropy,original,1000000,18.350970713297524,6.020660400390625
+Policy/Entropy,original,1010000,18.56120576461156,5.974757194519043
+Policy/Entropy,original,1020000,18.716373483339947,6.037761211395264
+Policy/Entropy,original,1030000,18.921038846174877,6.036938190460205
+Policy/Entropy,original,1040000,19.129903133710226,5.944218158721924
+Policy/Entropy,original,1050000,19.30298122962316,6.014827251434326
+Policy/Entropy,original,1060000,19.505124179522195,5.971869468688965
+Policy/Entropy,original,1070000,19.68745484749476,5.999396800994873
+Policy/Entropy,original,1080000,19.903534479935963,6.00984525680542
+Policy/Entropy,original,1090000,20.106856616338096,5.943911552429199
+Policy/Entropy,original,1100000,20.283710233370464,5.97371244430542
+Policy/Entropy,original,1110000,20.47643989721934,5.980131149291992
+Policy/Entropy,original,1120000,20.650890866915386,5.951330661773682
+Policy/Entropy,original,1130000,20.856387201944987,5.992136478424072
+Policy/Entropy,original,1140000,21.05382409890493,6.0469441413879395
+Policy/Entropy,original,1150000,21.232925780614217,6.004971027374268
+Policy/Entropy,original,1160000,21.42501799662908,6.001106262207031
+Policy/Entropy,original,1170000,21.62030576467514,5.964648246765137
+Policy/Entropy,original,1180000,21.837413648764294,6.013437747955322
+Policy/Entropy,original,1190000,22.056021368503572,5.981159210205078
+Policy/Entropy,original,1200000,22.229802747567494,6.012747764587402
+Policy/Entropy,original,1210000,22.437616948286692,5.948827266693115
+Policy/Entropy,original,1220000,22.63608846664429,5.935351371765137
+Policy/Entropy,original,1230000,22.813176850477856,6.005281925201416
+Policy/Entropy,original,1240000,23.00821396509806,5.960017204284668
+Policy/Entropy,original,1250000,23.200463247299194,5.957813739776611
+Policy/Entropy,original,1260000,23.394805598258973,6.001615047454834
+Policy/Entropy,original,1270000,23.59712043205897,5.968438625335693
+Policy/Entropy,original,1280000,23.765946265061697,5.970119953155518
+Policy/Entropy,original,1290000,23.965935266017915,6.025991439819336
+Policy/Entropy,original,1300000,24.140174881617227,5.976001262664795
+Policy/Entropy,original,1310000,24.35517234802246,5.89234733581543
+Policy/Entropy,original,1320000,24.55130418539047,5.968052864074707
+Policy/Entropy,original,1330000,24.72184663216273,5.991782188415527
+Policy/Entropy,original,1340000,24.937466712792716,5.939479827880859
+Policy/Entropy,continuation,1350000,25.109957748246476,5.837165832519531
+Policy/Entropy,continuation,1360000,25.26631379683046,6.004015922546387
+Policy/Entropy,continuation,1370000,25.40036155143607,5.9674272537231445
+Policy/Entropy,continuation,1380000,25.562964480710313,5.971708297729492
+Policy/Entropy,continuation,1390000,25.69841268220771,5.909769535064697
+Policy/Entropy,continuation,1400000,25.86656576553214,6.003637790679932
+Policy/Entropy,continuation,1410000,26.03874518234758,5.909983158111572
+Policy/Entropy,continuation,1420000,26.182546100608793,5.991643905639648
+Policy/Entropy,continuation,1430000,26.348482216986305,5.940036773681641
+Policy/Entropy,continuation,1440000,26.492094335548366,5.946346759796143
+Policy/Entropy,continuation,1450000,26.66440975029497,5.9913787841796875
+Policy/Entropy,continuation,1460000,26.834942449720984,6.022273540496826
+Policy/Entropy,continuation,1470000,26.97320858398307,5.951810836791992
+Policy/Entropy,continuation,1480000,27.139841868075017,5.990931510925293
+Policy/Entropy,continuation,1490000,27.283444382341987,6.02187967300415
+Policy/Entropy,continuation,1500000,27.46657983222831,5.960318088531494
+Policy/Entropy,continuation,1510000,27.62609868207801,5.834666728973389
+Policy/Entropy,continuation,1520000,27.769934616081205,5.951958179473877
+Policy/Entropy,continuation,1530000,27.942928180686916,5.906400680541992
+Policy/Entropy,continuation,1540000,28.084049699298824,5.9922003746032715
+Policy/Entropy,continuation,1550000,28.255541000358548,5.833202838897705
+Policy/Entropy,continuation,1560000,28.429114164503698,5.931138515472412
+Policy/Entropy,continuation,1570000,28.572752417715673,5.919511795043945
+Policy/Entropy,continuation,1580000,28.74618739842602,6.039322853088379
+Policy/Entropy,continuation,1590000,28.889982117804173,5.845704078674316
+Policy/Entropy,continuation,1600000,29.051384100906336,5.983288764953613
+Policy/Entropy,continuation,1610000,29.229891333572354,5.921609878540039
+Policy/Entropy,continuation,1620000,29.371974648626928,5.9967546463012695
+Policy/Entropy,continuation,1630000,29.542380263002997,5.904001712799072
+Policy/Entropy,continuation,1640000,29.689180566462163,6.014803409576416
+Policy/Entropy,continuation,1650000,29.867609919699316,6.004857540130615
+Policy/Entropy,continuation,1660000,30.03617783148317,5.958709239959717
+Policy/Entropy,continuation,1670000,30.181806867909714,5.971545696258545
+Policy/Entropy,continuation,1680000,30.36119515259294,5.988232135772705
+Policy/Entropy,continuation,1690000,30.51131916601686,6.027612209320068
+Policy/Entropy,continuation,1700000,30.67803526480226,6.0186872482299805
+Policy/Entropy,continuation,1710000,30.857423680615707,5.899329662322998
+Policy/Entropy,continuation,1720000,31.007182885798102,5.970174312591553
+Policy/Entropy,continuation,1730000,31.178549847595182,5.975726127624512
+Policy/Entropy,continuation,1740000,31.36039246876268,5.951220512390137
+Policy/Entropy,continuation,1750000,31.508275248201972,5.884452819824219
+Policy/Entropy,continuation,1760000,31.68406645217765,5.981142044067383
+Policy/Entropy,continuation,1770000,31.827501183343216,5.974640369415283
+Policy/Entropy,continuation,1780000,32.00303146599957,5.929040431976318
+Policy/Entropy,continuation,1790000,32.18383839685945,6.033444881439209
+Policy/Entropy,continuation,1800000,32.31957768360007,5.947874546051025
+Policy/Entropy,continuation,1810000,32.49971608081687,5.879943370819092
+Policy/Entropy,continuation,1820000,32.649041781417814,5.929047107696533
+Policy/Entropy,continuation,1830000,32.832530400745355,5.926571846008301
+Policy/Entropy,continuation,1840000,33.00124938646186,5.869453430175781
+Policy/Entropy,continuation,1850000,33.15346711634823,5.935176849365234
+Policy/Entropy,continuation,1860000,33.331309800935074,5.935633182525635
+Policy/Entropy,continuation,1870000,33.47780350207516,5.960894584655762
+Policy/Entropy,continuation,1880000,33.6550583815498,5.92874813079834
+Policy/Entropy,continuation,1890000,33.83579181590903,5.943393230438232
+Policy/Entropy,continuation,1900000,33.98037671406298,5.886239051818848
+Policy/Entropy,continuation,1910000,34.16028611818183,5.974193096160889
+Policy/Entropy,continuation,1920000,34.307360432140314,5.881936073303223
+Policy/Entropy,continuation,1930000,34.48241909900535,5.972778797149658
+Policy/Entropy,continuation,1940000,34.65585261344143,5.914719104766846
+Policy/Entropy,continuation,1950000,34.810585933518695,5.8690619468688965
+Policy/Entropy,continuation,1960000,34.98180813550183,5.91273307800293
+Policy/Entropy,continuation,1970000,35.13354909975557,5.920882225036621
+Policy/Entropy,continuation,1980000,35.30785816668698,5.919657230377197
+Policy/Entropy,continuation,1990000,35.48865036725231,6.006518840789795
+Policy/Entropy,continuation,2000000,35.636279882582315,5.971045970916748
+Policy/Entropy,continuation,2010000,35.81054538646568,5.851402282714844
+Policy/Entropy,continuation,2020000,35.968255867155676,5.960988521575928
+Policy/Entropy,continuation,2030000,36.14141311803687,5.844653129577637
+Policy/Entropy,continuation,2040000,36.3130381003939,5.9237213134765625
+Policy/Entropy,continuation,2050000,36.46682503381599,5.859640121459961
+Policy/Entropy,continuation,2060000,36.647369684370645,5.841625690460205
+Policy/Entropy,continuation,2070000,36.8070301151199,5.863725185394287
+Policy/Entropy,continuation,2080000,36.98595706779985,5.843587398529053
+Policy/Entropy,continuation,2090000,37.16758906602093,5.891648769378662
+Policy/Entropy,continuation,2100000,37.32559878189592,5.942033767700195
+Policy/Entropy,continuation,2110000,37.51368365048596,5.827329158782959
+Policy/Entropy,continuation,2120000,37.69396686712135,5.753390312194824
+Policy/Entropy,continuation,2130000,37.85414828220237,5.849975109100342
+Policy/Entropy,continuation,2140000,38.032904316576605,5.8003010749816895
+Policy/Entropy,continuation,2150000,38.19041131893027,5.909514904022217
+Policy/Entropy,continuation,2160000,38.37823003291317,5.752536773681641
+Policy/Entropy,continuation,2170000,38.56583181380459,5.859290599822998
+Policy/Entropy,continuation,2180000,38.73494774658708,5.858989238739014
+Policy/Entropy,continuation,2190000,38.9209769145571,5.773196697235107
+Policy/Entropy,continuation,2200000,39.085960600368466,5.833613395690918
+Policy/Entropy,continuation,2210000,39.26750750302502,5.84528923034668
+Policy/Entropy,continuation,2220000,39.44975584903587,5.883304119110107
+Policy/Entropy,continuation,2230000,39.609405650290135,5.765188217163086
+Policy/Entropy,continuation,2240000,39.7980633314374,5.814703464508057
+Policy/Entropy,continuation,2250000,39.96983666578162,5.901641845703125
+Policy/Entropy,continuation,2260000,40.15039605060447,5.783151626586914
+Policy/Entropy,continuation,2270000,40.33445573408632,5.87207555770874
+Policy/Entropy,continuation,2280000,40.50293310244112,5.75953483581543
+Policy/Entropy,continuation,2290000,40.69664826551307,5.887138366699219
+Policy/Entropy,continuation,2300000,40.84718758025993,5.751515865325928
+Policy/Entropy,continuation,2310000,41.04556234835812,5.830153465270996
+Policy/Entropy,continuation,2320000,41.22790383258689,5.714364528656006
+Policy/Entropy,continuation,2330000,41.37764349936673,5.689148426055908
+Policy/Entropy,continuation,2340000,41.561685496163655,5.8738203048706055
+Policy/Entropy,continuation,2350000,41.7235767300847,5.764557838439941
+Policy/Entropy,continuation,2360000,41.90718641836671,5.7393717765808105
+Policy/Entropy,continuation,2370000,42.09652331828305,5.9048542976379395
+Policy/Entropy,continuation,2380000,42.26612219968665,5.775177955627441
+Policy/Entropy,continuation,2390000,42.459676648768074,5.863989353179932
+Policy/Entropy,continuation,2400000,42.618319167288426,5.81912088394165
+Policy/Entropy,continuation,2410000,42.804107731175705,5.870211124420166
+Policy/Entropy,continuation,2420000,42.993511531345334,5.842662811279297
+Policy/Entropy,continuation,2430000,43.15437199830242,5.76704740524292
+Policy/Entropy,continuation,2440000,43.34252421616741,5.777581214904785
+Policy/Entropy,continuation,2450000,43.500552214773776,5.905635356903076
+Policy/Entropy,continuation,2460000,43.69110601503878,5.804539203643799
+Policy/Entropy,continuation,2470000,43.88036363283027,5.771216869354248
+Policy/Entropy,continuation,2480000,44.05032501378882,5.747642517089844
+Policy/Entropy,continuation,2490000,44.234291483553534,5.844082832336426
+Policy/Entropy,continuation,2500000,44.42678601502606,5.806925296783447
+Policy/Entropy,continuation,2510000,44.594487199775664,5.870101451873779
+Policy/Entropy,continuation,2520000,44.78552635271578,5.832918643951416
+Policy/Entropy,continuation,2530000,44.94112358251441,5.707164287567139
+Policy/Entropy,continuation,2540000,45.14130079904426,5.765476226806641
+Policy/Entropy,continuation,2550000,45.33339333295056,5.70773983001709
+Policy/Entropy,continuation,2560000,45.49082314728924,5.853560447692871
+Policy/Entropy,continuation,2570000,45.681712867411264,5.863063812255859
+Policy/Entropy,continuation,2580000,45.85540226856101,5.807699680328369
+Policy/Entropy,continuation,2590000,46.0478510475082,5.831815242767334
+Policy/Entropy,continuation,2600000,46.224814213904025,5.735183238983154
+Policy/Entropy,continuation,2610000,46.38742909987001,5.866680145263672
+Policy/Entropy,continuation,2620000,46.57563256580858,5.671158313751221
+Policy/Entropy,continuation,2630000,46.75391299882758,5.745106220245361
+Policy/Entropy,continuation,2640000,46.93995563347368,5.764870643615723
+Policy/Entropy,continuation,2650000,47.124433447512274,5.617934226989746
+Policy/Entropy,continuation,2660000,47.296752998821226,5.795741558074951
+Policy/Entropy,continuation,2670000,47.48547595102816,5.565351486206055
+Policy/Entropy,continuation,2680000,47.6544484829826,5.619566440582275
+Policy/Entropy,continuation,2690000,47.841001849961565,5.607909679412842
+Policy/Entropy,continuation,2700000,48.021041518044754,5.752010822296143
+Policy/Entropy,continuation,2710000,48.184328851692165,5.675180435180664
+Policy/Entropy,continuation,2720000,48.37620053052136,5.666956424713135
+Policy/Entropy,continuation,2730000,48.55105906485745,5.70255184173584
+Policy/Entropy,continuation,2740000,48.74325004974234,5.576613903045654
+Policy/Entropy,continuation,2750000,48.9513241664492,5.703617572784424
+Policy/Entropy,continuation,2760000,49.12309926509091,5.580921173095703
+Policy/Entropy,continuation,2770000,49.322221550933804,5.6140899658203125
+Policy/Entropy,continuation,2780000,49.53397445042162,5.64680814743042
+Policy/Entropy,continuation,2790000,49.72760848362474,5.436953544616699
+Policy/Entropy,continuation,2800000,49.93383851606874,5.454489707946777
+Policy/Entropy,continuation,2810000,50.09919454812237,5.62174654006958
+Policy/Entropy,continuation,2820000,50.29313765127687,5.618768692016602
+Policy/Entropy,continuation,2830000,50.4895558492266,5.621120452880859
+Policy/Entropy,continuation,2840000,50.64791500329205,5.6172685623168945
+Policy/Entropy,continuation,2850000,50.84129024902213,5.555784702301025
+Policy/Entropy,continuation,2860000,51.00551791746645,5.5555739402771
+Policy/Entropy,continuation,2870000,51.196024268460555,5.595451831817627
+Policy/Entropy,continuation,2880000,51.39528434832125,5.486967086791992
+Policy/Entropy,continuation,2890000,51.55806946912635,5.60938835144043
+Policy/Entropy,continuation,2900000,51.75022770324576,5.416162490844727
+Policy/Entropy,continuation,2910000,51.920306616616536,5.5223612785339355
+Policy/Entropy,continuation,2920000,52.10756843248237,5.522682189941406
+Policy/Entropy,continuation,2930000,52.30349678356676,5.521106719970703
+Policy/Entropy,continuation,2940000,52.4724696016235,5.523443698883057
+Policy/Entropy,continuation,2950000,52.664259335987055,5.438447952270508
+Policy/Entropy,continuation,2960000,52.82618563333381,5.48421573638916
+Policy/Entropy,continuation,2970000,53.01802043278246,5.497618198394775
+Policy/Entropy,continuation,2980000,53.239521282506274,5.417290687561035
+Policy/Entropy,continuation,2990000,53.49119548558422,5.619198799133301
+Policy/Entropy,continuation,3000000,53.911022100440945,5.662415504455566
+Policy/Entropy,continuation,3010000,54.32625403165051,5.428865909576416
+Policy/Entropy,continuation,3020000,54.74768415052919,5.47311544418335
+Policy/Entropy,continuation,3030000,54.94773146866986,5.443683624267578
+Policy/Entropy,continuation,3040000,55.1123964484456,5.532623291015625
+Policy/Entropy,continuation,3050000,55.300423333637205,5.46855354309082
+Policy/Entropy,continuation,3060000,55.49193821508913,5.435201168060303
+Policy/Entropy,continuation,3070000,55.65839423496752,5.513312339782715
+Policy/Entropy,continuation,3080000,55.85035473266471,5.39633321762085
+Policy/Entropy,continuation,3090000,56.01137370029319,5.612045764923096
+Policy/Entropy,continuation,3100000,56.20052603244015,5.467586517333984
+Policy/Entropy,continuation,3110000,56.3983755842768,5.561956882476807
+Policy/Entropy,continuation,3120000,56.54838063080339,5.512911319732666
+Policy/Entropy,continuation,3130000,56.74584806520967,5.629574298858643
+Policy/Entropy,continuation,3140000,56.90396973450212,5.627243995666504
+Policy/Entropy,continuation,3150000,57.09998451629508,5.441054344177246
+Policy/Entropy,continuation,3160000,57.299372332883166,5.520876407623291
+Policy/Entropy,continuation,3170000,57.45938644964723,5.416760444641113
+Policy/Entropy,continuation,3180000,57.64305079936215,5.603813648223877
+Policy/Entropy,continuation,3190000,57.808110449306454,5.428685665130615
+Policy/Entropy,continuation,3200000,58.01199793179064,5.571356773376465
+Policy/Entropy,continuation,3210000,58.20389141399889,5.5059404373168945
+Policy/Entropy,continuation,3220000,58.37741236844886,5.576932907104492
+Policy/Entropy,continuation,3230000,58.56601081847378,5.464380741119385
+Policy/Entropy,continuation,3240000,58.732800882649705,5.511338233947754
+Policy/Entropy,continuation,3250000,58.92366476614504,5.604865074157715
+Policy/Entropy,continuation,3260000,59.128981317671425,5.617549896240234
+Policy/Entropy,continuation,3270000,59.2975189661903,5.4661359786987305
+Policy/Entropy,continuation,3280000,59.49715501625566,5.542520046234131
+Policy/Entropy,continuation,3290000,59.65760839938351,5.574575901031494
+Policy/Entropy,continuation,3300000,59.85325163363644,5.477596759796143
+Policy/Entropy,continuation,3310000,60.05300247032671,5.407155990600586
+Policy/Entropy,continuation,3320000,60.21343348184455,5.466794967651367
+Policy/Entropy,continuation,3330000,60.407249917181616,5.4023823738098145
+Policy/Entropy,continuation,3340000,60.598972282402,5.426877021789551
+Policy/Entropy,continuation,3350000,60.76069804985551,5.387938499450684
+Policy/Entropy,continuation,3360000,60.95765146572618,5.522858619689941
+Policy/Entropy,continuation,3370000,61.120553117585466,5.277994155883789
+Policy/Entropy,continuation,3380000,61.3080403820597,5.464877128601074
+Policy/Entropy,continuation,3390000,61.508514350247665,5.559779644012451
+Policy/Entropy,continuation,3400000,61.668199783158585,5.374685287475586
+Policy/Entropy,continuation,3410000,61.8656748191439,5.472188472747803
+Policy/Entropy,continuation,3420000,62.03205597956209,5.439055442810059
+Policy/Entropy,continuation,3430000,62.22093435286709,5.396869659423828
+Policy/Entropy,continuation,3440000,62.42005144913225,5.550915241241455
+Policy/Entropy,continuation,3450000,62.58375791469443,5.409512996673584
+Policy/Entropy,continuation,3460000,62.7842006182594,5.486361503601074
+Policy/Entropy,continuation,3470000,62.95483433166373,5.339189529418945
+Policy/Entropy,continuation,3480000,63.13927405038703,5.344769477844238
+Policy/Entropy,continuation,3490000,63.34013275066245,5.349759578704834
+Policy/Entropy,continuation,3500000,63.50806288479992,5.3253326416015625
+Policy/Entropy,continuation,3510000,63.70659736553061,5.24375581741333
+Policy/Entropy,continuation,3520000,63.866390615296645,5.462357044219971
+Policy/Entropy,continuation,3530000,64.05339305161664,5.307077407836914
+Policy/Entropy,continuation,3540000,64.25015006620912,5.304431915283203
+Policy/Entropy,continuation,3550000,64.42199888387549,5.340147018432617
+Policy/Entropy,continuation,3560000,64.6061060325228,5.356494903564453
+Policy/Entropy,continuation,3570000,64.77224388678103,5.404284477233887
+Policy/Entropy,continuation,3580000,64.97364348331321,5.261523246765137
+Policy/Entropy,continuation,3590000,65.1588591829859,5.31617546081543
+Policy/Entropy,continuation,3600000,65.33525651851524,5.346781253814697
+Policy/Entropy,continuation,3610000,65.52647936502326,5.385525226593018
+Policy/Entropy,continuation,3620000,65.6992394502881,5.31955623626709
+Policy/Entropy,continuation,3630000,65.88963024774421,5.384267330169678
+Policy/Entropy,continuation,3640000,66.0788201149228,5.250246524810791
+Policy/Entropy,continuation,3650000,66.25423046508658,5.196292877197266
+Policy/Entropy,continuation,3660000,66.43913171846894,5.301183223724365
+Policy/Entropy,continuation,3670000,66.63910700240959,5.408806324005127
+Policy/Entropy,continuation,3680000,66.8129528697255,5.362287521362305
+Policy/Entropy,continuation,3690000,67.01244969923525,5.305342674255371
+Policy/Entropy,continuation,3700000,67.17806343395738,5.352898120880127
+Policy/Entropy,continuation,3710000,67.36487879911292,5.232293128967285
+Policy/Entropy,continuation,3720000,67.55704144794969,5.272703170776367
+Policy/Entropy,continuation,3730000,67.72482605138649,5.399391174316406
+Policy/Entropy,continuation,3740000,67.91757018326946,5.254403114318848
+Policy/Entropy,continuation,3750000,68.08734248240022,5.25407075881958
+Policy/Entropy,continuation,3760000,68.28322121460467,5.286715984344482
+Policy/Entropy,continuation,3770000,68.48294858295945,5.35188627243042
+Policy/Entropy,continuation,3780000,68.64895330030946,5.2007341384887695
+Policy/Entropy,continuation,3790000,68.84962628443269,5.255989074707031
+Policy/Entropy,continuation,3800000,69.00981121618776,5.2805562019348145
+Policy/Entropy,continuation,3810000,69.19648036320238,5.2093915939331055
+Policy/Entropy,continuation,3820000,69.40460434912869,5.2896223068237305
+Policy/Entropy,continuation,3830000,69.56320150056709,5.222576141357422
+Policy/Entropy,continuation,3840000,69.76096496342846,5.163519382476807
+Policy/Entropy,continuation,3850000,69.93161638338594,5.373627185821533
+Policy/Entropy,continuation,3860000,70.13839248576987,5.331205368041992
+Policy/Entropy,continuation,3870000,70.32735934813051,5.245553970336914
+Policy/Entropy,continuation,3880000,70.50151006538896,5.225104808807373
+Policy/Entropy,continuation,3890000,70.69167686461635,5.354987621307373
+Policy/Entropy,continuation,3900000,70.8645786817792,5.2024736404418945
+Policy/Entropy,continuation,3910000,71.05956673382947,5.356886386871338
+Policy/Entropy,continuation,3920000,71.25494388102719,5.238318920135498
+Policy/Entropy,continuation,3930000,71.43115628321199,5.220179080963135
+Policy/Entropy,continuation,3940000,71.62139393646746,5.351551055908203
+Policy/Entropy,continuation,3950000,71.78410773038098,5.2291364669799805
+Policy/Entropy,continuation,3960000,71.98737139860023,5.190772533416748
+Policy/Entropy,continuation,3970000,72.18366941769152,5.217555522918701
+Policy/Entropy,continuation,3980000,72.3481496826731,5.195249557495117
+Policy/Entropy,continuation,3990000,72.54370583454002,5.133495330810547
+Policy/Entropy,continuation,4000000,72.73773433525591,5.290698051452637
+Policy/Entropy,continuation,4010000,72.90052282968391,5.2788166999816895
+Policy/Entropy,continuation,4020000,73.09460316657254,5.2045464515686035
+Policy/Entropy,continuation,4030000,73.26172564982602,5.277498245239258
+Policy/Entropy,continuation,4040000,73.45638686576713,5.3120503425598145
+Policy/Entropy,continuation,4050000,73.64650246460467,5.181723594665527
+Policy/Entropy,continuation,4060000,73.81964596668112,5.243215084075928
+Policy/Entropy,continuation,4070000,74.0139587815526,5.2418107986450195
+Policy/Entropy,continuation,4080000,74.18049638032147,5.2429962158203125
+Policy/Entropy,continuation,4090000,74.3801339165293,5.219536781311035
+Policy/Entropy,continuation,4100000,74.57287861664324,5.275130271911621
+Policy/Entropy,continuation,4110000,74.74576294977693,5.217225551605225
+Policy/Entropy,continuation,4120000,74.93648753324378,5.149496078491211
+Policy/Entropy,continuation,4130000,75.10871748685071,5.2023491859436035
+Policy/Entropy,continuation,4140000,75.31029021500775,5.1106743812561035
+Policy/Entropy,continuation,4150000,75.50692793289053,5.1418137550354
+Policy/Entropy,continuation,4160000,75.68611393530396,5.137317657470703
+Policy/Entropy,continuation,4170000,75.87661046742626,5.051486015319824
+Policy/Entropy,continuation,4180000,76.05173586765159,5.061636924743652
+Policy/Entropy,continuation,4190000,76.25131583371986,5.084212779998779
+Policy/Entropy,continuation,4200000,76.45263953367103,4.9770612716674805
+Policy/Entropy,continuation,4210000,76.6170077856305,5.067657470703125
+Policy/Entropy,continuation,4220000,76.81130536952841,4.933068752288818
+Policy/Entropy,continuation,4230000,76.9850587344093,5.0158843994140625
+Policy/Entropy,continuation,4240000,77.17898806889086,5.116708278656006
+Policy/Entropy,continuation,4250000,77.37511694986848,5.028964042663574
+Policy/Entropy,continuation,4260000,77.54620696464409,5.061410903930664
+Policy/Entropy,continuation,4270000,77.74579469918439,5.0352606773376465
+Policy/Entropy,continuation,4280000,77.90887321789293,5.03463888168335
+Policy/Entropy,continuation,4290000,78.10656124908952,4.939176559448242
+Policy/Entropy,continuation,4300000,78.2992611463788,4.958673477172852
+Policy/Entropy,continuation,4310000,78.486108113917,4.932696342468262
+Policy/Entropy,continuation,4320000,78.68488956848014,5.020483016967773
+Policy/Entropy,continuation,4330000,78.87989393233487,5.0828142166137695
+Policy/Entropy,continuation,4340000,79.04038353124488,4.965439796447754
+Policy/Entropy,continuation,4350000,79.24403739928432,4.990979194641113
+Policy/Entropy,continuation,4360000,79.41275626579154,4.913113117218018
+Policy/Entropy,continuation,4370000,79.61159300167589,4.946977138519287
+Policy/Entropy,continuation,4380000,79.80126660028327,4.9894256591796875
+Policy/Entropy,continuation,4390000,79.96930480161537,4.936140060424805
+Policy/Entropy,continuation,4400000,80.16833633342613,5.033563137054443
+Policy/Entropy,continuation,4410000,80.33316321531166,4.925398826599121
+Policy/Entropy,continuation,4420000,80.52912635166673,5.027866363525391
+Policy/Entropy,continuation,4430000,80.72645521719484,5.054363250732422
+Policy/Entropy,continuation,4440000,80.88749958037563,5.049996852874756
+Policy/Entropy,continuation,4450000,81.07717891692349,4.96511697769165
+Policy/Entropy,continuation,4460000,81.24352564969885,4.956482887268066
+Policy/Entropy,continuation,4470000,81.43791370152661,4.852447032928467
+Policy/Entropy,continuation,4480000,81.6331286843541,5.020748138427734
+Policy/Entropy,continuation,4490000,81.79224806784818,4.944024085998535
+Policy/Entropy,continuation,4500000,81.98873236734896,4.925146579742432
+Policy/Entropy,continuation,4510000,82.15200179973472,5.054706573486328
+Policy/Entropy,continuation,4520000,82.34570443391034,4.9914045333862305
+Policy/Entropy,continuation,4530000,82.54311241467028,5.038830280303955
+Policy/Entropy,continuation,4540000,82.70486211537549,4.934096336364746
+Policy/Entropy,continuation,4550000,82.89704220055768,4.966965675354004
+Policy/Entropy,continuation,4560000,83.05894245067466,5.004942893981934
+Policy/Entropy,continuation,4570000,83.25240831930665,4.9712653160095215
+Policy/Entropy,continuation,4580000,83.43566365002819,4.890802383422852
+Policy/Entropy,continuation,4590000,83.60486423332719,4.943655967712402
+Policy/Entropy,continuation,4600000,83.79150061368176,4.907185077667236
+Policy/Entropy,continuation,4610000,83.99529460032015,4.9449567794799805
+Policy/Entropy,continuation,4620000,84.15274404842881,4.960611343383789
+Policy/Entropy,continuation,4630000,84.37644403536348,4.891141891479492
+Policy/Entropy,continuation,4640000,84.5769444839083,4.9369072914123535
+Policy/Entropy,continuation,4650000,84.77112569967139,4.898913383483887
+Policy/Entropy,continuation,4660000,84.96718933343121,4.991571426391602
+Policy/Entropy,continuation,4670000,85.1282283520622,4.937502384185791
+Policy/Entropy,continuation,4680000,85.3202034846865,5.008790969848633
+Policy/Entropy,continuation,4690000,85.48035951613613,4.99727725982666
+Policy/Entropy,continuation,4700000,85.67144626537193,4.945006847381592
+Policy/Entropy,continuation,4710000,85.87852179764936,4.921027660369873
+Policy/Entropy,continuation,4720000,86.03507039705146,4.965787887573242
+Policy/Entropy,continuation,4730000,86.23052968342333,4.953025817871094
+Policy/Entropy,continuation,4740000,86.39542745112607,4.877044677734375
+Policy/Entropy,continuation,4750000,86.58745781738786,4.941421985626221
+Policy/Entropy,continuation,4760000,86.779676280014,4.889894485473633
+Policy/Entropy,continuation,4770000,86.94585224945574,4.9031195640563965
+Policy/Entropy,continuation,4780000,87.14458538452018,4.884778022766113
+Policy/Entropy,continuation,4790000,87.30509581326672,4.962022304534912
+Policy/Entropy,continuation,4800000,87.4887947336756,4.846549987792969
+Policy/Entropy,continuation,4810000,87.68458021640011,4.868657112121582
+Policy/Entropy,continuation,4820000,87.85234413305152,4.941316604614258
+Policy/Entropy,continuation,4830000,88.04220270076621,4.85753870010376
+Policy/Entropy,continuation,4840000,88.1953486021283,4.960514545440674
+Policy/Entropy,continuation,4850000,88.3922950680974,4.917557716369629
+Policy/Entropy,continuation,4860000,88.57807229915488,4.92338228225708
+Policy/Entropy,continuation,4870000,88.74865411678184,4.877535343170166
+Policy/Entropy,continuation,4880000,88.93690346637595,4.794609546661377
+Policy/Entropy,continuation,4890000,89.12981695094932,4.903702259063721
+Policy/Entropy,continuation,4900000,89.28921094893643,4.829369068145752
+Policy/Entropy,continuation,4910000,89.48649971245953,4.781764507293701
+Policy/Entropy,continuation,4920000,89.64691341478853,4.875749588012695
+Policy/Entropy,continuation,4930000,89.8375786161346,4.815868854522705
+Policy/Entropy,continuation,4940000,90.02975483098854,4.828063011169434
+Policy/Entropy,continuation,4950000,90.19242003519564,4.806861877441406
+Policy/Entropy,continuation,4960000,90.39057876824566,4.894920825958252
+Policy/Entropy,continuation,4970000,90.55497676689653,4.8023681640625
+Policy/Entropy,continuation,4980000,90.7478218531532,4.921426296234131
+Policy/Entropy,continuation,4990000,90.93610259850054,4.939335823059082
+Policy/Entropy,continuation,5000000,91.10190940061439,4.880816459655762

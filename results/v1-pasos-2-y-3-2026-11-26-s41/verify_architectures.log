@@ -1,0 +1,31 @@
+Exported architectures and Python inference verified.
+[
+  {
+    "variant": "v1_512x2_control",
+    "label": "V1ControlSmoke",
+    "steps": 32801,
+    "seconds": 55.03799616699689,
+    "memory_size": 0,
+    "evaluation_rounds": 12,
+    "memory_resets": 0,
+    "onnx": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_control/GangFightFighterV4.onnx",
+    "actor_parameters": 541714,
+    "critic_parameters": 532993,
+    "native_decisions": 85,
+    "native_verified": true
+  },
+  {
+    "variant": "v1_512x2_lstm128",
+    "label": "V1LstmSmoke",
+    "steps": 32834,
+    "seconds": 65.37301433301764,
+    "memory_size": 256,
+    "evaluation_rounds": 12,
+    "memory_resets": 12,
+    "onnx": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/v1_512x2_lstm128/GangFightFighterV4.onnx",
+    "actor_parameters": 863506,
+    "critic_parameters": 861313,
+    "native_decisions": 95,
+    "native_verified": true
+  }
+]

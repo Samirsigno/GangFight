@@ -1,0 +1,16 @@
+{
+  "training_seconds": 1500.0007508750132,
+  "steps": 1343182,
+  "actor_parameters": 804370,
+  "critic_parameters": 795649,
+  "parameters_total": 1600019,
+  "periodic_checkpoints": 24,
+  "verified_combat_rounds": 880,
+  "initial_mean_win_rate": 0.165,
+  "final_mean_win_rate": 0.35,
+  "delta_mean_win_percentage_points": 18.499999999999996,
+  "policy_weights_finite": true,
+  "onnx_valid": true,
+  "optimizer_state_preserved": true,
+  "figures_visually_reviewed": 3
+}

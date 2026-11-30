@@ -1,0 +1,17 @@
+{"type":"round_start","arena":-92,"round":1,"tick":0,"elapsed_ticks":0,"slot":-1,"other":-1}
+{"type":"layout","arena":-92,"round":1,"order":[0,1,2,3]}
+{"type":"round_start","arena":-630,"round":1,"tick":0,"elapsed_ticks":0,"slot":-1,"other":-1}
+{"type":"layout","arena":-630,"round":1,"order":[0,1,2,3]}
+{"type":"recovered","arena":-92,"round":1,"tick":101,"elapsed_ticks":101,"slot":0,"other":-1}
+{"type":"elimination","arena":-92,"round":1,"tick":105,"elapsed_ticks":105,"slot":0,"other":-1}
+{"type":"elimination","arena":-92,"round":1,"tick":105,"elapsed_ticks":105,"slot":1,"other":-1}
+{"type":"elimination","arena":-92,"round":1,"tick":106,"elapsed_ticks":106,"slot":2,"other":-1}
+{"type":"winner","arena":-92,"round":1,"tick":106,"elapsed_ticks":106,"slot":3,"other":-1}
+{"type":"elimination","arena":-630,"round":1,"tick":106,"elapsed_ticks":106,"slot":0,"other":-1}
+{"type":"elimination","arena":-630,"round":1,"tick":106,"elapsed_ticks":106,"slot":1,"other":-1}
+{"type":"elimination","arena":-630,"round":1,"tick":106,"elapsed_ticks":106,"slot":2,"other":-1}
+{"type":"elimination","arena":-630,"round":1,"tick":106,"elapsed_ticks":106,"slot":3,"other":-1}
+{"type":"draw","arena":-630,"round":1,"tick":106,"elapsed_ticks":106,"slot":-1,"other":-1}
+{"type":"round_start","arena":-92,"round":2,"tick":106,"elapsed_ticks":0,"slot":-1,"other":-1}
+{"type":"layout","arena":-92,"round":2,"order":[1,2,3,0]}
+{"type":"jump","arena":-92,"round":2,"tick":160,"elapsed_ticks":54,"slot":0,"other":-1}

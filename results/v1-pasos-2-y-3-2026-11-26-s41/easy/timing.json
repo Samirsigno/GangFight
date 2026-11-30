@@ -1,0 +1,10 @@
+{
+  "requested_learning_seconds": 1800.0,
+  "started_unix_seconds": 1795740864.298486,
+  "learning_seconds": 941.3839866250055,
+  "steps": {
+    "GangFightFighterV4": 2299999
+  },
+  "stop_reason": "step_budget",
+  "total_seconds_including_export": 945.2311381250038
+}

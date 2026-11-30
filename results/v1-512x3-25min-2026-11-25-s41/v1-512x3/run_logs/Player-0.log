@@ -1,0 +1,56 @@
+Mono path[0] = '/Users/camilacepeda/Codigos/gangfight/builds/training-runs/v1-25min-2026-11-25/GangFight.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/camilacepeda/Codigos/gangfight/builds/training-runs/v1-25min-2026-11-25/GangFight.app/Contents/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.18f1 (5ebeb53e4c07)
+[Subsystems] Discovering subsystems at path /Users/camilacepeda/Codigos/gangfight/builds/training-runs/v1-25min-2026-11-25/GangFight.app/Contents/Resources/Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.052 seconds
+- Finished resetting the current domain, in  0.001 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 0.388333 ms
+Registered Communicator in Academy.
+GANGFIGHT_INTERFACE GangFightFighterV4 observations=526
+GangFight · 536.8 decisiones/s, 1075.8 pasos físicos/s
+GangFight · 526.8 decisiones/s, 1055.4 pasos físicos/s
+GangFight · 495.5 decisiones/s, 992.5 pasos físicos/s
+GangFight · 491.1 decisiones/s, 983.4 pasos físicos/s
+GangFight · 469.5 decisiones/s, 939.9 pasos físicos/s
+GangFight · 459.9 decisiones/s, 920.5 pasos físicos/s
+GangFight · 437.8 decisiones/s, 876.1 pasos físicos/s
+GangFight · 442.3 decisiones/s, 885.1 pasos físicos/s
+GangFight · 441.4 decisiones/s, 883.3 pasos físicos/s
+GangFight · 420.5 decisiones/s, 841.4 pasos físicos/s
+GangFight · 425.2 decisiones/s, 850.7 pasos físicos/s
+GangFight · 424.2 decisiones/s, 848.8 pasos físicos/s
+GangFight · 422.4 decisiones/s, 845.4 pasos físicos/s
+GangFight · 424.0 decisiones/s, 848.4 pasos físicos/s
+GangFight · 420.9 decisiones/s, 842.3 pasos físicos/s
+GangFight · 448.8 decisiones/s, 897.9 pasos físicos/s
+GangFight · 444.4 decisiones/s, 889.4 pasos físicos/s
+GangFight · 446.2 decisiones/s, 892.9 pasos físicos/s
+GangFight · 439.0 decisiones/s, 878.5 pasos físicos/s
+GangFight · 422.2 decisiones/s, 844.8 pasos físicos/s
+GangFight · 437.2 decisiones/s, 874.9 pasos físicos/s
+GangFight · 421.4 decisiones/s, 843.3 pasos físicos/s
+GangFight · 428.0 decisiones/s, 856.6 pasos físicos/s
+GangFight · 442.1 decisiones/s, 884.7 pasos físicos/s
+Thread 0x1713f3000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x170227000 may have been prematurely finalized

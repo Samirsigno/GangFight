@@ -1,0 +1,48 @@
+name: Registro de entrenamientos
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  registro-entrenamientos:
+    name: registro-entrenamientos
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comprobar modelos y registro
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          files=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files?per_page=100")
+          if (( $(jq 'map(length) | add // 0' <<< "$files") >= 3000 )); then
+            echo "::error::El PR alcanza el límite de 3.000 archivos del listado de GitHub. Divide el PR para comprobar el registro."
+            exit 1
+          fi
+
+          models=$(jq -c '
+            def weights:
+              test("\\.(onnx|pt|pth|ckpt|safetensors|tflite|h5|keras)$"; "i")
+              or (startswith("Assets/GangFight/Resources/Policies/")
+                  and (test("(\\.meta|/\\.gitkeep)$") | not))
+              or (startswith("training/minizero/")
+                  and test("/([0-9]+|[^/]*(model|checkpoint|response|proxy|candidate|selected|frozen)[^/]*)\\.txt$"; "i"));
+
+            [.[][] | select((.filename | weights) or ((.previous_filename // "") | weights)) | .filename]
+          ' <<< "$files")
+          if [[ "$models" == "[]" ]]; then
+            echo "El PR no cambia archivos de modelos."
+            exit 0
+          fi
+
+          if ! jq -e 'any(.[][]; .filename == "entrenamientos.md" and .additions > 0)' <<< "$files" > /dev/null; then
+            echo "::error file=entrenamientos.md::Este PR cambia pesos. Añade o actualiza su entrada en entrenamientos.md."
+            jq -r '.[] | "  - " + @json' <<< "$models"
+            exit 1
+          fi
+          echo "El PR cambia modelos y actualiza entrenamientos.md."

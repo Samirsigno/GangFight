@@ -1,0 +1,56 @@
+{
+  "app": "/Users/camilacepeda/Codigos/gangfight/builds/bots-jugables-2026-11-26/GangFight.app",
+  "editor_switches": [
+    {
+      "stage": 1,
+      "round": 2,
+      "role": "model:Champion",
+      "commands": 36,
+      "distinct": 33
+    },
+    {
+      "stage": 2,
+      "round": 3,
+      "role": "model:Lstm128",
+      "commands": 36,
+      "distinct": 34
+    },
+    {
+      "stage": 3,
+      "round": 4,
+      "role": "model:Lstm128",
+      "commands": 36,
+      "distinct": 36
+    },
+    {
+      "stage": 4,
+      "round": 5,
+      "role": "edge",
+      "commands": 36,
+      "distinct": 4
+    },
+    {
+      "stage": 5,
+      "round": 6,
+      "role": "model:Champion",
+      "commands": 36,
+      "distinct": 35
+    }
+  ],
+  "native": [
+    {
+      "role": "model:Champion",
+      "commands": 154,
+      "distinct": 120
+    },
+    {
+      "role": "model:Lstm128",
+      "commands": 106,
+      "distinct": 98
+    }
+  ],
+  "model_sha256": {
+    "Champion": "adc5fcc55accd9eca33e5e59120a30385efb24a6f159d2a92bd9ab57a25daa80",
+    "Lstm128": "4aa56775979e97a03bd0399f2ce14f5256f725717496dbbded3d9f6db49a468f"
+  }
+}

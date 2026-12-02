@@ -1,0 +1,362 @@
+{
+    "GangFightFighterV4": {
+        "checkpoints": [
+            {
+                "steps": 65900,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-65900.onnx",
+                "reward": null,
+                "creation_time": 1795649581.754747,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-65900.pt"
+                ]
+            },
+            {
+                "steps": 99825,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-99825.onnx",
+                "reward": -0.6666666666666666,
+                "creation_time": 1795649615.119296,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-99825.pt"
+                ]
+            },
+            {
+                "steps": 126765,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-126765.onnx",
+                "reward": -0.4657534246575342,
+                "creation_time": 1795649640.208617,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-126765.pt"
+                ]
+            },
+            {
+                "steps": 186324,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-186324.onnx",
+                "reward": -0.46153846153846156,
+                "creation_time": 1795649700.206392,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-186324.pt"
+                ]
+            },
+            {
+                "steps": 199976,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-199976.onnx",
+                "reward": -0.6923076923076923,
+                "creation_time": 1795649714.4904902,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-199976.pt"
+                ]
+            },
+            {
+                "steps": 246541,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-246541.onnx",
+                "reward": -0.4411764705882353,
+                "creation_time": 1795649760.212666,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-246541.pt"
+                ]
+            },
+            {
+                "steps": 299807,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-299807.onnx",
+                "reward": -0.5714285714285714,
+                "creation_time": 1795649819.276463,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-299807.pt"
+                ]
+            },
+            {
+                "steps": 301154,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-301154.onnx",
+                "reward": -0.6666666666666666,
+                "creation_time": 1795649820.220673,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-301154.pt"
+                ]
+            },
+            {
+                "steps": 355207,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-355207.onnx",
+                "reward": -0.3225806451612903,
+                "creation_time": 1795649880.216432,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-355207.pt"
+                ]
+            },
+            {
+                "steps": 399806,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-399806.onnx",
+                "reward": 0.16666666666666666,
+                "creation_time": 1795649932.075028,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-399806.pt"
+                ]
+            },
+            {
+                "steps": 407714,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-407714.onnx",
+                "reward": 0.0,
+                "creation_time": 1795649940.2184598,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-407714.pt"
+                ]
+            },
+            {
+                "steps": 461195,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-461195.onnx",
+                "reward": null,
+                "creation_time": 1795650000.220792,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-461195.pt"
+                ]
+            },
+            {
+                "steps": 499967,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-499967.onnx",
+                "reward": -0.375,
+                "creation_time": 1795650043.289556,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-499967.pt"
+                ]
+            },
+            {
+                "steps": 514198,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-514198.onnx",
+                "reward": 0.1111111111111111,
+                "creation_time": 1795650060.22397,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-514198.pt"
+                ]
+            },
+            {
+                "steps": 564537,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-564537.onnx",
+                "reward": -0.25,
+                "creation_time": 1795650120.226357,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-564537.pt"
+                ]
+            },
+            {
+                "steps": 599754,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-599754.onnx",
+                "reward": 0.0,
+                "creation_time": 1795650161.3951318,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-599754.pt"
+                ]
+            },
+            {
+                "steps": 616212,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-616212.onnx",
+                "reward": 0.1875,
+                "creation_time": 1795650180.226809,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-616212.pt"
+                ]
+            },
+            {
+                "steps": 666978,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-666978.onnx",
+                "reward": 0.5,
+                "creation_time": 1795650240.230824,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-666978.pt"
+                ]
+            },
+            {
+                "steps": 699903,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-699903.onnx",
+                "reward": 0.0,
+                "creation_time": 1795650279.89456,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-699903.pt"
+                ]
+            },
+            {
+                "steps": 717200,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-717200.onnx",
+                "reward": 0.0,
+                "creation_time": 1795650300.2270951,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-717200.pt"
+                ]
+            },
+            {
+                "steps": 767852,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-767852.onnx",
+                "reward": -0.19047619047619047,
+                "creation_time": 1795650360.228665,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-767852.pt"
+                ]
+            },
+            {
+                "steps": 799972,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-799972.onnx",
+                "reward": -0.4090909090909091,
+                "creation_time": 1795650396.542498,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-799972.pt"
+                ]
+            },
+            {
+                "steps": 821508,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-821508.onnx",
+                "reward": -0.0967741935483871,
+                "creation_time": 1795650420.226676,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-821508.pt"
+                ]
+            },
+            {
+                "steps": 874417,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-874417.onnx",
+                "reward": 0.0,
+                "creation_time": 1795650480.348007,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-874417.pt"
+                ]
+            },
+            {
+                "steps": 899966,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-899966.onnx",
+                "reward": -0.23333333333333334,
+                "creation_time": 1795650508.674758,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-899966.pt"
+                ]
+            },
+            {
+                "steps": 928224,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-928224.onnx",
+                "reward": -0.3333333333333333,
+                "creation_time": 1795650540.2380888,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-928224.pt"
+                ]
+            },
+            {
+                "steps": 981512,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-981512.onnx",
+                "reward": -0.03333333333333333,
+                "creation_time": 1795650600.228579,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-981512.pt"
+                ]
+            },
+            {
+                "steps": 999907,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-999907.onnx",
+                "reward": -0.16,
+                "creation_time": 1795650621.2900639,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-999907.pt"
+                ]
+            },
+            {
+                "steps": 1034397,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1034397.onnx",
+                "reward": -0.09090909090909091,
+                "creation_time": 1795650660.228331,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1034397.pt"
+                ]
+            },
+            {
+                "steps": 1085922,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1085922.onnx",
+                "reward": -0.06060606060606061,
+                "creation_time": 1795650720.231285,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1085922.pt"
+                ]
+            },
+            {
+                "steps": 1099981,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1099981.onnx",
+                "reward": -0.2631578947368421,
+                "creation_time": 1795650737.243825,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1099981.pt"
+                ]
+            },
+            {
+                "steps": 1137423,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1137423.onnx",
+                "reward": null,
+                "creation_time": 1795650781.016171,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1137423.pt"
+                ]
+            },
+            {
+                "steps": 1187232,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1187232.onnx",
+                "reward": 1.0,
+                "creation_time": 1795650840.234278,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1187232.pt"
+                ]
+            },
+            {
+                "steps": 1199895,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1199895.onnx",
+                "reward": -0.08,
+                "creation_time": 1795650854.014986,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1199895.pt"
+                ]
+            },
+            {
+                "steps": 1239353,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1239353.onnx",
+                "reward": -0.3333333333333333,
+                "creation_time": 1795650900.235549,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1239353.pt"
+                ]
+            },
+            {
+                "steps": 1292058,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1292058.onnx",
+                "reward": -0.4,
+                "creation_time": 1795650960.232092,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1292058.pt"
+                ]
+            },
+            {
+                "steps": 1299973,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1299973.onnx",
+                "reward": -0.4,
+                "creation_time": 1795650968.63675,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1299973.pt"
+                ]
+            },
+            {
+                "steps": 1343182,
+                "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1343182.onnx",
+                "reward": 0.0,
+                "creation_time": 1795651020.23523,
+                "auxillary_file_paths": [
+                    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1343182.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1343182,
+            "file_path": "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4.onnx",
+            "reward": 0.0,
+            "creation_time": 1795651020.23523,
+            "auxillary_file_paths": [
+                "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-1343182.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.1.2"
+    }
+}

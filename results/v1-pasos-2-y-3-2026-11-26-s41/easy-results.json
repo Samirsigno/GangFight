@@ -1,0 +1,210 @@
+{
+  "timing": {
+    "requested_learning_seconds": 1800.0,
+    "started_unix_seconds": 1795740864.298486,
+    "learning_seconds": 941.3839866250055,
+    "steps": {
+      "GangFightFighterV4": 2299999
+    },
+    "stop_reason": "step_budget",
+    "total_seconds_including_export": 945.2311381250038
+  },
+  "starting_step": 1343182,
+  "mixed_step": 2299870,
+  "easy_half_size_metres": 3.8,
+  "easy_duel_separation_metres": 1.5,
+  "matchups": [
+    {
+      "policy": "easy",
+      "scenario": "easy",
+      "opponent": "passive",
+      "rounds": 100,
+      "wins": 84,
+      "losses": 13,
+      "timeouts": 2,
+      "draws": 1,
+      "expulsions": 85,
+      "self_falls": 5,
+      "wilson_95": [
+        0.7557955544110557,
+        0.8990479765052628
+      ]
+    },
+    {
+      "policy": "initial",
+      "scenario": "easy",
+      "opponent": "passive",
+      "rounds": 100,
+      "wins": 2,
+      "losses": 94,
+      "timeouts": 4,
+      "draws": 0,
+      "expulsions": 2,
+      "self_falls": 60,
+      "wilson_95": [
+        0.005501852234968185,
+        0.07001316294199365
+      ]
+    },
+    {
+      "policy": "mixed",
+      "scenario": "easy",
+      "opponent": "passive",
+      "rounds": 100,
+      "wins": 27,
+      "losses": 68,
+      "timeouts": 4,
+      "draws": 1,
+      "expulsions": 28,
+      "self_falls": 39,
+      "wilson_95": [
+        0.1926946091766482,
+        0.3643230022623127
+      ]
+    },
+    {
+      "policy": "easy",
+      "scenario": "normal",
+      "opponent": "chase",
+      "rounds": 100,
+      "wins": 89,
+      "losses": 11,
+      "timeouts": 0,
+      "draws": 0,
+      "expulsions": 87,
+      "self_falls": 1,
+      "wilson_95": [
+        0.8136853697209698,
+        0.9374586804477487
+      ]
+    },
+    {
+      "policy": "initial",
+      "scenario": "normal",
+      "opponent": "chase",
+      "rounds": 100,
+      "wins": 25,
+      "losses": 63,
+      "timeouts": 11,
+      "draws": 1,
+      "expulsions": 25,
+      "self_falls": 6,
+      "wilson_95": [
+        0.1754509400372426,
+        0.3430464637007583
+      ]
+    },
+    {
+      "policy": "mixed",
+      "scenario": "normal",
+      "opponent": "chase",
+      "rounds": 100,
+      "wins": 43,
+      "losses": 45,
+      "timeouts": 12,
+      "draws": 0,
+      "expulsions": 43,
+      "self_falls": 7,
+      "wilson_95": [
+        0.3373313900052838,
+        0.5278478830413564
+      ]
+    },
+    {
+      "policy": "easy",
+      "scenario": "normal",
+      "opponent": "edge",
+      "rounds": 100,
+      "wins": 56,
+      "losses": 43,
+      "timeouts": 1,
+      "draws": 0,
+      "expulsions": 54,
+      "self_falls": 0,
+      "wilson_95": [
+        0.4622792771125631,
+        0.6532813459903167
+      ]
+    },
+    {
+      "policy": "initial",
+      "scenario": "normal",
+      "opponent": "edge",
+      "rounds": 100,
+      "wins": 15,
+      "losses": 82,
+      "timeouts": 2,
+      "draws": 1,
+      "expulsions": 15,
+      "self_falls": 3,
+      "wilson_95": [
+        0.09305903191162297,
+        0.23283733332157835
+      ]
+    },
+    {
+      "policy": "mixed",
+      "scenario": "normal",
+      "opponent": "edge",
+      "rounds": 100,
+      "wins": 26,
+      "losses": 73,
+      "timeouts": 1,
+      "draws": 0,
+      "expulsions": 24,
+      "self_falls": 4,
+      "wilson_95": [
+        0.18404578126986462,
+        0.35371172631861636
+      ]
+    },
+    {
+      "policy": "easy",
+      "scenario": "normal",
+      "opponent": "passive",
+      "rounds": 100,
+      "wins": 72,
+      "losses": 7,
+      "timeouts": 21,
+      "draws": 0,
+      "expulsions": 69,
+      "self_falls": 2,
+      "wilson_95": [
+        0.6251178763865427,
+        0.7986044083240164
+      ]
+    },
+    {
+      "policy": "initial",
+      "scenario": "normal",
+      "opponent": "passive",
+      "rounds": 100,
+      "wins": 2,
+      "losses": 30,
+      "timeouts": 68,
+      "draws": 0,
+      "expulsions": 2,
+      "self_falls": 29,
+      "wilson_95": [
+        0.005501852234968185,
+        0.07001316294199365
+      ]
+    },
+    {
+      "policy": "mixed",
+      "scenario": "normal",
+      "opponent": "passive",
+      "rounds": 100,
+      "wins": 14,
+      "losses": 35,
+      "timeouts": 51,
+      "draws": 0,
+      "expulsions": 14,
+      "self_falls": 32,
+      "wilson_95": [
+        0.08526265754464905,
+        0.22137360383807236
+      ]
+    }
+  ]
+}

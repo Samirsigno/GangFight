@@ -1,0 +1,110 @@
+{
+  "stage": "plataforma",
+  "seed_start": 94001,
+  "seeds": 50,
+  "starts_per_seed": 2,
+  "chosen": "DensaHito08",
+  "selection": "Most wins among dense milestones 1\u20139 on seeds 95001\u201395020. Earlier step breaks ties.",
+  "results": [
+    {
+      "model": "DensaHito00",
+      "step": 8860119,
+      "rounds": 100,
+      "win": 50,
+      "loss": 47,
+      "draw": 2,
+      "timeout": 1,
+      "chain": 7,
+      "chain_ejection": 1,
+      "ejection": 51,
+      "lift_prop": 0,
+      "throw_prop": 0,
+      "prop_hit": 0
+    },
+    {
+      "model": "DensaHito08",
+      "step": 16860129,
+      "rounds": 100,
+      "win": 49,
+      "loss": 49,
+      "draw": 1,
+      "timeout": 1,
+      "chain": 0,
+      "chain_ejection": 0,
+      "ejection": 49,
+      "lift_prop": 0,
+      "throw_prop": 0,
+      "prop_hit": 0
+    },
+    {
+      "model": "DensaHito10",
+      "step": 18860266,
+      "rounds": 100,
+      "win": 59,
+      "loss": 40,
+      "draw": 0,
+      "timeout": 1,
+      "chain": 3,
+      "chain_ejection": 1,
+      "ejection": 58,
+      "lift_prop": 0,
+      "throw_prop": 0,
+      "prop_hit": 0
+    }
+  ],
+  "cenote_selected": {
+    "model": "DensaHito08",
+    "step": 16860129,
+    "rounds": 36,
+    "win": 25,
+    "loss": 11,
+    "draw": 0,
+    "timeout": 0,
+    "chain": 0,
+    "chain_ejection": 0,
+    "ejection": 25,
+    "lift_prop": 0,
+    "throw_prop": 0,
+    "prop_hit": 0
+  },
+  "inference": {
+    "method": "paired bootstrap by seed retaining both starting slots",
+    "replicates": 20000,
+    "bootstrap_rng_seed": 94000,
+    "comparisons": [
+      {
+        "stage": "plataforma",
+        "earlier": "DensaHito00",
+        "later": "DensaHito10",
+        "seed_pairs": 50,
+        "difference_pp": 9.0,
+        "interval_95_pp": [
+          -5.0,
+          23.0
+        ]
+      },
+      {
+        "stage": "plataforma",
+        "earlier": "DensaHito08",
+        "later": "DensaHito10",
+        "seed_pairs": 50,
+        "difference_pp": 10.0,
+        "interval_95_pp": [
+          -4.0,
+          24.0
+        ]
+      },
+      {
+        "stage": "cenote",
+        "earlier": "DensaHito10",
+        "later": "DensaHito08",
+        "seed_pairs": 18,
+        "difference_pp": 27.8,
+        "interval_95_pp": [
+          8.3,
+          47.2
+        ]
+      }
+    ]
+  }
+}

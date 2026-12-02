@@ -1,0 +1,110 @@
+{
+    "GangFightFighterV4": {
+        "checkpoints": [
+            {
+                "steps": 1399888,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399888.onnx",
+                "reward": -0.5,
+                "creation_time": 1795740916.2242591,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1399888.pt"
+                ]
+            },
+            {
+                "steps": 1499947,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499947.onnx",
+                "reward": -0.5,
+                "creation_time": 1795741009.516856,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1499947.pt"
+                ]
+            },
+            {
+                "steps": 1599942,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599942.onnx",
+                "reward": -0.3333333333333333,
+                "creation_time": 1795741109.422931,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1599942.pt"
+                ]
+            },
+            {
+                "steps": 1699918,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699918.onnx",
+                "reward": 0.0,
+                "creation_time": 1795741208.089783,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1699918.pt"
+                ]
+            },
+            {
+                "steps": 1799828,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799828.onnx",
+                "reward": -0.5,
+                "creation_time": 1795741310.266656,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1799828.pt"
+                ]
+            },
+            {
+                "steps": 1899818,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899818.onnx",
+                "reward": 0.3333333333333333,
+                "creation_time": 1795741410.049856,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1899818.pt"
+                ]
+            },
+            {
+                "steps": 1999748,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999748.onnx",
+                "reward": 0.53125,
+                "creation_time": 1795741508.620688,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-1999748.pt"
+                ]
+            },
+            {
+                "steps": 2099984,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099984.onnx",
+                "reward": 0.7111111111111111,
+                "creation_time": 1795741609.985682,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2099984.pt"
+                ]
+            },
+            {
+                "steps": 2199796,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199796.onnx",
+                "reward": 0.5681818181818182,
+                "creation_time": 1795741708.297898,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2199796.pt"
+                ]
+            },
+            {
+                "steps": 2299999,
+                "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299999.onnx",
+                "reward": 0.6567164179104478,
+                "creation_time": 1795741805.81745,
+                "auxillary_file_paths": [
+                    "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299999.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2299999,
+            "file_path": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4.onnx",
+            "reward": 0.6567164179104478,
+            "creation_time": 1795741805.81745,
+            "auxillary_file_paths": [
+                "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299999.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.1.2"
+    }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-pasos-2-y-3-2026-11-26-s41/easy/v1-512x3/GangFightFighterV4/checkpoint.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "edge",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "win": 56,
+      "loss": 43,
+      "timeout": 1
+    },
+    "win_rate": 0.56,
+    "wilson_95": [
+      0.4622792771125631,
+      0.6532813459903167
+    ],
+    "seconds": 56.93867741699796,
+    "memory_size": 0,
+    "memory_resets": 0,
+    "half_size": null,
+    "spawn_radius": null
+  }
+]

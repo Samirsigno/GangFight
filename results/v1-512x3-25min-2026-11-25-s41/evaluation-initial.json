@@ -1,0 +1,82 @@
+[
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/initial/GangFightFighterV4.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "passive",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "loss": 100
+    },
+    "win_rate": 0.0,
+    "wilson_95": [
+      0,
+      0.03699480747600191
+    ],
+    "seconds": 32.259898457996314
+  },
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/initial/GangFightFighterV4.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "random",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "win": 50,
+      "loss": 50
+    },
+    "win_rate": 0.5,
+    "wilson_95": [
+      0.40382982859014716,
+      0.5961701714098528
+    ],
+    "seconds": 26.17785916698631
+  },
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/initial/GangFightFighterV4.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "chase",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "loss": 82,
+      "win": 15,
+      "draw": 3
+    },
+    "win_rate": 0.15,
+    "wilson_95": [
+      0.09305903191162297,
+      0.23283733332157835
+    ],
+    "seconds": 29.268645459000254
+  },
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-25min-2026-11-25-s41/initial/GangFightFighterV4.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "edge",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "loss": 99,
+      "win": 1
+    },
+    "win_rate": 0.01,
+    "wilson_95": [
+      0.0017673865655472645,
+      0.0544875247609346
+    ],
+    "seconds": 26.996820500004105
+  }
+]

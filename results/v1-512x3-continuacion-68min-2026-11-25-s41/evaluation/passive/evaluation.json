@@ -1,0 +1,23 @@
+[
+  {
+    "policy": "/Users/camilacepeda/Codigos/gangfight/results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/checkpoint.pt",
+    "behavior": "GangFightFighterV4?team=0",
+    "observation_count": 526,
+    "opponent": "passive",
+    "rounds": 100,
+    "seed": 9001,
+    "arenas": 4,
+    "sampling": "seeded stochastic ML-Agents policy; frozen weights",
+    "outcomes": {
+      "win": 84,
+      "timeout": 11,
+      "loss": 5
+    },
+    "win_rate": 0.84,
+    "wilson_95": [
+      0.7557955544110557,
+      0.8990479765052628
+    ],
+    "seconds": 73.36554216698278
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "training_seed": 41,
+  "evaluation_seed": 9001,
+  "arena_half_size_metres": 3.8,
+  "duel_start_separation_metres": 1.5,
+  "fan_strength": 0,
+  "opponent": "passive",
+  "reward": "baseline win/loss, no shaping",
+  "normal_half_size_metres": "5 \u00d7 sqrt(1.5)",
+  "match_target": 2299870,
+  "pytorch_only_early_stop_preserves_ppo_horizon": true,
+  "checksums": {
+    "results/v1-512x3-25min-2026-11-25-s41/v1-512x3/GangFightFighterV4/checkpoint.pt": "bf1f77900ac107aa703670c3fca68f9c7f154bedf63969cf9d20b58056bf35d7",
+    "results/v1-512x3-continuacion-68min-2026-11-25-s41/v1-512x3/GangFightFighterV4/GangFightFighterV4-2299870.pt": "3c92bb1b3a1b1e98a84cca483167b5a6f3566bdcd7cf573b05a5d69c0fdb1595",
+    "builds/training-runs/pasos-2-y-3-2026-11-26/GangFight.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll": "b759da5df8ba2cf1626810752fb1fba0f8f257e5508abe722fbbdd0872d43e9a"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "milestones_m": [
+    0,
+    2,
+    5,
+    10
+  ],
+  "stages": [
+    "plataforma",
+    "cenote"
+  ],
+  "rivals": [
+    "brawler:3",
+    "genetic:Duelo"
+  ],
+  "primary_rival": "brawler:3",
+  "both_sides": [
+    0,
+    1
+  ],
+  "seed_pairs": [
+    {
+      "match": 265601,
+      "placement": 193001
+    },
+    {
+      "match": 265602,
+      "placement": 193002
+    },
+    {
+      "match": 265603,
+      "placement": 193003
+    },
+    {
+      "match": 265604,
+      "placement": 193004
+    },
+    {
+      "match": 265605,
+      "placement": 193005
+    },
+    {
+      "match": 265606,
+      "placement": 193006
+    },
+    {
+      "match": 265607,
+      "placement": 193007
+    },
+    {
+      "match": 265608,
+      "placement": 193008
+    },
+    {
+      "match": 265609,
+      "placement": 193009
+    },
+    {
+      "match": 265610,
+      "placement": 193010
+    },
+    {
+      "match": 265611,
+      "placement": 193011
+    },
+    {
+      "match": 265612,
+      "placement": 193012
+    },
+    {
+      "match": 265613,
+      "placement": 193013
+    },
+    {
+      "match": 265614,
+      "placement": 193014
+    },
+    {
+      "match": 265615,
+      "placement": 193015
+    },
+    {
+      "match": 265616,
+      "placement": 193016
+    },
+    {
+      "match": 265617,
+      "placement": 193017
+    },
+    {
+      "match": 265618,
+      "placement": 193018
+    },
+    {
+      "match": 265619,
+      "placement": 193019
+    },
+    {
+      "match": 265620,
+      "placement": 193020
+    },
+    {
+      "match": 265621,
+      "placement": 193021
+    },
+    {
+      "match": 265622,
+      "placement": 193022
+    },
+    {
+      "match": 265623,
+      "placement": 193023
+    },
+    {
+      "match": 265624,
+      "placement": 193024
+    },
+    {
+      "match": 265625,
+      "placement": 193025
+    },
+    {
+      "match": 265626,
+      "placement": 193026
+    },
+    {
+      "match": 265627,
+      "placement": 193027
+    },
+    {
+      "match": 265628,
+      "placement": 193028
+    },
+    {
+      "match": 265629,
+      "placement": 193029
+    },
+    {
+      "match": 265630,
+      "placement": 193030
+    },
+    {
+      "match": 265631,
+      "placement": 193031
+    },
+    {
+      "match": 265632,
+      "placement": 193032
+    },
+    {
+      "match": 265633,
+      "placement": 193033
+    },
+    {
+      "match": 265634,
+      "placement": 193034
+    },
+    {
+      "match": 265635,
+      "placement": 193035
+    },
+    {
+      "match": 265636,
+      "placement": 193036
+    },
+    {
+      "match": 265637,
+      "placement": 193037
+    },
+    {
+      "match": 265638,
+      "placement": 193038
+    },
+    {
+      "match": 265639,
+      "placement": 193039
+    },
+    {
+      "match": 265640,
+      "placement": 193040
+    },
+    {
+      "match": 265641,
+      "placement": 193041
+    },
+    {
+      "match": 265642,
+      "placement": 193042
+    },
+    {
+      "match": 265643,
+      "placement": 193043
+    },
+    {
+      "match": 265644,
+      "placement": 193044
+    },
+    {
+      "match": 265645,
+      "placement": 193045
+    },
+    {
+      "match": 265646,
+      "placement": 193046
+    },
+    {
+      "match": 265647,
+      "placement": 193047
+    },
+    {
+      "match": 265648,
+      "placement": 193048
+    },
+    {
+      "match": 265649,
+      "placement": 193049
+    },
+    {
+      "match": 265650,
+      "placement": 193050
+    }
+  ],
+  "physics": {
+    "brawl": true,
+    "fan": 0,
+    "throw_multiplier": 1.2,
+    "timeout_seconds": 45
+  },
+  "opportunity": {
+    "unit": "one free object per fighter and round",
+    "planar_distance_m": 1.1,
+    "vertical_distance_m": 0.85,
+    "position_sample_ticks": 5
+  },
+  "perturbation": {
+    "prop_id": 2,
+    "at_seconds": 2,
+    "milestone_m": 10
+  },
+  "video": {
+    "stage": "cenote",
+    "rival": "brawler:3",
+    "milestone_m": 5,
+    "side": 0,
+    "match_seed": 265601,
+    "placement_seed": 193001
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 4118,
+    "confidence": 0.95
+  },
+  "win_rate_margin": 0.05,
+  "minimum_aiming_sample": {
+    "throws_per_branch": 20,
+    "hits_combined": 10
+  }
+}

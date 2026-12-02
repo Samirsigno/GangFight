@@ -1,0 +1,8 @@
+{
+  "objective": 10000000,
+  "decisions": 10000153,
+  "additional": 10000153,
+  "base_step": 18860266,
+  "checkpoint": "10M-10000153.pt",
+  "onnx": "10M-10000153.onnx"
+}

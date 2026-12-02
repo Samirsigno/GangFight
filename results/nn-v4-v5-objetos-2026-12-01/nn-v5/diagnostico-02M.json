@@ -1,0 +1,29 @@
+{
+  "decisions": 2000099,
+  "window_decisions_exclusive": 1900000,
+  "window_decisions_inclusive": 2000000,
+  "active_attempt_seconds": 3038.3,
+  "metrics": {
+    "wins": {
+      "mean": 0.647031182050705,
+      "reporting_intervals": 10,
+      "source": "GangFight/LearnerWin"
+    },
+    "timeouts": {
+      "mean": 0.1105074044317007,
+      "reporting_intervals": 10,
+      "source": "GangFight/Timeout"
+    },
+    "round_seconds": {
+      "mean": 16.05939359664917,
+      "reporting_intervals": 10,
+      "source": "GangFight/RoundSeconds"
+    },
+    "reward": {
+      "mean": 0.405964145809412,
+      "reporting_intervals": 10,
+      "source": "Environment/Cumulative Reward"
+    }
+  },
+  "error": null
+}

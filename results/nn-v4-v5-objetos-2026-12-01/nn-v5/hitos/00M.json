@@ -1,0 +1,8 @@
+{
+  "objective": 0,
+  "decisions": 0,
+  "additional": 0,
+  "base_step": 18860266,
+  "checkpoint": "00M-0.pt",
+  "onnx": "00M-0.onnx"
+}

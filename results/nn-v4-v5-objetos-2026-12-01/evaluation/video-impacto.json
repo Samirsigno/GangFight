@@ -1,0 +1,192 @@
+{
+  "scenario": {
+    "stage": "cenote",
+    "rival": "brawler:3",
+    "milestone_m": 2,
+    "side": 1,
+    "match_seed": 265630,
+    "placement_seed": 193030
+  },
+  "capture_rounds": [
+    {
+      "stage": "cenote",
+      "rival": "brawler:3",
+      "branch": "v4",
+      "milestone_m": 2,
+      "match_seed": 265630,
+      "side": 1,
+      "placement_seed": 193030,
+      "variant": "base",
+      "outcome": "loss",
+      "seconds": 8.54,
+      "approaches": 2,
+      "opportunities": 2,
+      "grabs": 0,
+      "objects_grabbed": 0,
+      "opportunities_grabbed": 0,
+      "throws": 0,
+      "hits": 0,
+      "throws_with_hit": 0,
+      "object_ko": 0,
+      "per_object": {
+        "0": {
+          "kind": "jug",
+          "approach": false,
+          "opportunity": false,
+          "grips": 0,
+          "throws": 0,
+          "hits": 0,
+          "throws_with_hit": 0,
+          "knockouts": 0
+        },
+        "1": {
+          "kind": "jug",
+          "approach": true,
+          "opportunity": true,
+          "grips": 0,
+          "throws": 0,
+          "hits": 0,
+          "throws_with_hit": 0,
+          "knockouts": 0
+        },
+        "2": {
+          "kind": "box",
+          "approach": true,
+          "opportunity": true,
+          "grips": 0,
+          "throws": 0,
+          "hits": 0,
+          "throws_with_hit": 0,
+          "knockouts": 0
+        }
+      },
+      "target_x": -0.4399978,
+      "target_z": -0.7781114,
+      "initial_props": {
+        "0": [
+          -3.0130558,
+          0.32,
+          2.83797455
+        ],
+        "1": [
+          -1.79530585,
+          0.32,
+          -0.205067515
+        ],
+        "2": [
+          -0.4399978,
+          0.36,
+          -0.7781114
+        ]
+      },
+      "route_x": 0.0520008355,
+      "route_z": 1.05228472,
+      "start_x": -1.62634575,
+      "start_z": 1.4142133,
+      "observed_route_seconds": 8.52
+    },
+    {
+      "stage": "cenote",
+      "rival": "brawler:3",
+      "branch": "v5",
+      "milestone_m": 2,
+      "match_seed": 265630,
+      "side": 1,
+      "placement_seed": 193030,
+      "variant": "base",
+      "outcome": "loss",
+      "seconds": 9.46,
+      "approaches": 2,
+      "opportunities": 2,
+      "grabs": 1,
+      "objects_grabbed": 1,
+      "opportunities_grabbed": 1,
+      "throws": 1,
+      "hits": 1,
+      "throws_with_hit": 1,
+      "object_ko": 0,
+      "per_object": {
+        "0": {
+          "kind": "jug",
+          "approach": false,
+          "opportunity": false,
+          "grips": 0,
+          "throws": 0,
+          "hits": 0,
+          "throws_with_hit": 0,
+          "knockouts": 0
+        },
+        "1": {
+          "kind": "jug",
+          "approach": true,
+          "opportunity": true,
+          "grips": 0,
+          "throws": 0,
+          "hits": 0,
+          "throws_with_hit": 0,
+          "knockouts": 0
+        },
+        "2": {
+          "kind": "box",
+          "approach": true,
+          "opportunity": true,
+          "grips": 1,
+          "throws": 1,
+          "hits": 1,
+          "throws_with_hit": 1,
+          "knockouts": 0
+        }
+      },
+      "target_x": -0.4399978,
+      "target_z": -0.7781114,
+      "initial_props": {
+        "0": [
+          -3.0130558,
+          0.32,
+          2.83797455
+        ],
+        "1": [
+          -1.79530585,
+          0.32,
+          -0.205067515
+        ],
+        "2": [
+          -0.4399978,
+          0.36,
+          -0.7781114
+        ]
+      },
+      "route_x": 1.63170528,
+      "route_z": 0.8225217,
+      "start_x": -1.62634575,
+      "start_z": 1.4142133,
+      "observed_route_seconds": 9.44
+    }
+  ],
+  "same_as_scored_fields": {
+    "v4": {
+      "initial_props": true,
+      "start_x": true,
+      "start_z": true,
+      "outcome": true,
+      "seconds": true,
+      "grabs": true,
+      "throws": true,
+      "hits": true,
+      "object_ko": true
+    },
+    "v5": {
+      "initial_props": true,
+      "start_x": true,
+      "start_z": true,
+      "outcome": true,
+      "seconds": true,
+      "grabs": true,
+      "throws": true,
+      "hits": true,
+      "object_ko": true
+    }
+  },
+  "file": "trainig_record/nn-v5_02M_cenote_ejemplo_impacto.mp4",
+  "sha256": "73d07056d1919c94ba14ea95e1dd5d1eb8f32db791c60fd55b7ff1b3a42261e3"
+}

@@ -1,0 +1,267 @@
+{
+  "total": {
+    "decisions": 20000395,
+    "process_seconds": 30226.102
+  },
+  "game_commit": "392545b669e45aa4e5d2a3d3c60ed78da6dcd3b2",
+  "first_resource_sample": "2026-12-01T22:35:26-06:00",
+  "supervisor_finished": "2026-12-02T07:40:52-06:00",
+  "training_seed": 41,
+  "placement_seed": 61041,
+  "opponents": [
+    "model:NN18860266",
+    "model:NN16860129"
+  ],
+  "maps": [
+    "plataforma",
+    "cenote"
+  ],
+  "simulators": 2,
+  "arenas_per_simulator": 2,
+  "stages": {
+    "nn-v4": {
+      "decisions": 10000153,
+      "base_step": 18860266,
+      "process_seconds": 15133.073,
+      "checkpoint": "nn-v4/run/GangFightFighterV4/checkpoint.pt",
+      "inference": "nn-v4/hitos/10M-10000153.onnx",
+      "transfer": {
+        "base": "results/overnight-2026-11-30-10m-10m/nn/run/GangFightFighterV4/checkpoint.pt",
+        "base_step": 18860266,
+        "behavior": "GangFightFighterV4",
+        "observations": 526,
+        "new_zero_input_columns": 0,
+        "optimizer": "fresh",
+        "actions": [
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "equivalence": {
+          "samples": 128,
+          "half_nonzero_new_columns": true,
+          "max_abs_logits": 0.0,
+          "max_abs_probabilities": 0.0,
+          "max_abs_value": 0.0
+        }
+      },
+      "milestones": [
+        {
+          "objective": 0,
+          "decisions": 0,
+          "additional": 0,
+          "base_step": 18860266,
+          "checkpoint": "00M-0.pt",
+          "onnx": "00M-0.onnx"
+        },
+        {
+          "objective": 1000000,
+          "decisions": 1000106,
+          "additional": 1000106,
+          "base_step": 18860266,
+          "checkpoint": "01M-1000106.pt",
+          "onnx": "01M-1000106.onnx"
+        },
+        {
+          "objective": 2000000,
+          "decisions": 2000030,
+          "additional": 2000030,
+          "base_step": 18860266,
+          "checkpoint": "02M-2000030.pt",
+          "onnx": "02M-2000030.onnx"
+        },
+        {
+          "objective": 3000000,
+          "decisions": 3000119,
+          "additional": 3000119,
+          "base_step": 18860266,
+          "checkpoint": "03M-3000119.pt",
+          "onnx": "03M-3000119.onnx"
+        },
+        {
+          "objective": 4000000,
+          "decisions": 4000149,
+          "additional": 4000149,
+          "base_step": 18860266,
+          "checkpoint": "04M-4000149.pt",
+          "onnx": "04M-4000149.onnx"
+        },
+        {
+          "objective": 5000000,
+          "decisions": 5000070,
+          "additional": 5000070,
+          "base_step": 18860266,
+          "checkpoint": "05M-5000070.pt",
+          "onnx": "05M-5000070.onnx"
+        },
+        {
+          "objective": 6000000,
+          "decisions": 6000015,
+          "additional": 6000015,
+          "base_step": 18860266,
+          "checkpoint": "06M-6000015.pt",
+          "onnx": "06M-6000015.onnx"
+        },
+        {
+          "objective": 7000000,
+          "decisions": 7000093,
+          "additional": 7000093,
+          "base_step": 18860266,
+          "checkpoint": "07M-7000093.pt",
+          "onnx": "07M-7000093.onnx"
+        },
+        {
+          "objective": 8000000,
+          "decisions": 8000211,
+          "additional": 8000211,
+          "base_step": 18860266,
+          "checkpoint": "08M-8000211.pt",
+          "onnx": "08M-8000211.onnx"
+        },
+        {
+          "objective": 9000000,
+          "decisions": 9000065,
+          "additional": 9000065,
+          "base_step": 18860266,
+          "checkpoint": "09M-9000065.pt",
+          "onnx": "09M-9000065.onnx"
+        },
+        {
+          "objective": 10000000,
+          "decisions": 10000153,
+          "additional": 10000153,
+          "base_step": 18860266,
+          "checkpoint": "10M-10000153.pt",
+          "onnx": "10M-10000153.onnx"
+        }
+      ]
+    },
+    "nn-v5": {
+      "decisions": 10000242,
+      "base_step": 18860266,
+      "process_seconds": 15093.029,
+      "checkpoint": "nn-v5/run/GangFightFighterV5/checkpoint.pt",
+      "inference": "nn-v5/hitos/10M-10000242.onnx",
+      "transfer": {
+        "base": "results/overnight-2026-11-30-10m-10m/nn/run/GangFightFighterV4/checkpoint.pt",
+        "base_step": 18860266,
+        "behavior": "GangFightFighterV5",
+        "observations": 565,
+        "new_zero_input_columns": 39,
+        "optimizer": "fresh",
+        "actions": [
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "equivalence": {
+          "samples": 128,
+          "half_nonzero_new_columns": true,
+          "max_abs_logits": 0.0,
+          "max_abs_probabilities": 0.0,
+          "max_abs_value": 0.0
+        }
+      },
+      "milestones": [
+        {
+          "objective": 0,
+          "decisions": 0,
+          "additional": 0,
+          "base_step": 18860266,
+          "checkpoint": "00M-0.pt",
+          "onnx": "00M-0.onnx"
+        },
+        {
+          "objective": 1000000,
+          "decisions": 1000239,
+          "additional": 1000239,
+          "base_step": 18860266,
+          "checkpoint": "01M-1000239.pt",
+          "onnx": "01M-1000239.onnx"
+        },
+        {
+          "objective": 2000000,
+          "decisions": 2000099,
+          "additional": 2000099,
+          "base_step": 18860266,
+          "checkpoint": "02M-2000099.pt",
+          "onnx": "02M-2000099.onnx"
+        },
+        {
+          "objective": 3000000,
+          "decisions": 3000070,
+          "additional": 3000070,
+          "base_step": 18860266,
+          "checkpoint": "03M-3000070.pt",
+          "onnx": "03M-3000070.onnx"
+        },
+        {
+          "objective": 4000000,
+          "decisions": 4000239,
+          "additional": 4000239,
+          "base_step": 18860266,
+          "checkpoint": "04M-4000239.pt",
+          "onnx": "04M-4000239.onnx"
+        },
+        {
+          "objective": 5000000,
+          "decisions": 5000094,
+          "additional": 5000094,
+          "base_step": 18860266,
+          "checkpoint": "05M-5000094.pt",
+          "onnx": "05M-5000094.onnx"
+        },
+        {
+          "objective": 6000000,
+          "decisions": 6000064,
+          "additional": 6000064,
+          "base_step": 18860266,
+          "checkpoint": "06M-6000064.pt",
+          "onnx": "06M-6000064.onnx"
+        },
+        {
+          "objective": 7000000,
+          "decisions": 7000015,
+          "additional": 7000015,
+          "base_step": 18860266,
+          "checkpoint": "07M-7000015.pt",
+          "onnx": "07M-7000015.onnx"
+        },
+        {
+          "objective": 8000000,
+          "decisions": 8000007,
+          "additional": 8000007,
+          "base_step": 18860266,
+          "checkpoint": "08M-8000007.pt",
+          "onnx": "08M-8000007.onnx"
+        },
+        {
+          "objective": 9000000,
+          "decisions": 9000228,
+          "additional": 9000228,
+          "base_step": 18860266,
+          "checkpoint": "09M-9000228.pt",
+          "onnx": "09M-9000228.onnx"
+        },
+        {
+          "objective": 10000000,
+          "decisions": 10000242,
+          "additional": 10000242,
+          "base_step": 18860266,
+          "checkpoint": "10M-10000242.pt",
+          "onnx": "10M-10000242.onnx"
+        }
+      ]
+    }
+  }
+}
